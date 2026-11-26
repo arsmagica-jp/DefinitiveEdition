@@ -10,7 +10,7 @@
 | アニマール | クレオー | 20 | *獣の疼きを鎮むる手* | 獣の痛みを和らげる | Soothe Pains of the Beast |
 | アニマール | クレオー | 20 | *傷つきし獣のまことの安らい* | 傷ついた獣の真の安息 | True Rest of the Injured Brute |
 | アニマール | クレオー | 35 | *蜘蛛の織り手の絡め網* | 織り手の蜘蛛網の罠 | Weaver's Trap of Webs |
-| アニマール | クレオー | 35 | *魔術師の駒* | 魔術師の乗騎 | The Wizard's Mount |
+| アニマール | クレオー | 35 | *魔術師の乗騎* | 魔術師の乗騎 | The Wizard's Mount |
 | アニマール | クレオー | 50 | *餓えたる群れの呪詛* | 貪欲なる群れの呪い | Curse of the Ravenous Swarm |
 | アニマール | インテルレゴー | 5 | *獣の面影* | 獣の像 | Image of the Beast |
 | アニマール | インテルレゴー | 10 | *狼憑きの粟立ち* | 人狼の悪寒 | Shiver of the Lycanthrope |
@@ -18,11 +18,11 @@
 | アニマール | インテルレゴー | 30 | *狩人の冴え* | 狩人の感覚 | Hunter's Sense |
 | アニマール | ムートー | 15 | *異形に膨るる獣* | 異形の巨きさの獣 | Beast of Outlandish Size |
 | アニマール | ムートー | 15 | *貫かれざる絹の帷子* | 通さぬ絹の胴着 | Doublet of Impenetrable Silk |
-| アニマール | ムートー | 15 | *這うものの伸び上がり* | 這うものの成長 | Growth of the Creeping Things |
+| アニマール | ムートー | 15 | *地を這うものたちの伸び上がり* | 這うものの成長 | Growth of the Creeping Things |
 | アニマール | ムートー | 20 | *芥子粒の獣* | 極小の姿の獣 | Beast of Minuscule Proportions |
 | アニマール | ムートー | 25 | *造り替えられし獣* | 造り変えられた獣 | The Beast Remade |
 | アニマール | ムートー | 25 | *餓えたる獣を鈍き蟇に変ずる術* | 貪婪な獣を鈍重な蟇へ変ずる術 | Transformation of the Ravenous Beast to the Torpid Toad |
-| アニマール | ムートー | 35 | *復讐の駒* | 復讐の乗騎 | Steed of Vengeance |
+| アニマール | ムートー | 35 | *復讐の乗騎* | 復讐の乗騎 | Steed of Vengeance |
 | アニマール | ペルドー | 10 | *毛皮と革の腐れ* | 毛皮と皮革の朽ち | Decay Fur and Hide |
 | アニマール | ペルドー | 15 | *獣の悶え* | 獣の苦悶 | Agony of the Beast |
 | アニマール | ペルドー | 20 | *蝮の牙を鈍らす* | 毒蛇の牙を鈍らせる | Blunt the Viper's Fangs |
@@ -36,12 +36,12 @@
 | アニマール | レーゴー | 25 | *和ぎたる獣* | 柔和なる獣 | The Gentle Beast |
 | アニマール | レーゴー | 25 | *荒れ狂う獣を御す* | 手に負えぬ獣を御する | Mastering the Unruly Beast |
 | アニマール | レーゴー | 30 | *くびきの獣への下知* | くびきを負う獣への命令 | Commanding the Harnessed Beast |
-| アニマール | レーゴー | 汎用 | *伝えの獣を阻む結界* | 伝説の獣に対する結界 | Ward against the Beasts of Legend |
+| アニマール | レーゴー | 可変 | *伝えの獣を阻む結界* | 伝説の獣に対する結界 | Ward against the Beasts of Legend |
 | アクアーム | クレオー | 5 | *滑り油の足跡* | 滑る油の足跡 | Footsteps of Slippery Oil |
 | アクアーム | クレオー | 15 | *這い寄る油* | 忍び寄る油 | Creeping Oil |
 | アクアーム | クレオー | 20 | *猛き水の奔り* | 強大なる水の奔流 | Mighty Torrent of Water |
 | アクアーム | クレオー | 40 | *奔り砕くる大水* | 奔り砕ける大洪水 | Deluge of Rushing and Dashing |
-| アクアーム | インテルレゴー | 5 | *水の精の澄み眼* | 水精の澄んだ視界 | Clear Sight of the Naiad |
+| アクアーム | インテルレゴー | 5 | *水の精の澄みし眼差し* | 水精の澄んだ視界 | Clear Sight of the Naiad |
 | アクアーム | インテルレゴー | 5 | *毒と清らの淡き味わい* | 毒と清浄の微かな味 | Subtle Taste of Poison and Purity |
 | アクアーム | インテルレゴー | 5 | *真珠に触るる指* | 真珠の触れ | Touch of the Pearls |
 | アクアーム | インテルレゴー | 15 | *奔る水の呼ばい* | 奔る水の呼び声 | Call of the Rushing Waters |
@@ -67,14 +67,14 @@
 | アクアーム | レーゴー | 35 | *水底の墓へ誘う手* | 水底の墓の引き | Pull of the Watery Grave |
 | アクアーム | レーゴー | 35 | *渦巻く水の柱* | 渦巻く水の塔 | Tower of Whirling Water |
 | アクアーム | レーゴー | 40 | *ネプトゥヌスの憤り* | ネプトゥヌスの怒り | Neptune's Wrath |
-| アクアーム | レーゴー | 汎用 | *水の妖精を阻む結界* | 水の妖精に対する結界 | Ward against Faeries of the Waters |
+| アクアーム | レーゴー | 可変 | *水の妖精を阻む結界* | 水の妖精に対する結界 | Ward against Faeries of the Waters |
 | アウラーム | クレオー | 5 | *気の幽けき姿* | 空気の幽けき姿 | Air's Ghostly Form |
 | アウラーム | クレオー | 5 | *春風の室* | 春風の間 | Chamber of Spring Breezes |
 | アウラーム | クレオー | 10 | *ユピテルの轟く鉄槌* | ユピテルの轟く一撃 | Jupiter's Resounding Blow |
 | アウラーム | クレオー | 10 | *二十の屍の臭い* | 二十の死骸の悪臭 | Stench of the Twenty Corpses |
 | アウラーム | クレオー | 10 | *悪臭立つ煙の輪* | 悪臭ある煙の環 | Wreaths of Foul Smoke |
 | アウラーム | クレオー | 15 | *吹き払う風の箒* | 風の箒 | Broom of the Winds |
-| アウラーム | クレオー | 15 | *荒ぶる風の襲い* | 怒れる風の突撃 | Charge of the Angry Winds |
+| アウラーム | クレオー | 15 | *荒ぶる風の突撃* | 怒れる風の突撃 | Charge of the Angry Winds |
 | アウラーム | クレオー | 20 | *守り巡る風* | 守りの巡る風 | Circling Winds of Protection |
 | アウラーム | クレオー | 25 | *雨と雷を孕む雲* | 雨と雷の雲 | Clouds of Rain and Thunder |
 | アウラーム | クレオー | 25 | *夏に雪降らす雲* | 夏の雪の雲 | Clouds of Summer Snow |
@@ -99,7 +99,7 @@
 | アウラーム | レーゴー | 10 | *雨を阻む結界* | 雨に対する結界 | Ward against Rain |
 | アウラーム | レーゴー | 30 | *雷鳴を孕む雲* | 雷鳴の力の雲 | Clouds of Thunderous Might |
 | アウラーム | レーゴー | 40 | *嵐の力を集む* | 嵐の力の集結 | Gathering of the Stormy Might |
-| アウラーム | レーゴー | 汎用 | *風の妖精を阻む結界* | 空気の妖精に対する結界 | Ward against Faeries of the Air |
+| アウラーム | レーゴー | 可変 | *風の妖精を阻む結界* | 空気の妖精に対する結界 | Ward against Faeries of the Air |
 | コルプース | クレオー | 10 | *創を綴じる手* | 傷を塞ぐ | Bind Wound |
 | コルプース | クレオー | 10 | *腐れを防ぐ護符* | 腐敗を防ぐ護符 | Charm against Putrefaction |
 | コルプース | クレオー | 20 | *外科医の癒し手* | 外科医の癒しの手 | The Chirurgeon's Healing Touch |
@@ -115,7 +115,7 @@
 | コルプース | インテルレゴー | 15 | *黒き門越しの囁き* | — | Whispers through the Black Gate |
 | コルプース | インテルレゴー | 20 | *逃れ得ぬ尋ね* | 仮借なき探索 | The Inexorable Search |
 | コルプース | インテルレゴー | 30 | *賢者の眼* | — | The Eye of the Sage |
-| コルプース | インテルレゴー | 汎用 | *真の姿を見透かす眼* | 真の姿を見る | Sight of the True Form |
+| コルプース | インテルレゴー | 可変 | *真の姿を見透かす眼* | 真の姿を見る | Sight of the True Form |
 | コルプース | ムートー | 5 | *猫の目* | — | Eyes of the Cat |
 | コルプース | ムートー | 15 | *面変わりの装い* | 新たな面貌の変装 | Disguise of the New Visage |
 | コルプース | ムートー | 15 | *尋常ならざる伸び縮み* | 尋常ならざる伸縮 | Preternatural Growth and Shrinking |
@@ -188,7 +188,7 @@
 | ヘルバーム | レーゴー | 25 | *木を阻む結界* | 木に対する結界 | Ward against Wood |
 | ヘルバーム | レーゴー | 30 | *歩む木を解き放つ* | — | Freeing the Striding Tree |
 | ヘルバーム | レーゴー | 45 | *木々の評定を召す* | 木々の評議を招集する | Calling the Council of the Trees |
-| ヘルバーム | レーゴー | 汎用 | *森の妖精を阻む結界* | 森の妖精に対する結界 | Ward against Faeries of the Wood |
+| ヘルバーム | レーゴー | 可変 | *森の妖精を阻む結界* | 森の妖精に対する結界 | Ward against Faeries of the Wood |
 | イグネム | クレオー | 3 | *月影* | 月光 | Moonbeam |
 | イグネム | クレオー | 5 | *炎の掌* | — | Palm of Flame |
 | イグネム | クレオー | 10 | *灼くる鍛冶場の熱* | 灼ける鍛冶炉の熱 | Heat of the Searing Forge |
@@ -234,7 +234,7 @@
 | イマーギネム | インテルレゴー | 20 | *遠き声を捉うる耳* | 遠き声を聞く耳 | The Ear for Distant Voices |
 | イマーギネム | インテルレゴー | 25 | *鷲の眼* | — | Eyes of the Eagle |
 | イマーギネム | インテルレゴー | 25 | *遠き像を招く* | 遠き像を呼び寄せる | Summoning the Distant Image |
-| イマーギネム | インテルレゴー | 汎用 | *真と偽の像を見分く* | 真と偽の像を見分ける | Discern the Images of Truth and Falsehood |
+| イマーギネム | インテルレゴー | 可変 | *真と偽の像を見分く* | 真と偽の像を見分ける | Discern the Images of Truth and Falsehood |
 | イマーギネム | ムートー | 5 | *香と草の味わい* | 香辛料と香草の味 | Taste of the Spices and Herbs |
 | イマーギネム | ムートー | 10 | *貴きものの気配* | 高貴なる威風のオーラ | Aura of Ennobled Presence |
 | イマーギネム | ムートー | 10 | *麗しき調べ* | 麗しき響きの音色 | Notes of a Delightful Sound |
@@ -247,14 +247,14 @@
 | イマーギネム | ペルドー | 20 | *目立つ印を消す* | 目立つ印を取り除く | Removal of the Conspicuous Sigil |
 | イマーギネム | ペルドー | 20 | *音を押し殺す静寂* | 押し殺された音の沈黙 | Silence of the Smothered Sound |
 | イマーギネム | ペルドー | 25 | *姿消ゆる室* | 不可視の部屋 | Chamber of Invisibility |
-| イマーギネム | ペルドー | 汎用 | *幻の像を祓う* | 幻の像を打ち消す | Dispel the Phantom Image |
+| イマーギネム | ペルドー | 可変 | *幻の像を祓う* | 幻の像を打ち消す | Dispel the Phantom Image |
 | イマーギネム | レーゴー | 10 | *ずれたる像の幻* | ずらされた像の幻影 | Illusion of the Shifted Image |
 | イマーギネム | レーゴー | 10 | *魔術師の横歩み* | — | Wizard's Sidestep |
 | イマーギネム | レーゴー | 30 | *囚われの声* | 囚われた声 | The Captive Voice |
 | イマーギネム | レーゴー | 30 | *狂える震えの惑わし* | 狂った震えの惑わし | Confusion of the Insane Vibrations |
 | イマーギネム | レーゴー | 35 | *魔術師から離れた像* | — | Image from the Wizard Torn |
 | イマーギネム | レーゴー | 50 | *置き違えられし城の幻* | 置き違えられた城の幻影 | Illusion of the Misplaced Castle |
-| イマーギネム | レーゴー | 汎用 | *移されし像を戻す* | 動かされた像を元に戻す | Restore the Moved Image |
+| イマーギネム | レーゴー | 可変 | *移されし像を戻す* | 動かされた像を元に戻す | Restore the Moved Image |
 | メンテム | クレオー | 10 | *破られぬ静寂の言の葉* | 破られぬ沈黙の言葉 | Words of the Unbroken Silence |
 | メンテム | クレオー | 15 | *震う心の怯え* | 震える心の恐慌 | Panic of the Trembling Heart |
 | メンテム | クレオー | 15 | *兆す怒り* | 募る怒り | Rising Ire |
@@ -282,7 +282,7 @@
 | メンテム | ペルドー | 25 | *情を失う* | 失われた情熱の感覚 | Passion's Lost Feeling |
 | メンテム | ペルドー | 40 | *黒き囁き* | — | Black Whisper |
 | メンテム | ペルドー | 65 | *意志を毒す* | 意志を毒する | Poisoning the Will |
-| メンテム | ペルドー | 汎用 | *憑く霊を鎮む* | 憑く霊を鎮める | Lay to Rest the Haunting Spirit |
+| メンテム | ペルドー | 可変 | *憑く霊を鎮む* | 憑く霊を鎮める | Lay to Rest the Haunting Spirit |
 | メンテム | レーゴー | 10 | *眠りへの誘い* | — | The Call to Slumber |
 | メンテム | レーゴー | 10 | *目覚めの指鳴らし* | — | Snap of Awakening |
 | メンテム | レーゴー | 15 | *痺れし心の惑い* | 麻痺した意志の惑乱 | Confusion of the Numbed Will |
@@ -298,7 +298,7 @@
 | メンテム | レーゴー | 40 | *亡き者を呼ばう呪言* | 死者を召喚する呪唱 | Incantation of Summoning the Dead |
 | メンテム | レーゴー | 40 | *覆われし谷* | 覆われた谷 | The Shrouded Glen |
 | メンテム | レーゴー | 55 | *二つの心の入れ替え* | 二つの心の交換 | Exchange of the Two Minds |
-| メンテム | レーゴー | 汎用 | *霊を阻む環* | 霊に対する防ぎの環 | Ring of Warding against Spirits |
+| メンテム | レーゴー | 可変 | *霊を阻む環* | 霊に対する防ぎの環 | Ring of Warding against Spirits |
 | テルラーム | インテルレゴー | 4 | *純銀を探る* | — | Probe for Pure Silver |
 | テルラーム | インテルレゴー | 10 | *悠久の眼* | — | Eyes of the Eons |
 | テルラーム | インテルレゴー | 15 | *危うき地を見る眼* | 危うき地形を見る眼 | Eyes of the Treacherous Terrain |
@@ -335,38 +335,38 @@
 | テルラーム | レーゴー | 30 | *大地の震え* | 大地の震動 | Earth Shock |
 | テルラーム | レーゴー | 30 | *裂け割るる大地* | 引き裂かれた大地 | The Earth Split Asunder |
 | テルラーム | レーゴー | 75 | *ヘルメスの門* | — | Hermes' Portal |
-| テルラーム | レーゴー | 汎用 | *山の妖精を阻む結界* | 山の妖精に対する結界 | Ward against Faeries of the Mountain |
+| テルラーム | レーゴー | 可変 | *山の妖精を阻む結界* | 山の妖精に対する結界 | Ward against Faeries of the Mountain |
 | ウィーム | クレオー | 15 | *幻の天禀* | — | The Phantom Gift |
 | ウィーム | クレオー | 30 | *エニグマの賜物* | — | The Enigma's Gift |
-| ウィーム | クレオー | 汎用 | *褪せし糸を蘇らす* | 褪せた糸を蘇らせる | Restore the Faded Threads |
-| ウィーム | クレオー | 汎用 | *偽りの判じの殻* | 偽りの判定の殻 | Shell of False Determinations |
-| ウィーム | クレオー | 汎用 | *朧なる神秘の殻* | 不透明な神秘の殻 | Shell of Opaque Mysteries |
+| ウィーム | クレオー | 可変 | *褪せし糸を蘇らす* | 褪せた糸を蘇らせる | Restore the Faded Threads |
+| ウィーム | クレオー | 可変 | *偽りの判じの殻* | 偽りの判定の殻 | Shell of False Determinations |
+| ウィーム | クレオー | 可変 | *朧なる神秘の殻* | 不透明な神秘の殻 | Shell of Opaque Mysteries |
 | ウィーム | インテルレゴー | 2 | *魔力を覚る* | 魔力の感知 | Sense of Magical Power |
 | ウィーム | インテルレゴー | 5 | *魔法の重さを量る天秤* | 魔法の重さの天秤 | Scales of the Magical Weight |
 | ウィーム | インテルレゴー | 5 | *ウィースの性を覚る* | ウィースの性質を感じ取る | Sense the Nature of Vis |
 | ウィーム | インテルレゴー | 20 | *妖精の帳を貫く* | — | Piercing the Faerie Veil |
 | ウィーム | インテルレゴー | 30 | *残り漂う魔法を覚る* | 残り漂う魔法の感知 | Sense of the Lingering Magic |
 | ウィーム | インテルレゴー | 40 | *働く魔法を見る眼* | 働く魔法の視覚 | Sight of the Active Magics |
-| ウィーム | インテルレゴー | 汎用 | *見えざる眼を露わにす* | 見えざる眼を露わにする | The Invisible Eye Revealed |
-| ウィーム | ムートー | 汎用 | *対立の鏡［形相］* | — | Mirror of Opposition (Form) |
-| ウィーム | ムートー | 汎用 | *魔法を覆う帳* | 魔法を覆い隠す | Shroud Magic |
-| ウィーム | ムートー | 汎用 | *術者の二叉* | 術者の熊手 | The Sorcerer's Fork |
-| ウィーム | ムートー | 汎用 | *魔術師の増強［形相］* | — | Wizard's Boost (Form) |
-| ウィーム | ムートー | 汎用 | *魔術師の同調* | — | Wizard's Communion |
-| ウィーム | ムートー | 汎用 | *魔術師の届き［形相］* | — | Wizard's Reach (Form) |
-| ウィーム | ムートー | 汎用 | *魔術師の徹夜祷* | — | Wizard's Vigil |
-| ウィーム | ペルドー | 汎用 | *悪魔の永久の忘却* | 悪魔の永遠の忘却 | Demon's Eternal Oblivion |
-| ウィーム | ペルドー | 汎用 | *呪付を解く* | 呪付解除 | Disenchant |
-| ウィーム | ペルドー | 汎用 | *魔法の匂いを覆う* | 魔法の匂いを覆い隠す | Masking the Odor of Magic |
-| ウィーム | ペルドー | 汎用 | *［形相］の織りを解く* | — | Unravelling the Fabric of (Form) |
-| ウィーム | ペルドー | 汎用 | *世俗の静寂を運ぶ風* | 世俗の沈黙の風 | Wind of Mundane Silence |
+| ウィーム | インテルレゴー | 可変 | *見えざる眼を露わにす* | 見えざる眼を露わにする | The Invisible Eye Revealed |
+| ウィーム | ムートー | 可変 | *対立の鏡［形相］* | — | Mirror of Opposition (Form) |
+| ウィーム | ムートー | 可変 | *魔法を覆う帳* | 魔法を覆い隠す | Shroud Magic |
+| ウィーム | ムートー | 可変 | *術者の二叉* | 術者の熊手 | The Sorcerer's Fork |
+| ウィーム | ムートー | 可変 | *魔術師の増強［形相］* | — | Wizard's Boost (Form) |
+| ウィーム | ムートー | 可変 | *魔術師の同調* | — | Wizard's Communion |
+| ウィーム | ムートー | 可変 | *魔術師の届き［形相］* | — | Wizard's Reach (Form) |
+| ウィーム | ムートー | 可変 | *魔術師の徹夜祷* | — | Wizard's Vigil |
+| ウィーム | ペルドー | 可変 | *悪魔の永久の忘却* | 悪魔の永遠の忘却 | Demon's Eternal Oblivion |
+| ウィーム | ペルドー | 可変 | *呪付を解く* | 呪付解除 | Disenchant |
+| ウィーム | ペルドー | 可変 | *魔法の匂いを覆う* | 魔法の匂いを覆い隠す | Masking the Odor of Magic |
+| ウィーム | ペルドー | 可変 | *［形相］の織りを解く* | — | Unravelling the Fabric of (Form) |
+| ウィーム | ペルドー | 可変 | *世俗の静寂を運ぶ風* | 世俗の沈黙の風 | Wind of Mundane Silence |
 | ウィーム | レーゴー | 15 | *獣の精を集む* | 獣の精髄を集める | Gather the Essence of the Beast |
-| ウィーム | レーゴー | 汎用 | *炉辺のアエギス* | — | Aegis of the Hearth |
-| ウィーム | レーゴー | 汎用 | *悪魔を阻む円環の結界* | 悪魔に対する円環の結界 | Circular Ward against Demons |
-| ウィーム | レーゴー | 汎用 | *手のかかる呪文を保つ* | 強要する呪文の維持 | Maintaining the Demanding Spell |
-| ウィーム | レーゴー | 汎用 | *触れざる隧道を開く* | — | Opening the Intangible Tunnel |
-| ウィーム | レーゴー | 汎用 | *魔術師の手業を抑える* | — | Suppressing the Wizard's Handiwork |
-| ウィーム | レーゴー | 汎用 | *見張りの結界* | — | Watching Ward |
+| ウィーム | レーゴー | 可変 | *炉辺のアエギス* | — | Aegis of the Hearth |
+| ウィーム | レーゴー | 可変 | *悪魔を阻む円環の結界* | 悪魔に対する円環の結界 | Circular Ward against Demons |
+| ウィーム | レーゴー | 可変 | *手のかかる呪文を保つ* | 強要する呪文の維持 | Maintaining the Demanding Spell |
+| ウィーム | レーゴー | 可変 | *触れざる隧道を開く* | — | Opening the Intangible Tunnel |
+| ウィーム | レーゴー | 可変 | *魔術師の手業を抑える* | — | Suppressing the Wizard's Handiwork |
+| ウィーム | レーゴー | 可変 | *見張りの結界* | — | Watching Ward |
 
 ## 内訳
 

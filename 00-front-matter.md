@@ -14,37 +14,35 @@
 
 ### Markdown版の便利リンク
 
-[目次](#目次)<br>
-[詳細キャラクター作成](03-characters.md#詳細キャラクター作成)<br>
-[《美点》一覧](04-virtues-and-flaws.md#美点一覧)<br>
-[《欠点》一覧](04-virtues-and-flaws.md#欠点一覧)<br>
-[〈能力〉一覧](05-abilities.md#能力一覧)<br>
+[目次](#0_table-of-contents)<br>
+[詳細キャラクター作成](03-characters.md#3_detailed-character-creation)<br>
+[《美点》一覧](04-virtues-and-flaws.md#4_list-of-virtues)<br>
+[《欠点》一覧](04-virtues-and-flaws.md#4_list-of-flaws)<br>
+[〈能力〉一覧](05-abilities.md#5_ability-list)<br>
 
-[秘術の実験](08-laboratory.md#秘術の実験)<br>
-[呪文の設計](09-spells.md#呪文の設計)<br>
+[秘術の実験](08-laboratory.md#8_arcane-experimentation)<br>
+[呪文の設計](09-spells.md#9_spell-design)<br>
 
-[アニマールの呪文](09-spells.md#アニマールの呪文)<br>
-[アクアームの呪文](09-spells.md#アクアームの呪文)<br>
-[アウラームの呪文](09-spells.md#アウラームの呪文)<br>
-[コルプースの呪文](09-spells.md#コルプースの呪文)<br>
-[ヘルバームの呪文](09-spells.md#ヘルバームの呪文)<br>
-[イグネムの呪文](09-spells.md#イグネムの呪文)<br>
-[イマーギネムの呪文](09-spells.md#イマーギネムの呪文)<br>
-[メンテムの呪文](09-spells.md#メンテムの呪文)<br>
-[テルラームの呪文](09-spells.md#テルラームの呪文)<br>
-[ウィームの呪文](09-spells.md#ウィームの呪文)<br>
+[アニマールの呪文](09-spells.md#9_animal-spells)<br>
+[アクアームの呪文](09-spells.md#9_aquam-spells)<br>
+[アウラームの呪文](09-spells.md#9_auram-spells)<br>
+[コルプースの呪文](09-spells.md#9_corpus-spells)<br>
+[ヘルバームの呪文](09-spells.md#9_herbam-spells)<br>
+[イグネムの呪文](09-spells.md#9_ignem-spells)<br>
+[イマーギネムの呪文](09-spells.md#9_imaginem-spells)<br>
+[メンテムの呪文](09-spells.md#9_mentem-spells)<br>
+[テルラームの呪文](09-spells.md#9_terram-spells)<br>
+[ウィームの呪文](09-spells.md#9_vim-spells)<br>
 
-[リファレンスガイド](18-reference-guide.md#リファレンスガイド)<br>
-[戦闘ルールの参照](18-reference-guide.md#戦闘ルール)<br>
-[魔術ルールの参照](18-reference-guide.md#魔術ルール)<br>
-[研究室ルールの参照](18-reference-guide.md#研究室ルール)<br>
+[リファレンスガイド](18-reference-guide.md#18_reference-guide)<br>
+[戦闘ルールの参照](18-reference-guide.md#18_combat-rules)<br>
+[魔術ルールの参照](18-reference-guide.md#18_magic-rules)<br>
+[研究室ルールの参照](18-reference-guide.md#18_laboratory-rules)<br>
 
-[呪文索引](18-reference-guide.md#呪文索引)<br>
-[呪文指針索引](18-reference-guide.md#呪文指針索引)<br>
-[幻獣誌索引](18-reference-guide.md#幻獣誌索引)<br>
-[伝統的索引](18-reference-guide.md#伝統的索引)<br>
-
-*訳注:上の便利リンクは、行き先の見出しがある章のファイルを指すよう書き換えてある。原文では `[『アルス・マギカ』オープン・ライセンス](#ars-magica-open-license)` が存在しない見出しを指していたため、実際の見出し「The Ars Magica Open License」に合わせて修正した。リンクの扱い全般については「リファレンスガイド」末尾の訳注を参照。*
+[呪文索引](18-reference-guide.md#18_spells-index)<br>
+[呪文指針索引](18-reference-guide.md#18_spell-guidelines-index)<br>
+[幻獣誌索引](18-reference-guide.md#18_bestiary-index)<br>
+[伝統的索引](18-reference-guide.md#18_traditional-index)<br>
 
 ### 原版PDFで見つかった問題
 
@@ -148,8 +146,6 @@ Christian Rosenkjaer Andersen, Jason Brennan, Volker Bürkel, Evangeline Cheng, 
 **［参考訳］**©2025 Trident, Inc., d/b/a Atlas Games®. 無断転載を禁じる。Ars Magica および Mythic Europe は Trident, Inc. の商標であり、Atlas Games は同社の登録商標である。Order of Hermes、Tremere、Doissetep、Grimgroth は Paradox Interactive AB の商標であり、許諾を得て使用している。本著作物は国際著作権法により保護されており、発行者の書面による同意なく、その全部または一部を複製することはできない。
 
 初刷、2025年。Atlas Games, 202 3rd Ave, Proctor MN 55810, USA.
-
-*訳注:上記の著作権・商標表示は法的な文言であるため原文を保持し、参考訳を併記した。効力を持つのは原文である。なお本書の本文は「Markdown版について」に記したとおり CC-BY-SA 4.0 のもとで許諾されており、同ライセンスは出典表示と同一ライセンスでの継承を条件に翻訳を含む改変・再配布を認めている。*
 
 『アルス・マギカ』のプレイヤーは活気ある愛好者の共同体を形づくっている。アトラス・ゲームズが運営する掲示板やDiscordでの議論、redcap.org の Project Redcap によるゲーム資料の集積、そして patreon.com や drivethrurpg.com における『アルス・マギカ』オープン・ライセンスのもとでの自作の公開などである。詳しくは……
 
@@ -294,35 +290,35 @@ ISBN: 978-1-58978-251-8
 | ウィキメディア・コモンズ | 96, 119, 252, 308, 392, 463, 505 |
 | 各種の出典 | 135, 159, 186, 257, 298, 316, 324, 361, 398 |
 
-## 目次
+## 目次 {#0_table-of-contents}
 
 **クレジット**<br>
 **追悼**<br>
 **序文**<br>
 **図版一覧**<br>
-[**第1章　序論**](01-introduction.md#第1章序論)<br>
-[**第2章　ヘルメス魔術団**](02-the-order-of-hermes.md#第2章ヘルメス魔術団)<br>
-[**第3章　キャラクター**](03-characters.md#第3章キャラクター)<br>
-[**第4章　《美点》と《欠点》**](04-virtues-and-flaws.md#第4章美点と欠点)<br>
-[**第5章　〈能力〉**](05-abilities.md#第5章能力)<br>
-[**第6章　コヴナント**](06-covenants.md#第6章コヴナント)<br>
-[**第7章　ヘルメス魔術**](07-hermetic-magic.md#第7章ヘルメス魔術)<br>
-[**第8章　研究室**](08-laboratory.md#第8章研究室)<br>
-[**第9章　呪文**](09-spells.md#第9章呪文)<br>
-[**第10章　長期の出来事**](10-long-term-events.md#第10章長期の出来事)<br>
-[**第11章　障害**](11-obstacles.md#第11章障害)<br>
-[**第12章　圏域**](12-realms.md#第12章圏域)<br>
-[**第13章　幻獣誌**](13-bestiary.md#第13章幻獣誌)<br>
+[**第1章　はじめに**](01-introduction.md#1_introduction)<br>
+[**第2章　ヘルメス魔術団**](02-the-order-of-hermes.md#2_order-of-hermes)<br>
+[**第3章　キャラクター**](03-characters.md#3_characters)<br>
+[**第4章　《美点》と《欠点》**](04-virtues-and-flaws.md#4_virtues-and-flaws)<br>
+[**第5章　〈能力〉**](05-abilities.md#5_abilities)<br>
+[**第6章　コヴナント**](06-covenants.md#6_covenants)<br>
+[**第7章　ヘルメス魔術**](07-hermetic-magic.md#7_hermetic-magic)<br>
+[**第8章　研究室**](08-laboratory.md#8_laboratory)<br>
+[**第9章　呪文**](09-spells.md#9_spells)<br>
+[**第10章　長期の出来事**](10-long-term-events.md#10_long-term-events)<br>
+[**第11章　障害**](11-obstacles.md#11_obstacles)<br>
+[**第12章　圏域**](12-realms.md#12_realms)<br>
+[**第13章　幻獣誌**](13-bestiary.md#13_bestiary)<br>
 伝承ヨーロッパの地図<br>
-[**第14章　伝承ヨーロッパ**](14-mythic-europe.md#第14章伝承ヨーロッパ)<br>
-[**第15章　物語**](15-stories.md#第15章物語)<br>
-[**第16章　サーガ**](16-sagas.md#第16章サーガ)<br>
-[**付録A　編者あとがき**](17-appendices.md#編者あとがき)<br>
-[**付録B　『アルス・マギカ』オープン・ライセンス**](17-appendices.md#アルスマギカオープンライセンス)<br>
-[**付録C　第四版からの移行**](17-appendices.md#第四版からの移行)<br>
-[**付録D　リファレンスガイド**](18-reference-guide.md#リファレンスガイド)<br>
-[**付録E　呪文索引**](18-reference-guide.md#呪文索引)<br>
-[**付録G　伝統的索引**](18-reference-guide.md#伝統的索引)<br>
+[**第14章　伝承ヨーロッパ**](14-mythic-europe.md#14_mythic-europe)<br>
+[**第15章　物語**](15-stories.md#15_stories)<br>
+[**第16章　サーガ**](16-sagas.md#16_sagas)<br>
+[**付録A　編者あとがき**](17-appendices.md#17_editors-note)<br>
+[**付録B　『アルス・マギカ』オープン・ライセンス**](17-appendices.md#17_ars-magica-open-license)<br>
+[**付録C　第四版からの移行**](17-appendices.md#17_fourth-edition-conversion)<br>
+[**付録D　リファレンスガイド**](18-reference-guide.md#18_reference-guide)<br>
+[**付録E　呪文索引**](18-reference-guide.md#18_spells-index)<br>
+[**付録G　伝統的索引**](18-reference-guide.md#18_traditional-index)<br>
 付録H　キャラクターシート<br>
 付録I　第五版製品群<br>
 

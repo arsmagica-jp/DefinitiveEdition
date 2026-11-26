@@ -1,6 +1,6 @@
 # 付録
 
-## 編者あとがき
+## 編者あとがき {#17_editors-note}
 
 10年近く前、私は 『Dies Irae』 のあとがきを書き、そこでこれは「私がライン・エディターとして手掛ける『**アルス・マギカ**』第五版製品群の最後の1冊」であると述べた。
 
@@ -26,7 +26,7 @@
 
 ――デイヴィッド・チャート　『アルス・マギカ』第五版ライン・エディター　2024年秋
 
-## 『アルス・マギカ』オープン・ライセンス
+## 『アルス・マギカ』オープン・ライセンス {#17_ars-magica-open-license}
 
 ### オープン・ライセンスとは何か
 
@@ -50,7 +50,7 @@
 
 ### ATLAS-GAMES.COM/OPENARS
 
-## 第四版からの移行
+## 第四版からの移行 {#17_fourth-edition-conversion}
 
 『アルス・マギカ』第四版から第五版へ移行するのは良い考えである。長年にわたるルール上の問題の多くが修正されているからである。しかしそれは、何が変わったのかという問いを生む。これには2つの成り立つ短い答えがある。
 
@@ -68,7 +68,7 @@
 
 #### 背景
 
-ヘルメスの12の流派は今や3つの群に分かれている。4つは「秘儀教団」、4つは「真正の系譜」、4つは「ソキエタス」、すなわち関心を同じくするマギの集まりである。ただし流派そのものは以前と同じである。
+ヘルメスの12の流派は今や3つの群に分かれている。4つは「秘儀結社」、4つは「正統継承派」、4つは「ソキエタス」、すなわち関心を同じくするマギの集まりである。ただし流派そのものは以前と同じである。
 
 それを超えては、背景はほとんど変わっていない。ヘルメスの魔術団の章と伝承ヨーロッパの章は完全に書き直されたが、狙いは異なることを述べることではなく、より明瞭に述べることであった。
 
@@ -140,6 +140,6 @@
 
 **黄昏:**黄昏点の数を三で割り、これを歪曲度として使う。
 
----
-
-**訳注:**「オープン・ライセンス」の節の3つの小見出しは、原文ではそれぞれ "That Is the Open License?"、"Why Release the Same as Open License?"、"That Does This Mean for Ars Magica?" となっている。前二者は明らかに "What Is..."、"Why Release the Game as..." の、後者は "What Does..." の誤りと判断し、意図された意味で訳出した。
+<!---
+*Based on the material for Ars Magica, ©1993–2024, licensed by Trident, Inc. d/b/a Atlas Games®, under [Creative Commons Attribution-ShareAlike 4.0 International license 4.0](https://creativecommons.org/licenses/by-sa/4.0/) ("CC-BY-SA 4.0"). Order of Hermes, Tremere, Doissetep, and Grimgroth are trademarks of Paradox Interactive AB and are used with permission.*
+--->
