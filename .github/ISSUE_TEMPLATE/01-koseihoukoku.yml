@@ -15,7 +15,7 @@ body:
       label: ファイル
       options:
         - 00-front-matter.md（前付け）
-        - 01-introduction.md（序論）
+        - 01-introduction.md（はじめに）
         - 02-the-order-of-hermes.md（ヘルメス魔術団）
         - 03-characters.md（キャラクター）
         - 04-virtues-and-flaws.md（美点と欠点）

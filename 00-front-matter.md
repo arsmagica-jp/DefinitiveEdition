@@ -23,16 +23,16 @@
 [秘術の実験](08-laboratory.md#8_arcane-experimentation)<br>
 [呪文の設計](09-spells.md#9_spell-design)<br>
 
-[アニマールの呪文](09-spells.md#9_animal-spells)<br>
-[アクアームの呪文](09-spells.md#9_aquam-spells)<br>
-[アウラームの呪文](09-spells.md#9_auram-spells)<br>
-[コルプースの呪文](09-spells.md#9_corpus-spells)<br>
-[ヘルバームの呪文](09-spells.md#9_herbam-spells)<br>
-[イグネムの呪文](09-spells.md#9_ignem-spells)<br>
-[イマーギネムの呪文](09-spells.md#9_imaginem-spells)<br>
-[メンテムの呪文](09-spells.md#9_mentem-spells)<br>
-[テルラームの呪文](09-spells.md#9_terram-spells)<br>
-[ウィームの呪文](09-spells.md#9_vim-spells)<br>
+[Animalの呪文](09-spells.md#9_animal-spells)<br>
+[Aquamの呪文](09-spells.md#9_aquam-spells)<br>
+[Auramの呪文](09-spells.md#9_auram-spells)<br>
+[Corpusの呪文](09-spells.md#9_corpus-spells)<br>
+[Herbamの呪文](09-spells.md#9_herbam-spells)<br>
+[Ignemの呪文](09-spells.md#9_ignem-spells)<br>
+[Imaginemの呪文](09-spells.md#9_imaginem-spells)<br>
+[Mentemの呪文](09-spells.md#9_mentem-spells)<br>
+[Terramの呪文](09-spells.md#9_terram-spells)<br>
+[Vimの呪文](09-spells.md#9_vim-spells)<br>
 
 [リファレンスガイド](18-reference-guide.md#18_reference-guide)<br>
 [戦闘ルールの参照](18-reference-guide.md#18_combat-rules)<br>
@@ -40,7 +40,7 @@
 [研究室ルールの参照](18-reference-guide.md#18_laboratory-rules)<br>
 
 [呪文索引](18-reference-guide.md#18_spells-index)<br>
-[呪文指針索引](18-reference-guide.md#18_spell-guidelines-index)<br>
+[呪文ガイドライン索引](18-reference-guide.md#18_spell-guidelines-index)<br>
 [幻獣誌索引](18-reference-guide.md#18_bestiary-index)<br>
 [伝統的索引](18-reference-guide.md#18_traditional-index)<br>
 
@@ -51,7 +51,7 @@
 - 16ページ:トレメーレ派の投票印について314ページへの参照があるが、おそらく224ページが正しい（修正済み）
 - 263ページ:「詠唱板」の節が、本文中に表が入り込む妙な形になっている（修正済み）
 - 275ページ:特別な結果の節が原版ではやや乱れて見える（呪付物の実験による調査から、見出しなしにいきなり全体の結果へ移っている。デイヴィッド・チャート曰く「見出しが囲み記事に取り込まれてしまい、本文側に置き直されなかった」。この流れの問題はMarkdown版で修正済み）
-- 325ページ:クレオー・アウラームの指針。最下部の箇条書きが「レベル25」の下に字下げされている（修正済み）
+- 325ページ:Creo Auramのガイドライン。最下部の箇条書きが「レベル25」の下に字下げされている（修正済み）
 - 「unravelling」（英国綴り）と「unraveling」（米国綴り）の不統一。本書全体でそれぞれ三箇所ずつ（未修正だが、リンクの都合上おそらく統一すべきである）
 
 索引で見つかった問題（558〜568ページ）:
@@ -221,7 +221,7 @@ ISBN: 978-1-58978-251-8
 
 即興魔術が好きだ。指を鳴らして焚き火に火を灯すといった小さなことができずに、本物の魔術師だと言えるだろうか。
 
-魔法の術法の「動詞+目的語」の仕組みが好きだ。十五の術法が組み合わさって五十の動詞・目的語の対を成すところが好きだ。「クレオー・イグネム」という響きが好きだ。
+魔法の術法の「動詞+目的語」の仕組みが好きだ。十五の術法が組み合わさって五十の動詞・目的語の対を成すところが好きだ。「Creo Ignem」という響きが好きだ。
 
 このゲームがラテン語を使うところが好きだ。私は語源好きなのである。
 
