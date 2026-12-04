@@ -6,11 +6,12 @@ Definitive Edition の翻訳リポジトリです。
 2026年12月29日（火）コミックマーケット109 西な14b「氷川TRPG研究室」にて頒布いたします。
 
 ### 第1巻 基本ルール
-第1-6章、第10-12章 288ページ
 
 ```
-![](resources/ars-magica-I-gold-full-cover-B5-300dpi.jpg)
+第1-6章、第10-12章 288ページ
 ```
+
+![](resources/ars-magica-I-gold-full-cover-B5-300dpi.jpg)
 
 ### 第2巻 魔法ルール
 
