@@ -46,13 +46,13 @@
 
 | 手段 | 速さ |
 |------|-------|
-| 徒歩\* | 1日20マイル |
-| 騎馬の使者\* | 1日30マイル |
-| 騎馬の使者（急ぎ）\* | 1日50マイル |
-| 騎馬の使者（替え馬あり）\* | 1日100マイル |
-| 海上の船\* | 1日30マイル |
+| 徒歩※ | 1日20マイル |
+| 騎馬の使者※ | 1日30マイル |
+| 騎馬の使者（急ぎ）※ | 1日50マイル |
+| 騎馬の使者（替え馬あり）※ | 1日100マイル |
+| 海上の船※ | 1日30マイル |
 
-*\* 大人数の集団はより遅い。*
+*※ 大人数の集団はより遅い。*
 
 ### 運搬負荷
 
@@ -62,9 +62,9 @@
 
 **【筋力】+1以上のキャラクターの運搬負荷＝運搬総量-【筋力】（最低0）**
 
-**\* 運動を伴う活動と呪文の行使から差し引く。*
+**※ 運動を伴う活動と呪文の行使から差し引く。*
 
-**\* 多くが武器と鎧によるものであれば、戦闘合計値からは差し引かない。*
+**※ 多くが武器と鎧によるものであれば、戦闘合計値からは差し引かない。*
 
 | 荷重値の合計 | 運搬総量 |
 |------------|--------|
@@ -109,7 +109,7 @@
 
 - 特筆すべき行いを為すことで「評判」1を得る。
 - 「評判」を〈能力〉として扱い、特筆すべき行いのそれぞれを経験点1点として扱うことで「評判」を上げる。
-- 新たな「評判」を作ることで「評判」を下げる（決定版28ページ参照）。
+- 新たな「評判」を作ることで「評判」を下げる（決定版{{pageref:3_reputations}}ページ参照）。
 
 #### 評判の目標値
 
@@ -246,7 +246,7 @@
 | 重度の寒さ（華氏-20度／摂氏-29度） | 30分 |
 | 危機的な寒さ（華氏-40度／摂氏-40度） | 15分 |
 
-*\* 寒さについては Rival Magic 105ページにある。*
+*※ 寒さについては Rival Magic 105ページにある。*
 
 ## 戦闘ルール {#18_combat-rules}
 
@@ -309,12 +309,12 @@
 | 投斧 | 投擲武器 | 0 | +2 | 0 | +6 | 5 | 0 | 1 | 標準 |
 | 投槍 | 投擲武器 | 0 | +2 | 0 | +5 | 10 | 0 | 1 | 標準 |
 | 小刀 | 投擲武器 | 0 | +1 | 0 | +2 | 5 | -2 | 0 | 安価 |
-| 投石紐\* | 投擲武器 | -3 | +1 | 0 | +4 | 20 | -3 | 0 | 安価 |
+| 投石紐※ | 投擲武器 | -3 | +1 | 0 | +4 | 20 | -3 | 0 | 安価 |
 | 石 | 投擲武器 | 0 | +1 | 0 | +2 | 5 | -1 | 1 | 安価 |
-| 長弓\* | 弓 | -2 | +4 | 0 | +8 | 30 | +2 | 2 | 高価 |
-| 短弓\* | 弓 | -1 | +3 | 0 | +6 | 15 | -1 | 2 | 標準 |
+| 長弓※ | 弓 | -2 | +4 | 0 | +8 | 30 | +2 | 2 | 高価 |
+| 短弓※ | 弓 | -1 | +3 | 0 | +6 | 15 | -1 | 2 | 標準 |
 
-\* 装填と射撃に両手が空いている必要がある。
+※ 装填と射撃に両手が空いている必要がある。
 
 **〈能力〉:**この武器を使うのに必要な武器の〈能力〉。
 
@@ -330,7 +330,7 @@
 
 **筋力:**その武器を使うのに必要な最低の【筋力】。武器と盾の最低【筋力】の要件は別々に満たさなければならない。
 
-**荷重値:**その武器が運搬負荷に加える寄与（{{pageref:2_lex-hermae}}ページ／403ページ）。弓と投石紐については、しかるべき弾薬の荷重値を含む。
+**荷重値:**その武器が運搬負荷に加える寄与（20ページ／{{pageref:11_encumbrance}}ページ）。弓と投石紐については、しかるべき弾薬の荷重値を含む。
 
 **費用:**その武器の値の大まかな目安。高価な武器ほど優れている。
 
@@ -359,14 +359,14 @@
 | 拳 | 格闘 | 0 | 0 | 0 | 0 | 該当なし | 0 | 該当なし |
 | 蹴り | 格闘 | -1 | 0 | -1 | +3 | 該当なし | 0 | 該当なし |
 | 籠手 | 格闘 | 0 | 0 | +1 | +2 | -3 | 0 | 安価 |
-| 殴打具\* | 格闘 | 0 | +2 | 0 | +2 | -2 | 1 | 安価 |
+| 殴打具※ | 格闘 | 0 | +2 | 0 | +2 | -2 | 1 | 安価 |
 | 短剣 | 格闘 | 0 | +2 | 0 | +3 | -3 | 0 | 安価 |
 | 小刀 | 格闘 | 0 | +1 | 0 | +2 | -6 | 0 | 安価 |
 | 斧 | 片手武器 | +1 | +4 | 0 | +6 | 0 | 1 | 標準 |
 | 棍棒 | 片手武器 | +1 | +2 | +1 | +3 | -2 | 1 | 安価 |
 | 手斧 | 片手武器 | 0 | +3 | 0 | +4 | -2 | 1 | 安価 |
 | 騎槍 | 片手武器 | +2 | +4 | 0 | +5 | 0 | 2 | 標準 |
-| メイス\*\* | 片手武器 | +1 | +3 | 0 | +8 | 0 | 2 | 標準 |
+| メイス※※ | 片手武器 | +1 | +3 | 0 | +8 | 0 | 2 | 標準 |
 | 鎖付きメイス | 片手武器 | +2 | +3 | 0 | +7 | 0 | 2 | 標準 |
 | 短槍 | 片手武器 | +2 | +2 | 0 | +5 | -1 | 1 | 安価 |
 | 短剣（ショートソード） | 片手武器 | +1 | +3 | +1 | +5 | -1 | 1 | 標準 |
@@ -379,14 +379,14 @@
 | 殻竿 | 両手武器 | +1 | +3 | +1 | +8 | 0 | 2 | 安価 |
 | ポールアーム | 両手武器 | +3 | +4 | +1 | +8 | 0 | 2 | 標準 |
 | ポールアクス | 両手武器 | +1 | +5 | 0 | +11 | +1 | 2 | 標準 |
-| 長槍\*\*\* | 両手武器 | +3 | +3 | +1 | +7 | 0 | 3 | 安価 |
+| 長槍※※※ | 両手武器 | +3 | +3 | +1 | +7 | 0 | 3 | 安価 |
 | 大剣 | 両手武器 | +2 | +5 | +2 | +9 | +1 | 2 | 高価 |
 | 杖 | 両手武器 | +2 | +3 | +3 | +2 | -1 | 2 | 安価 |
 | 戦鎚 | 両手武器 | 0 | +6 | 0 | +12 | +2 | 3 | 標準 |
 
-\* 岩や手道具といった、間に合わせの叩く武器はすべてこれに当たる。<br>
-\*\* 棘付きの棍棒、軍用槌、その他の叩く武器を含む。<br>
-\*\*\* 下馬して使う場合の騎槍を含む。
+※ 岩や手道具といった、間に合わせの叩く武器はすべてこれに当たる。<br>
+※※ 棘付きの棍棒、軍用槌、その他の叩く武器を含む。<br>
+※※※ 下馬して使う場合の騎槍を含む。
 
 **〈能力〉:**この武器を使うのに必要な武器の〈能力〉。
 
@@ -400,7 +400,7 @@
 
 **筋力:**その武器を使うのに必要な最低の【筋力】。武器と盾の最低【筋力】の要件は別々に満たさなければならない。
 
-**荷重値:**その武器が運搬負荷に加える寄与（{{pageref:2_lex-hermae}}ページ／403ページ）。
+**荷重値:**その武器が運搬負荷に加える寄与（20ページ／{{pageref:11_encumbrance}}ページ）。
 
 **費用:**その武器の値の大まかな目安。高価な武器ほど優れている。
 
@@ -512,7 +512,7 @@
 
 **祭式行使の所要時間:**階級1つにつき15分
 
-*祭具と儀式の場については決定版218ページ参照。*
+*祭具と儀式の場については決定版{{pageref:7_ceremonial-casting}}ページ参照。*
 
 #### 呪文行使のボッチ・ダイス
 
@@ -574,7 +574,7 @@
 
 #### 魔法抵抗
 
-ヘルメスのマギ:形相+（〈パルマ・マギカ〉×5）+オーラ修正
+ヘルメス魔術団のマギ:形相+（〈パルマ・マギカ〉×5）+オーラ修正
 
 超常の生き物:実力値+オーラ修正
 
@@ -624,7 +624,7 @@
 
 #### 呪文の大きさ
 
-インテルレゴーの呪文は目標の大きさに影響されない。
+Intellegoの呪文は目標の大きさに影響されない。
 
 基本の「個人」:形相によって定まる
 
@@ -646,35 +646,35 @@
 
 **50立方インチ＝2パイント＝直径4インチの球**<br>
 **1000立方センチメートル＝1リットル＝直径12センチメートルの球**<br>
-アクアームの基本の「個人」5つ分（毒）、材質・大きさ表（97ページ／255ページ）の「小」の物体。
+Aquamの基本の「個人」5つ分（毒）、材質・大きさ表（97ページ／{{pageref:8_material-and-size-tables}}ページ）の「小」の物体。
 
 **500立方インチ＝2ガロン＝直径1フィートの球**<br>
 **10,000立方センチメートル＝10リットル＝直径30センチメートルの球**<br>
-テルラームの基本の「個人」3つ分（貴金属）、材質・大きさ表の「中」の物体。
+Terramの基本の「個人」3つ分（貴金属）、材質・大きさ表の「中」の物体。
 
 **3立方フィート＝20ガロン＝直径2フィートの球**<br>
 **0.1立方メートル＝100リットル＝直径60センチメートルの球**<br>
-テルラームの基本の「個人」3つ分（卑金属）、アクアームの基本の「個人」5つ分（腐食性）、材質・大きさ表の「大」の物体。
+Terramの基本の「個人」3つ分（卑金属）、Aquamの基本の「個人」5つ分（腐食性）、材質・大きさ表の「大」の物体。
 
 **1立方歩＝200ガロン＝直径4フィートの球**<br>
 **1立方メートル＝1000リットル＝直径1.2メートルの球**<br>
-イグネムの基本の「個人」、テルラームの基本の「個人」（石）、アクアームの基本の「個人」5つ分（加工された液体）、材質・大きさ表の「巨大」の物体。
+Ignemの基本の「個人」、Terramの基本の「個人」（石）、Aquamの基本の「個人」5つ分（加工された液体）、材質・大きさ表の「巨大」の物体。
 
 **10立方歩＝2000ガロン＝直径8フィートの球**<br>
 **10立方メートル＝10,000リットル＝直径3メートルの球**<br>
-テルラームの基本の「個人」（土）、アクアームの基本の「個人」5つ分（自然の液体）。
+Terramの基本の「個人」（土）、Aquamの基本の「個人」5つ分（自然の液体）。
 
 **100立方歩＝直径6歩の球**<br>
-アクアームの基本の「個人」5つ分（水）。
+Aquamの基本の「個人」5つ分（水）。
 
 **1000立方歩＝直径12歩の球**<br>
 高さ20歩でその半分の幅の円柱、高さ8歩でその2倍の幅の円柱、直径16歩でその半分の深さの水溜まり。
 
 #### 基本の「個人」
 
-**アニマール:**仔馬ほどの大きさの動物。サイズ+1以下。
+**Animal:**仔馬ほどの大きさの動物。サイズ+1以下。
 
-**アクアーム:**
+**Aquam:**
 
 水:差し渡し5歩、深さ2歩の水溜まり。
 
@@ -686,19 +686,19 @@
 
 毒:1回分。
 
-**アウラーム:**気象現象1つ［原文欠落］
+**Auram:**気象現象1つ［原文欠落］
 
-**コルプース:**成人の人間1人。サイズ+1まで。
+**Corpus:**成人の人間1人。サイズ+1まで。
 
-**ヘルバーム:**各方向に1歩の植物。
+**Herbam:**各方向に1歩の植物。
 
-**イグネム:**大きな焚き火、または大広間の炉の火。
+**Ignem:**大きな焚き火、または大広間の炉の火。
 
-**イマーギネム:**成人の人間1人を標準とし、その大きさの幻影、その程度の音量を生じるもの、など。
+**Imaginem:**成人の人間1人を標準とし、その大きさの幻影、その程度の音量を生じるもの、など。
 
-**メンテム:**目標「個人」のメンテムの効果にはサイズ修正が適用されない。「集団」の大きさは心の数によって定まる。容器の大きさは通常どおりに定まる。
+**Mentem:**目標「個人」のMentemの効果にはサイズ修正が適用されない。「集団」の大きさは心の数によって定まる。容器の大きさは通常どおりに定まる。
 
-**テルラーム:**
+**Terram:**
 
 砂・土・泥・粘土:10立方歩。
 
@@ -710,7 +710,7 @@
 
 宝石:1立方インチ。
 
-**ウィーム:**目標「個人」のウィームの効果にはサイズ修正が適用されない。「集団」の大きさは効果の数によって定まる。容器の大きさは通常どおりに定まる。
+**Vim:**目標「個人」のVimの効果にはサイズ修正が適用されない。「集団」の大きさは効果の数によって定まる。容器の大きさは通常どおりに定まる。
 
 #### 射程・持続時間・目標
 
@@ -732,7 +732,7 @@
 | 数か月 | 髪1本、お気に入りの道具や衣服、特定の場所の木片、鳥の羽根1枚、爬虫類の鱗1枚。 |
 | 数年 | 魔器、特定の場所の岩や金属、血、髪の束、鳥の羽根の束、爬虫類の鱗の束。 |
 | 数十年 | 身体の一部。 |
-| 無期限 | ヘルメスの使い魔（主人への媒体）、ヘルメスのマギ（使い魔への媒体）、ヘルメスのタリスマン（作り手への媒体）、固定された魔導媒体（94ページ／250ページ「魔導媒体を固定する」参照）。 |
+| 無期限 | ヘルメスの使い魔（主人への媒体）、ヘルメス魔術団のマギ（使い魔への媒体）、ヘルメスのタリスマン（作り手への媒体）、固定された魔導媒体（94ページ／{{pageref:8_fixing-arcane-connections}}ページ「魔導媒体を固定する」参照）。 |
 
 ### ケルターメン
 
@@ -761,7 +761,7 @@
 
 1つの出来事から歪曲点を2点以上得たときにロールする。
 
-**黄昏の回避:**【生命】+〈集中〉+ウィームの形相のボーナス+ストレスダイス　対　歪曲度+得た歪曲点の数+〈エニグマ悟得〉+当地のオーラ+ストレスダイス（ボッチなし）
+**黄昏の回避:**【生命】+〈集中〉+Vimの形相のボーナス+ストレスダイス　対　歪曲度+得た歪曲点の数+〈エニグマ悟得〉+当地のオーラ+ストレスダイス（ボッチなし）
 
 **黄昏の理解:**【知性】+〈エニグマ悟得〉+ストレスダイス　対　歪曲度+ストレスダイス
 
@@ -800,15 +800,15 @@
 
 *94〜{{pageref:4_personal-power}}ページ、249〜{{pageref:8_casting-tablets}}ページ*
 
-**魔導媒体の固定:**1季節+ウィームのウィース1ポーン
+**魔導媒体の固定:**1季節+Vimのウィース1ポーン
 
-**ウィースの抽出:**クレオー・ウィームの研究室合計値の10分の1（切り上げ）ポーンのウィームのウィース
+**ウィースの抽出:**Creo Vimの研究室合計値の10分の1（切り上げ）ポーンのVimのウィース
 
 **ウィースの移し替え:**1日（日の出から日の出まで）。他の活動と併せて行える
 
-**呪文の考案:**1季節につき（研究室合計値-呪文レベル）のレベルを得る。得たレベルの合計が呪文レベル以上になったとき考案が完了する。
+**呪文の編み出し:**1季節につき（研究室合計値-呪文レベル）のレベルを得る。得たレベルの合計が呪文レベル以上になったとき編み出しが完了する。
 
-**魔器として呪付するための品の準備:**1季節+材質と大きさによって定まるポーン数のウィームのウィース
+**魔器として呪付するための品の準備:**1季節+材質と大きさによって定まるポーン数のVimのウィース
 
 **魔器への効果の付与:**1季節につき（研究室合計値-効果レベル）のレベルを得る。得たレベルの合計が効果レベル以上になったとき付与が完了する。10レベルごと（端数も1つと数える）に、その技法または形相に合致するウィース1ポーンを費やす。
 
@@ -818,11 +818,11 @@
 
 **充填魔道具:**ウィース不要。研究室合計値が効果のレベルを上回った5点ごと（端数も1つと数える）にチャージ1つ（研究室合計値がレベルと等しければチャージ1つ）。
 
-**呪付の調査:**インテルレゴー・ウィームの研究室合計値+ストレスダイス
+**呪付の調査:**Intellego Vimの研究室合計値+ストレスダイス
 
 **タリスマンの調律:**1季節
 
-**延命儀式:**1季節。クレオー・コルプースの研究室合計値の5点ごと（端数も1つと数える）に+1のボーナス。年齢5年ごと（切り上げ）にウィース1ポーン。ウィースの使用量は〈魔術理論〉ではなく術法によって制限される。
+**延命儀式:**1季節。Creo Corpusの研究室合計値の5点ごと（端数も1つと数える）に+1のボーナス。年齢5年ごと（切り上げ）にウィース1ポーン。ウィースの使用量は〈魔術理論〉ではなく術法によって制限される。
 
 **研究書巻:**研究室合計値が効果のレベル以上であれば1季節。すべてが同じ技法と形相であり、レベルの合計が研究室合計値を超えないのであれば、1季節に複数の呪文や効果を作成してよい。
 
@@ -847,7 +847,7 @@
 - 標準の教授のルールを使う。
 - 年に少なくとも1季節。〈パルマ・マギカ〉を広げて徒弟を覆わなければならない。
 - 術法を開伝するには1季節を要する。すべての術法で技量5以上を持たなければならず、さもなくば徒弟はその術法に《苦手》を得る。
-- 徒弟が〈超常系能力〉を持つ場合、インテルレゴー・ウィームの研究室合計値がその〈能力〉の技量の5倍以上でなければならない。《小美点》なら最低10、《大美点》なら最低30（〈能力〉を伴わない《小美点》なら10、《大美点》なら10）。複数の〈能力〉については技量をすべて合計する。研究室合計値がこのレベルの2倍以上であれば、その〈能力〉は保たれるかヘルメスの《美点》へ転換されうる。そうでなければ失われる。
+- 徒弟が〈超常系能力〉を持つ場合、Intellego Vimの研究室合計値がその〈能力〉の技量の5倍以上でなければならない。《小美点》なら最低10、《大美点》なら最低30（〈能力〉を伴わない《小美点》なら10、《大美点》なら10）。複数の〈能力〉については技量をすべて合計する。研究室合計値がこのレベルの2倍以上であれば、その〈能力〉は保たれるかヘルメスの《美点》へ転換されうる。そうでなければ失われる。
 
 #### ヘルメスの《美点》を教える
 
@@ -945,7 +945,7 @@
 
 | 0の数 | 結果 |
 |--------|--------|
-| 1 | 研究室にいる全員が、ボッチのロールで出た0の数に等しい歪曲点を得る。ヘルメスのマギ（およびヘルメスの術法を開伝された者すべて）は、2点以上得たなら黄昏のロールを行わなければならない。その季節は完全に無駄になる。マギが黄昏に抗わないことを選べば、効果が生じる前に黄昏へ入り、自身への損傷をすべて免れる。 |
+| 1 | 研究室にいる全員が、ボッチのロールで出た0の数に等しい歪曲点を得る。ヘルメス魔術団のマギ（およびヘルメス魔術の術法を開伝された者すべて）は、2点以上得たなら黄昏のロールを行わなければならない。その季節は完全に無駄になる。マギが黄昏に抗わないことを選べば、効果が生じる前に黄昏へ入り、自身への損傷をすべて免れる。 |
 | 2 | 創作物が破壊される。1季節の作業であれば、これは完全な失敗と同じである。 |
 | 3 | 研究室が《損傷》の《欠点》を得る。 |
 | 4 | 爆発。研究室が（《損傷》の代わりに）《大破》の《欠点》を得、研究室にいた者は全員が「重傷」を2つ負う。 |
@@ -1015,15 +1015,15 @@
 
 #### 魔術の製作
 
-レーゴーの工作魔術のロール:【知覚】+〈呪文操作〉
+Regoの工作魔術のロール:【知覚】+〈呪文操作〉
 
-クレオーの工作魔術のロール:【知性】+〈呪文操作〉
+Creoの工作魔術のロール:【知性】+〈呪文操作〉
 
 **1つの性質を定める:**目標値0
 
 **2つか3つの性質を定める、または1つを精確に定める:**目標値3
 
-**手の込んだ改変:**レーゴーの工作魔術と同じ目標値
+**手の込んだ改変:**Regoの工作魔術と同じ目標値
 
 **基本の目標値:**世俗の職人にとっての最も高い目標値+3
 
@@ -1054,13 +1054,13 @@
 | 典型的な夏または秋のコヴナント（世俗の者） | +1 |
 | 典型的な春または冬のコヴナント（マギ） | +1 |
 | 並の農民 | 0 |
-| 癩者の隔離所に住む\* | -1 |
-| 空気の悪い生業に従事する\* | -1 |
-| 鉱山で働く\* | -1 |
-| 貧困、または不健康な場所。典型的な町\* | -2 |
-| 癩者\* | -2 |
+| 癩者の隔離所に住む※ | -1 |
+| 空気の悪い生業に従事する※ | -1 |
+| 鉱山で働く※ | -1 |
+| 貧困、または不健康な場所。典型的な町※ | -2 |
+| 癩者※ | -2 |
 
-\* 星印を付した修正は互いに累積する。
+※ 星印を付した修正は互いに累積する。
 
 | 老化のロール | 結果 |
 |------------|--------|
@@ -1166,20 +1166,20 @@
 |--------|------|--------|--------|
 | *炉辺のアエギス* | ReVi | 可変 | {{pageref:9_aegis-of-the-hearth}} |
 | *獣の悶え* | PeAn | 15 | {{pageref:9_agony-of-the-beast}} |
-| *気の幽けき姿* | CrAu | 5 | {{pageref:9_airs-ghostly-form}} |
-| *炎の帯の弧* | CrIg | 25 | {{pageref:9_arc-of-fiery-ribbons}} |
-| *嬰児の腕* | MuCo | 20 | {{pageref:9_arm-of-the-infant}} |
+| *霧の幽けき帳* | CrAu | 5 | {{pageref:9_airs-ghostly-form}} |
+| *弧を描く炎の帯* | CrIg | 25 | {{pageref:9_arc-of-fiery-ribbons}} |
+| *幼子の腕* | MuCo | 20 | {{pageref:9_arm-of-the-infant}} |
 | *貴きものの気配* | MuIm | 10 | {{pageref:9_aura-of-ennobled-presence}} |
 | *正統なる威の輝き* | ReMe | 20 | {{pageref:9_aura-of-rightful-authority}} |
 | *まどろむ屍を起こす* | ReCo | 25 | {{pageref:9_awaken-the-slumbering-corpse}} |
-| *奈落の炎の球* | CrIg | 35 | {{pageref:9_ball-of-abysmal-flame}} |
-| *老い衰えし身の災い* | PeCo | 25 | {{pageref:9_bane-of-the-decrepit-body}} |
+| *奈落の火炎球* | CrIg | 35 | {{pageref:9_ball-of-abysmal-flame}} |
+| *老い刻む呪い* | PeCo | 25 | {{pageref:9_bane-of-the-decrepit-body}} |
 | *芥子粒の獣* | MuAn | 20 | {{pageref:9_beast-of-minuscule-proportions}} |
-| *異形に膨るる獣* | MuAn | 15 | {{pageref:9_beast-of-outlandish-size}} |
+| *常ならぬ巨獣* | MuAn | 15 | {{pageref:9_beast-of-outlandish-size}} |
 | *造り替えられし獣* | MuAn | 25 | {{pageref:9_beast-remade}} |
 | *創を綴じる手* | CrCo | 10 | {{pageref:9_bind-wound}} |
 | *黒き囁き* | PeMe | 40 | {{pageref:9_black-whisper}} |
-| *毒々しき炎の刃* | CrIg | 15 | {{pageref:9_blade-of-the-virulent-flame}} |
+| *猛る炎の刃* | CrIg | 15 | {{pageref:9_blade-of-the-virulent-flame}} |
 | *童の至福の祝福* | PeMe | 25 | {{pageref:9_blessing-of-childlike-bliss}} |
 | *蝮の牙を鈍らす* | PeAn | 20 | {{pageref:9_blunt-the-vipers-fangs}} |
 | *満ち足る饗* | CrHe | 35 | {{pageref:9_bountiful-feast}} |
@@ -1202,27 +1202,27 @@
 | *荒ぶる波の乱れ* | ReAq | 30 | {{pageref:9_chaos-of-the-angry-waves}} |
 | *荒ぶる風の突撃* | CrAu | 15 | {{pageref:9_charge-of-the-angry-winds}} |
 | *腐れを防ぐ護符* | CrCo | 10 | {{pageref:9_charm-against-putrefaction}} |
-| *死の使いを謀る* | CrCo | 30 | {{pageref:9_cheating-the-reaper}} |
+| *死神の鎌をかわす* | CrCo | 30 | {{pageref:9_cheating-the-reaper}} |
 | *外科医の癒し手* | CrCo | 20 | {{pageref:9_chirurgeons-healing-touch}} |
 | *獣を阻む円環* | ReAn | 5 | {{pageref:9_circle-of-beast-warding}} |
-| *囲む炎の輪* | CrIg | 35 | {{pageref:9_circle-of-encompassing-flames}} |
+| *取り囲む炎の輪* | CrIg | 35 | {{pageref:9_circle-of-encompassing-flames}} |
 | *守り巡る風* | CrAu | 20 | {{pageref:9_circling-winds-of-protection}} |
 | *悪魔を阻む円環の結界* | ReVi | 可変 | {{pageref:9_circular-ward-against-demons}} |
 | *水の精の澄みし眼差し* | InAq | 5 | {{pageref:9_clear-sight-of-the-naiad}} |
 | *心の臓を締め上ぐる手* | PeCo | 40 | {{pageref:9_clenching-grasp-of-the-crushed-heart}} |
-| *烏羽の羽衣* | MuCo | 30 | {{pageref:9_cloak-of-black-feathers}} |
+| *大鴉の羽衣* | MuCo | 30 | {{pageref:9_cloak-of-black-feathers}} |
 | *霧の衣* | MuCo | 40 | {{pageref:9_cloak-of-mist}} |
 | *鴨羽の衣* | ReAq | 5 | {{pageref:9_cloak-of-the-ducks-feathers}} |
 | *地の門を閉ざす* | PeAq | 25 | {{pageref:9_closing-the-earths-gate}} |
 | *雲なき空の戻り* | PeAu | 45 | {{pageref:9_cloudless-sky-returned}} |
-| *雨と雷を孕む雲* | CrAu | 25 | {{pageref:9_clouds-of-rain-and-thunder}} |
-| *夏に雪降らす雲* | CrAu | 25 | {{pageref:9_clouds-of-summer-snow}} |
+| *雨と雷孕む雲* | CrAu | 25 | {{pageref:9_clouds-of-rain-and-thunder}} |
+| *夏雪降らす雲* | CrAu | 25 | {{pageref:9_clouds-of-summer-snow}} |
 | *雷鳴を孕む雲* | ReAu | 30 | {{pageref:9_clouds-of-thunderous-might}} |
 | *炎の衣* | CrIg | 25 | {{pageref:9_coat-of-flame}} |
 | *夜の霊を従わす* | ReMe | 20 | {{pageref:9_coerce-the-spirits-of-the-night}} |
 | *絡む草の巻きつき* | ReHe | 20 | {{pageref:9_coils-of-the-entangling-plants}} |
 | *濡れそぼつ旅人の慰め* | PeAq | 5 | {{pageref:9_comfort-of-the-drenched-traveler}} |
-| *くびきの獣への下知* | ReAn | 30 | {{pageref:9_commanding-the-harnessed-beast}} |
+| *くびき負う獣への下知* | ReAn | 30 | {{pageref:9_commanding-the-harnessed-beast}} |
 | *狂える震えの惑わし* | ReIm | 30 | {{pageref:9_confusion-of-the-insane-vibrations}} |
 | *痺れし心の惑い* | ReMe | 15 | {{pageref:9_confusion-of-the-numbed-will}} |
 | *紛れもなき寒気を招く* | PeIg | 25 | {{pageref:9_conjuration-of-the-indubitable-cold}} |
@@ -1231,40 +1231,40 @@
 | *草木と語らう* | InHe | 25 | {{pageref:9_converse-with-plant-and-tree}} |
 | *這い寄る地の裂け目* | ReTe | 30 | {{pageref:9_creeping-chasm}} |
 | *這い寄る油* | CrAq | 15 | {{pageref:9_creeping-oil}} |
-| *土波の穂先* | ReTe | 20 | {{pageref:9_crest-of-the-earth-wave}} |
+| *大地を渡る波* | ReTe | 20 | {{pageref:9_crest-of-the-earth-wave}} |
 | *吼ゆる狼の足を萎やす* | PeAn | 25 | {{pageref:9_cripple-the-howling-wolf}} |
 | *水晶の投げ矢* | MuTe | 10 | {{pageref:9_crystal-dart}} |
 | *キルケの呪い* | MuCo | 30 | {{pageref:9_curse-of-circe}} |
 | *荒野の呪詛* | PeAq | 25 | {{pageref:9_curse-of-the-desert}} |
-| *物の憑く森の呪詛* | MuHe | 60 | {{pageref:9_curse-of-the-haunted-forest}} |
+| *もののけの森の呪詛* | MuHe | 60 | {{pageref:9_curse-of-the-haunted-forest}} |
 | *癩に朽つる肉の呪詛* | PeCo | 25 | {{pageref:9_curse-of-the-leprous-flesh}} |
-| *餓えたる群れの呪詛* | CrAn | 50 | {{pageref:9_curse-of-the-ravenous-swarm}} |
+| *飢え猛る群れの呪い* | CrAn | 50 | {{pageref:9_curse-of-the-ravenous-swarm}} |
 | *朽ち木の呪い* | PeHe | 5 | {{pageref:9_curse-of-the-rotted-wood}} |
 | *予兆なき疫の呪詛* | PeCo | 55 | {{pageref:9_curse-of-the-unportended-plague}} |
 | *利かぬ舌の呪い* | ReCo | 5 | {{pageref:9_curse-of-the-unruly-tongue}} |
 | *杖の踊り* | ReHe | 5 | {{pageref:9_dance-of-the-staves}} |
-| *毛皮と革の腐れ* | PeAn | 10 | {{pageref:9_decay-fur-and-hide}} |
+| *獣皮と革の朽ちゆく呪い* | PeAn | 10 | {{pageref:9_decay-fur-and-hide}} |
 | *奔り砕くる大水* | CrAq | 40 | {{pageref:9_deluge-of-rushing-and-dashing}} |
-| *悪魔の永久の忘却* | PeVi | 可変 | {{pageref:9_demons-eternal-oblivion}} |
+| *悪魔を忘却の淵へ* | PeVi | 可変 | {{pageref:9_demons-eternal-oblivion}} |
 | *震う枷の絶望* | ReCo | 15 | {{pageref:9_despair-of-the-quivering-manacles}} |
-| *己の幻を見分く* | InIm | 15 | {{pageref:9_discern-own-illusions}} |
+| *己が幻を透かし見る* | InIm | 15 | {{pageref:9_discern-own-illusions}} |
 | *真と偽の像を見分く* | InIm | 可変 | {{pageref:9_discern-the-images-of-truth-and-falsehood}} |
 | *呪付を解く* | PeVi | 可変 | {{pageref:9_disenchant}} |
 | *面変わりの装い* | MuCo | 15 | {{pageref:9_disguise-of-the-new-visage}} |
 | *腐り香の面変わり* | ReAn | 5 | {{pageref:9_disguise-of-the-putrid-aroma}} |
 | *像を変ずる装い* | MuIm | 15 | {{pageref:9_disguise-of-the-transformed-image}} |
-| *幻の像を祓う* | PeIm | 可変 | {{pageref:9_dispel-the-phantom-image}} |
+| *幻を祓う* | PeIm | 可変 | {{pageref:9_dispel-the-phantom-image}} |
 | *貫かれざる絹の帷子* | MuAn | 15 | {{pageref:9_doublet-of-impenetrable-silk}} |
-| *坐する心の夢* | InTe | 50 | {{pageref:9_dream-of-the-mind-that-sits}} |
+| *坐す石の夢* | InTe | 50 | {{pageref:9_dream-of-the-mind-that-sits}} |
 | *塵は塵に* | PeCo | 15 | {{pageref:9_dust-to-dust}} |
 | *遠き声を捉うる耳* | InIm | 20 | {{pageref:9_ear-for-distant-voices}} |
 | *大地の震え* | ReTe | 30 | {{pageref:9_earth-shock}} |
-| *裂け割るる大地* | ReTe | 30 | {{pageref:9_earth-split-asunder}} |
+| *大地の顎* | ReTe | 30 | {{pageref:9_earth-split-asunder}} |
 | *崩れざる大地* | MuTe | 20 | {{pageref:9_earth-that-breaks-no-more}} |
 | *大地の腫れ物* | ReTe | 15 | {{pageref:9_earths-carbuncle}} |
 | *剃刀の刃* | MuTe | 20 | {{pageref:9_edge-of-the-razor}} |
 | *物思いを離るる呪付* | PeMe | 15 | {{pageref:9_enchantment-of-detachment}} |
-| *遠見の淵の呪付* | InAq | 30 | {{pageref:9_enchantment-of-the-scrying-pool}} |
+| *遠見の淵の水鏡* | InAq | 30 | {{pageref:9_enchantment-of-the-scrying-pool}} |
 | *堅城の終わり* | PeTe | 25 | {{pageref:9_end-of-the-mighty-castle}} |
 | *狂戦士の粘り* | ReCo | 15 | {{pageref:9_endurance-of-the-berserkers}} |
 | *エニグマの賜物* | CrVi | 30 | {{pageref:9_enigmas-gift}} |
@@ -1276,7 +1276,7 @@
 | *鷲の眼* | InIm | 25 | {{pageref:9_eyes-of-the-eagle}} |
 | *悠久の眼* | InTe | 10 | {{pageref:9_eyes-of-the-eons}} |
 | *炎の眼* | InIg | 35 | {{pageref:9_eyes-of-the-flame}} |
-| *危うき地を見る眼* | InTe | 15 | {{pageref:9_eyes-of-the-treacherous-terrain}} |
+| *地の危うきを見抜く* | InTe | 15 | {{pageref:9_eyes-of-the-treacherous-terrain}} |
 | *鷹の頭巾* | PeAn | 25 | {{pageref:9_falcons-hood}} |
 | *砕きの拳* | PeTe | 10 | {{pageref:9_fist-of-shattering}} |
 | *氷に彫られし炎* | MuIg | 35 | {{pageref:9_flames-of-sculpted-ice}} |
@@ -1284,7 +1284,7 @@
 | *惑わしの霧* | MuAu | 45 | {{pageref:9_fog-of-confusion}} |
 | *滑り油の足跡* | CrAq | 5 | {{pageref:9_footsteps-of-slippery-oil}} |
 | *情け深き大地* | ReTe | 10 | {{pageref:9_forgiving-earth}} |
-| *歩む木を解き放つ* | ReHe | 30 | {{pageref:9_freeing-the-striding-tree}} |
+| *根を離れ、木は歩む* | ReHe | 30 | {{pageref:9_freeing-the-striding-tree}} |
 | *語られた嘘の凍える息* | InMe | 20 | {{pageref:9_frosty-breath-of-the-spoken-lie}} |
 | *獣の精を集む* | ReVi | 15 | {{pageref:9_gather-the-essence-of-the-beast}} |
 | *嵐の力を集む* | ReAu | 40 | {{pageref:9_gathering-of-the-stormy-might}} |
@@ -1297,31 +1297,31 @@
 | *夕闇の翳り* | PeIg | 10 | {{pageref:9_gloom-of-evening}} |
 | *大いなる腐れ* | PeHe | 25 | {{pageref:9_great-rot}} |
 | *喉を絞むる手* | PeCo | 25 | {{pageref:9_grip-of-the-choking-hand}} |
-| *地を這うものたちの伸び上がり* | MuAn | 15 | {{pageref:9_growth-of-the-creeping-things}} |
+| *這うものどもの大いなる育ち* | MuAn | 15 | {{pageref:9_growth-of-the-creeping-things}} |
 | *掴み来る大地の手* | ReTe | 15 | {{pageref:9_hands-of-the-grasping-earth}} |
-| *生き霊の現れ* | CrIm | 35 | {{pageref:9_haunt-of-the-living-ghost}} |
+| *遠く映る生き霊* | CrIm | 35 | {{pageref:9_haunt-of-the-living-ghost}} |
 | *灼くる鍛冶場の熱* | CrIg | 10 | {{pageref:9_heat-of-the-searing-forge}} |
 | *ヘルメスの門* | ReTe | 75 | {{pageref:9_hermes-portal}} |
 | *雀蜂の火* | MuIg | 10 | {{pageref:9_hornet-fire}} |
-| *野の薬草を求む* | InHe | 5 | {{pageref:9_hunt-for-the-wild-herb}} |
+| *野草の香をたどる* | InHe | 5 | {{pageref:9_hunt-for-the-wild-herb}} |
 | *狩人の冴え* | InAn | 30 | {{pageref:9_hunters-sense}} |
 | *人を溺らす氷* | ReAq | 35 | {{pageref:9_ice-of-drowning}} |
 | *冷たき炎の幻* | PeIm | 10 | {{pageref:9_illusion-of-cool-flames}} |
-| *置き違えられし城の幻* | ReIm | 50 | {{pageref:9_illusion-of-the-misplaced-castle}} |
-| *ずれたる像の幻* | ReIm | 10 | {{pageref:9_illusion-of-the-shifted-image}} |
-| *魔術師から離れた像* | ReIm | 35 | {{pageref:9_image-from-the-wizard-torn}} |
+| *城はかなたに見ゆ* | ReIm | 50 | {{pageref:9_illusion-of-the-misplaced-castle}} |
+| *ひと足ずらす幻* | ReIm | 10 | {{pageref:9_illusion-of-the-shifted-image}} |
+| *この身より剥がれし像* | ReIm | 35 | {{pageref:9_image-from-the-wizard-torn}} |
 | *獣の面影* | InAn | 5 | {{pageref:9_image-of-the-beast}} |
 | *像の幻* | MuIm | 20 | {{pageref:9_image-phantom}} |
 | *稲妻の呪言* | CrAu | 35 | {{pageref:9_incantation-of-lightning}} |
 | *葡萄酒を腐らす呪言* | MuAq | 15 | {{pageref:9_incantation-of-putrid-wine}} |
 | *亡き者を呼ばう呪言* | ReMe | 40 | {{pageref:9_incantation-of-summoning-the-dead}} |
 | *身を全うする呪言* | CrCo | 40 | {{pageref:9_incantation-of-the-body-made-whole}} |
-| *眼を白く濁らす呪言* | PeCo | 30 | {{pageref:9_incantation-of-the-milky-eyes}} |
+| *眼覆う白き濁り* | PeCo | 30 | {{pageref:9_incantation-of-the-milky-eyes}} |
 | *逃れ得ぬ尋ね* | InCo | 20 | {{pageref:9_inexorable-search}} |
 | *死をもたらす奈落の煙* | MuAu | 40 | {{pageref:9_infernal-smoke-of-death}} |
 | *心底の友* | MuMe | 40 | {{pageref:9_inmost-companion}} |
-| *森の勘* | InHe | 10 | {{pageref:9_intuition-of-the-forest}} |
-| *佇む魔術師の不可視* | PeIm | 15 | {{pageref:9_invisibility-of-the-standing-wizard}} |
+| *森と心を通わす* | InHe | 10 | {{pageref:9_intuition-of-the-forest}} |
+| *佇めば姿なし* | PeIm | 15 | {{pageref:9_invisibility-of-the-standing-wizard}} |
 | *見えざる眼を露わにす* | InVi | 可変 | {{pageref:9_invisible-eye-revealed}} |
 | *ウィラノの見えざる投石紐* | ReTe | 10 | {{pageref:9_invisible-sling-of-vilano}} |
 | *倦みを招く呪言* | PeCo | 20 | {{pageref:9_invocation-of-weariness}} |
@@ -1330,41 +1330,41 @@
 | *炎なき灯* | CrIg | 10 | {{pageref:9_lamp-without-flame}} |
 | *憑く霊を鎮む* | PeMe | 可変 | {{pageref:9_lay-to-rest-the-haunting-spirit}} |
 | *家路への跳躍* | ReCo | 35 | {{pageref:9_leap-of-homecoming}} |
-| *火の跳び移り* | ReIg | 10 | {{pageref:9_leap-of-the-fire}} |
+| *篝火のひと跳び* | ReIg | 10 | {{pageref:9_leap-of-the-fire}} |
 | *吊り下がる傀儡を持ち上ぐ* | ReCo | 15 | {{pageref:9_lifting-the-dangling-puppet}} |
 | *夜を貫く光の柱* | ReIg | 20 | {{pageref:9_light-shaft-of-the-night}} |
 | *木々の主* | ReHe | 25 | {{pageref:9_lord-of-the-trees}} |
 | *束の間の記憶の失せ* | PeMe | 15 | {{pageref:9_loss-of-but-a-moments-memory}} |
 | *魚の息* | MuAq | 20 | {{pageref:9_lungs-of-the-fish}} |
-| *手のかかる呪文を保つ* | ReVi | 可変 | {{pageref:9_maintaining-the-demanding-spell}} |
-| *色とりどりの大火* | MuIg | 5 | {{pageref:9_many-hued-conflagration}} |
+| *呪文の糸をつなぎ留める* | ReVi | 可変 | {{pageref:9_maintaining-the-demanding-spell}} |
+| *移ろう色彩の炎* | MuIg | 5 | {{pageref:9_many-hued-conflagration}} |
 | *魔法の匂いを覆う* | PeVi | 可変 | {{pageref:9_masking-the-odor-of-magic}} |
 | *荒れ狂う獣を御す* | ReAn | 25 | {{pageref:9_mastering-the-unruly-beast}} |
 | *遠き夢の記憶* | CrMe | 20 | {{pageref:9_memory-of-the-distant-dream}} |
 | *猛き水の奔り* | CrAq | 20 | {{pageref:9_mighty-torrent-of-water}} |
 | *獣の心* | MuMe | 30 | {{pageref:9_mind-of-the-beast}} |
 | *坑夫の冴えたる眼* | InTe | 20 | {{pageref:9_miners-keen-eye}} |
-| *対立の鏡［形相］* | MuVi | 可変 | {{pageref:9_mirror-of-opposition-form}} |
+| *逆さ映しの鏡［形相］* | MuVi | 可変 | {{pageref:9_mirror-of-opposition-form}} |
 | *移ろいの霧* | MuCo | 60 | {{pageref:9_mists-of-change}} |
 | *月影* | CrIg | 3 | {{pageref:9_moonbeam}} |
 | *ネプトゥヌスの憤り* | ReAq | 40 | {{pageref:9_neptunes-wrath}} |
 | *麗しき調べ* | MuIm | 10 | {{pageref:9_notes-of-a-delightful-sound}} |
-| *嵩を増す物* | MuTe | 20 | {{pageref:9_object-of-increased-size}} |
-| *鉄の壁を消し去る* | PeTe | 20 | {{pageref:9_obliteration-of-the-metallic-barrier}} |
-| *触れざる隧道を開く* | ReVi | 可変 | {{pageref:9_opening-the-intangible-tunnel}} |
+| *ものの嵩を増す* | MuTe | 20 | {{pageref:9_object-of-increased-size}} |
+| *鉄壁を打ち砕く* | PeTe | 20 | {{pageref:9_obliteration-of-the-metallic-barrier}} |
+| *触れえぬ隧道を開く* | ReVi | 可変 | {{pageref:9_opening-the-intangible-tunnel}} |
 | *獣の心の巻を繙く* | InAn | 25 | {{pageref:9_opening-the-tome-of-the-animals-mind}} |
 | *止まぬ憂いの疼き* | CrMe | 20 | {{pageref:9_pains-of-the-perpetual-worry}} |
 | *炎の掌* | CrIg | 5 | {{pageref:9_palm-of-flame}} |
 | *象すら怯ゆる鼠* | ReAn | 15 | {{pageref:9_panic-of-the-elephants-mouse}} |
 | *震う心の怯え* | CrMe | 15 | {{pageref:9_panic-of-the-trembling-heart}} |
 | *干上がらす風* | PeAq | 20 | {{pageref:9_parching-wind}} |
-| *潮を分かつ* | ReAq | 30 | {{pageref:9_parting-the-waves}} |
+| *波間にひらく道* | ReAq | 30 | {{pageref:9_parting-the-waves}} |
 | *開かずの扉を抜ける* | MuHe | 5 | {{pageref:9_pass-the-unyielding-portal}} |
 | *情を失う* | PeMe | 25 | {{pageref:9_passions-lost-feeling}} |
 | *他人の来し方* | MuMe | 35 | {{pageref:9_past-of-another}} |
 | *人の心を覗き見る* | InMe | 30 | {{pageref:9_peering-into-the-mortal-mind}} |
 | *相克する心根の察し* | InMe | 15 | {{pageref:9_perception-of-the-conflicting-motives}} |
-| *人の姿の幻* | CrIm | 25 | {{pageref:9_phantasm-of-the-human-form}} |
+| *人をかたどる幻* | CrIm | 25 | {{pageref:9_phantasm-of-the-human-form}} |
 | *物言う首の幻* | CrIm | 10 | {{pageref:9_phantasm-of-the-talking-head}} |
 | *幻の獣* | CrIm | 20 | {{pageref:9_phantasmal-animal}} |
 | *幻の火* | CrIm | 20 | {{pageref:9_phantasmal-fire}} |
@@ -1373,105 +1373,105 @@
 | *貫く木の矢* | MuHe | 10 | {{pageref:9_piercing-shaft-of-wood}} |
 | *妖精の帳を貫く* | InVi | 20 | {{pageref:9_piercing-the-faerie-veil}} |
 | *火のピルム* | CrIg | 20 | {{pageref:9_pilum-of-fire}} |
-| *口開く大地の穴* | PeTe | 15 | {{pageref:9_pit-of-the-gaping-earth}} |
-| *草木を萎えさす災い* | PeHe | 20 | {{pageref:9_plants-withering-bane}} |
+| *口開く大地* | PeTe | 15 | {{pageref:9_pit-of-the-gaping-earth}} |
+| *草木枯らし* | PeHe | 20 | {{pageref:9_plants-withering-bane}} |
 | *意志を毒す* | PeMe | 65 | {{pageref:9_poisoning-the-will}} |
 | *黙して問う* | InMe | 20 | {{pageref:9_posing-the-silent-question}} |
 | *尋常ならざる伸び縮み* | MuCo | 15 | {{pageref:9_preternatural-growth-and-shrinking}} |
-| *炎の牢* | MuIg | 20 | {{pageref:9_prison-of-flames}} |
-| *純銀を探る* | InTe | 4 | {{pageref:9_probe-for-pure-silver}} |
+| *炎の牢獄* | MuIg | 20 | {{pageref:9_prison-of-flames}} |
+| *純銀の香をたどる* | InTe | 4 | {{pageref:9_probe-for-pure-silver}} |
 | *自然の秘めたる理を探る* | InHe | 4 | {{pageref:9_probe-natures-hidden-lore}} |
 | *覗き見る眼* | InIm | 5 | {{pageref:9_prying-eyes}} |
 | *天翔る風の誘い* | CrAu | 30 | {{pageref:9_pull-of-the-skybound-winds}} |
 | *水底の墓へ誘う手* | ReAq | 35 | {{pageref:9_pull-of-the-watery-grave}} |
 | *膿む傷の清め* | CrCo | 20 | {{pageref:9_purification-of-the-festering-wounds}} |
-| *凪の波の押し* | ReAq | 15 | {{pageref:9_push-of-the-gentle-wave}} |
+| *小舟送るさざ波* | ReAq | 15 | {{pageref:9_push-of-the-gentle-wave}} |
 | *荒ぶる風を鎮む* | PeAu | 20 | {{pageref:9_quiet-the-raging-winds}} |
 | *油の雨* | MuAu | 50 | {{pageref:9_rain-of-oil}} |
 | *礫の雨* | MuAu | 20 | {{pageref:9_rain-of-stones}} |
 | *生きざりし日の記憶* | MuMe | 4 | {{pageref:9_recollection-of-memories-never-quite-lived}} |
-| *目立つ印を消す* | PeIm | 20 | {{pageref:9_removal-of-the-conspicuous-sigil}} |
-| *木の矢を退ける* | ReHe | 10 | {{pageref:9_repel-the-wooden-shafts}} |
+| *刻まれし印を隠す* | PeIm | 20 | {{pageref:9_removal-of-the-conspicuous-sigil}} |
+| *木の一撃を退ける* | ReHe | 10 | {{pageref:9_repel-the-wooden-shafts}} |
 | *穢れし身の立ち直り* | CrCo | 25 | {{pageref:9_restoration-of-the-defiled-body}} |
 | *褪せし糸を蘇らす* | CrVi | 可変 | {{pageref:9_restore-the-faded-threads}} |
-| *移されし像を戻す* | ReIm | 可変 | {{pageref:9_restore-the-moved-image}} |
+| *像をもとの座へ* | ReIm | 可変 | {{pageref:9_restore-the-moved-image}} |
 | *死すべき肉の綻び* | InCo | 10 | {{pageref:9_revealed-flaws-of-mortal-flesh}} |
 | *霊を阻む環* | ReMe | 可変 | {{pageref:9_ring-of-warding-against-spirits}} |
 | *羽のごとく浮かぶ身* | ReCo | 10 | {{pageref:9_rise-of-the-feathery-body}} |
 | *兆す怒り* | CrMe | 15 | {{pageref:9_rising-ire}} |
-| *粘る土と化す岩* | MuTe | 15 | {{pageref:9_rock-of-viscid-clay}} |
+| *岩よ、粘土のごとく* | MuTe | 15 | {{pageref:9_rock-of-viscid-clay}} |
 | *淀む気の室* | PeAu | 15 | {{pageref:9_room-of-stale-air}} |
 | *青銅の縄* | MuHe | 15 | {{pageref:9_rope-of-bronze}} |
 | *二百年の錆朽* | PeTe | 10 | {{pageref:9_rusted-decay-of-ten-score-years}} |
-| *水夫の明日を知る勘* | InAu | 15 | {{pageref:9_sailors-foretaste-of-the-morrow}} |
-| *魔法の重さを量る天秤* | InVi | 5 | {{pageref:9_scales-of-the-magical-weight}} |
+| *水夫の読む明くる空* | InAu | 15 | {{pageref:9_sailors-foretaste-of-the-morrow}} |
+| *ウィースの天秤* | InVi | 5 | {{pageref:9_scales-of-the-magical-weight}} |
 | *安らけき眠りの香* | ReMe | 20 | {{pageref:9_scent-of-peaceful-slumber}} |
 | *地を封ずる* | CrTe | 15 | {{pageref:9_seal-the-earth}} |
-| *魔力を覚る* | InVi | 2 | {{pageref:9_sense-of-magical-power}} |
+| *魔法圏の気配* | InVi | 2 | {{pageref:9_sense-of-magical-power}} |
 | *残り漂う魔法を覚る* | InVi | 30 | {{pageref:9_sense-of-the-lingering-magic}} |
-| *大地を踏む足を覚る* | InTe | 30 | {{pageref:9_sense-the-feet-that-thread-the-earth}} |
-| *ウィースの性を覚る* | InVi | 5 | {{pageref:9_sense-the-nature-of-vis}} |
+| *大地に足取りを聴く* | InTe | 30 | {{pageref:9_sense-the-feet-that-thread-the-earth}} |
+| *ウィースの輝きを読む* | InVi | 5 | {{pageref:9_sense-the-nature-of-vis}} |
 | *七里を跨ぐ歩み* | ReCo | 30 | {{pageref:9_seven-league-stride}} |
 | *断たれし手足の繋ぎ* | CrCo | 25 | {{pageref:9_severed-limb-made-whole}} |
 | *人の世の影* | CrIm | 40 | {{pageref:9_shadow-of-human-life}} |
 | *蘇る命の影* | CrCo | 75 | {{pageref:9_shadow-of-life-renewed}} |
 | *過ぎし火の影* | InIg | 15 | {{pageref:9_shadows-of-the-fires-past}} |
 | *森を彷徨うものの姿* | MuCo | 25 | {{pageref:9_shape-of-the-woodland-prowler}} |
-| *偽りの判じの殻* | CrVi | 可変 | {{pageref:9_shell-of-false-determinations}} |
+| *偽り語る殻* | CrVi | 可変 | {{pageref:9_shell-of-false-determinations}} |
 | *朧なる神秘の殻* | CrVi | 可変 | {{pageref:9_shell-of-opaque-mysteries}} |
-| *狼憑きの粟立ち* | InAn | 10 | {{pageref:9_shiver-of-the-lycanthrope}} |
+| *狼憑きに触れし身の戦慄* | InAn | 10 | {{pageref:9_shiver-of-the-lycanthrope}} |
 | *炎と煙の見世物* | MuIg | 10 | {{pageref:9_show-of-the-flames-and-smoke}} |
 | *飛び来る矢の叫び* | InHe | 15 | {{pageref:9_shriek-of-the-impending-shafts}} |
-| *魔法を覆う帳* | MuVi | 可変 | {{pageref:9_shroud-magic}} |
+| *紋痕覆う帳* | MuVi | 可変 | {{pageref:9_shroud-magic}} |
 | *覆われし谷* | ReMe | 40 | {{pageref:9_shrouded-glen}} |
 | *働く魔法を見る眼* | InVi | 40 | {{pageref:9_sight-of-the-active-magics}} |
 | *透ける心根を見る眼* | InMe | 10 | {{pageref:9_sight-of-the-transparent-motive}} |
 | *真の姿を見透かす眼* | InCo | 可変 | {{pageref:9_sight-of-the-true-form}} |
-| *音を押し殺す静寂* | PeIm | 20 | {{pageref:9_silence-of-the-smothered-sound}} |
-| *黙しての徹夜* | MuCo | 45 | {{pageref:9_silent-vigil}} |
+| *音を呑む静けさ* | PeIm | 20 | {{pageref:9_silence-of-the-smothered-sound}} |
+| *石の内にて黙す* | MuCo | 45 | {{pageref:9_silent-vigil}} |
 | *目覚めの指鳴らし* | ReMe | 10 | {{pageref:9_snap-of-awakening}} |
 | *獣の疼きを鎮むる手* | CrAn | 20 | {{pageref:9_soothe-pains-of-the-beast}} |
 | *荒ぶる熊を和ます* | ReAn | 10 | {{pageref:9_soothe-the-ferocious-bear}} |
 | *荒ぶる炎を鎮む* | PeIg | 20 | {{pageref:9_soothe-the-raging-flames}} |
-| *術者の二叉* | MuVi | 可変 | {{pageref:9_sorcerers-fork}} |
+| *呪文分岐* | MuVi | 可変 | {{pageref:9_sorcerers-fork}} |
 | *意に添わぬ手の引き攣り* | ReCo | 5 | {{pageref:9_spasms-of-the-uncontrolled-hand}} |
 | *忍ぶ木の佇まい* | MuCo | 35 | {{pageref:9_stance-of-the-patient-tree}} |
 | *復讐の乗騎* | MuAn | 35 | {{pageref:9_steed-of-vengeance}} |
-| *二十の屍の臭い* | CrAu | 10 | {{pageref:9_stench-of-the-twenty-corpses}} |
+| *二十の屍の腐れ香* | CrAu | 10 | {{pageref:9_stench-of-the-twenty-corpses}} |
 | *まどろむ木を揺り起こす* | MuHe | 25 | {{pageref:9_stir-the-slumbering-tree}} |
-| *坐する心の石の語り* | InTe | 30 | {{pageref:9_stone-tell-of-the-mind-that-sits}} |
-| *石を零るる塵に* | PeTe | 20 | {{pageref:9_stone-to-falling-dust}} |
-| *荒ぶる枝の打ち* | ReHe | 15 | {{pageref:9_strike-of-the-angered-branch}} |
+| *坐す石の語り* | InTe | 30 | {{pageref:9_stone-tell-of-the-mind-that-sits}} |
+| *石は塵と崩る* | PeTe | 20 | {{pageref:9_stone-to-falling-dust}} |
+| *荒ぶる枝の一撃* | ReHe | 15 | {{pageref:9_strike-of-the-angered-branch}} |
 | *意に染まぬ傀儡の糸* | ReCo | 25 | {{pageref:9_strings-of-the-unwilling-marionette}} |
-| *毒と清らの淡き味わい* | InAq | 5 | {{pageref:9_subtle-taste-of-poison-and-purity}} |
+| *毒も清きも舌に問う* | InAq | 5 | {{pageref:9_subtle-taste-of-poison-and-purity}} |
 | *遠き像を招く* | InIm | 25 | {{pageref:9_summoning-the-distant-image}} |
-| *しなう鉄と強張る縄* | MuTe | 10 | {{pageref:9_supple-iron-and-rigid-rope}} |
-| *魔術師の手業を抑える* | ReVi | 可変 | {{pageref:9_suppressing-the-wizards-handiwork}} |
+| *しなる鉄、強張る縄* | MuTe | 10 | {{pageref:9_supple-iron-and-rigid-rope}} |
+| *己が呪文をひととき鎮む* | ReVi | 可変 | {{pageref:9_suppressing-the-wizards-handiwork}} |
 | *灰の語り* | InIg | 5 | {{pageref:9_tales-of-the-ashes}} |
 | *風の爪* | MuAu | 20 | {{pageref:9_talons-of-the-winds}} |
-| *木と荊の絡み* | ReHe | 15 | {{pageref:9_tangle-of-wood-and-thorns}} |
+| *木と荊の縛め* | ReHe | 15 | {{pageref:9_tangle-of-wood-and-thorns}} |
 | *鈍りし舌の味* | PeIm | 5 | {{pageref:9_taste-of-the-dulled-tongue}} |
 | *香と草の味わい* | MuIm | 5 | {{pageref:9_taste-of-the-spices-and-herbs}} |
 | *地母の牙* | MuTe | 35 | {{pageref:9_teeth-of-the-earth-mother}} |
 | *草木を鉄に変ずる秘術* | MuHe | 20 | {{pageref:9_thaumaturgical-transformation-of-plants-to-iron}} |
 | *喧噪に紛るる思い* | InMe | 25 | {{pageref:9_thoughts-within-babble}} |
 | *舌の先* | PeMe | 5 | {{pageref:9_tip-of-the-tongue}} |
-| *ミダスの触れ* | CrTe | 20 | {{pageref:9_touch-of-midas}} |
-| *鵞の羽の触れ* | PeCo | 5 | {{pageref:9_touch-of-the-goose-feather}} |
-| *真珠に触るる指* | InAq | 5 | {{pageref:9_touch-of-the-pearls}} |
-| *渦巻く水の柱* | ReAq | 35 | {{pageref:9_tower-of-whirling-water}} |
+| *ミダスのひと触れ* | CrTe | 20 | {{pageref:9_touch-of-midas}} |
+| *鵞の羽のくすぐり* | PeCo | 5 | {{pageref:9_touch-of-the-goose-feather}} |
+| *真珠の指先* | InAq | 5 | {{pageref:9_touch-of-the-pearls}} |
+| *渦巻く水の塔* | ReAq | 35 | {{pageref:9_tower-of-whirling-water}} |
 | *跡なき歩み* | ReTe | 10 | {{pageref:9_trackless-step}} |
-| *妖精の光の跡* | InTe | 25 | {{pageref:9_tracks-of-the-faerie-glow}} |
+| *足跡灯る妖精の光* | InTe | 25 | {{pageref:9_tracks-of-the-faerie-glow}} |
 | *水と化す* | MuCo | 40 | {{pageref:9_transform-to-water}} |
-| *餓えたる獣を鈍き蟇に変ずる術* | MuAn | 25 | {{pageref:9_transformation-of-the-ravenous-beast-to-the-torpid-toad}} |
-| *荊の杖への変じ* | MuHe | 10 | {{pageref:9_transformation-of-the-thorny-staff}} |
+| *飢えたる獣をまどろむ蟇に変ず* | MuAn | 25 | {{pageref:9_transformation-of-the-ravenous-beast-to-the-torpid-toad}} |
+| *棘をまとう杖* | MuHe | 10 | {{pageref:9_transformation-of-the-thorny-staff}} |
 | *纏いつく蔓の罠* | CrHe | 15 | {{pageref:9_trap-of-the-entwining-vines}} |
 | *火を捕らう* | MuIg | 25 | {{pageref:9_trapping-the-fire}} |
 | *裏切りの槍* | ReHe | 25 | {{pageref:9_treacherous-spear}} |
 | *灰の道を踏む* | PeHe | 30 | {{pageref:9_treading-the-ashen-path}} |
 | *松明の炎の揺らぎ跳び* | ReIg | 5 | {{pageref:9_tremulous-vault-of-the-torchs-flame}} |
-| *傷つきし獣のまことの安らい* | CrAn | 20 | {{pageref:9_true-rest-of-the-injured-brute}} |
-| *気を見透かす眼* | InAu | 15 | {{pageref:9_true-sight-of-the-air}} |
+| *傷負いし獣の真の憩い* | CrAn | 20 | {{pageref:9_true-rest-of-the-injured-brute}} |
+| *大気を見透かす眼* | InAu | 15 | {{pageref:9_true-sight-of-the-air}} |
 | *童のごとき信* | PeMe | 10 | {{pageref:9_trust-of-childlike-faith}} |
 | *舌の捩れ* | PeCo | 30 | {{pageref:9_twist-of-the-tongue}} |
 | *生ける木を捩る* | ReHe | 25 | {{pageref:9_twist-the-living-tree}} |
@@ -1480,14 +1480,14 @@
 | *見えざる荷担ぎ* | ReTe | 10 | {{pageref:9_unseen-porter}} |
 | *揺るがぬ大地* | ReTe | 10 | {{pageref:9_unyielding-earth}} |
 | *姿を隠す帳* | PeIm | 20 | {{pageref:9_veil-of-invisibility}} |
-| *子を成さぬ濁り水* | MuAq | 45 | {{pageref:9_vile-water-of-sterility}} |
+| *命宿さぬ濁り水* | MuAq | 45 | {{pageref:9_vile-water-of-sterility}} |
 | *蝮の睨み* | ReAn | 15 | {{pageref:9_vipers-gaze}} |
-| *熱の光を見る眼* | InIg | 20 | {{pageref:9_vision-of-heats-light}} |
+| *熱映す眼* | InIg | 20 | {{pageref:9_vision-of-heats-light}} |
 | *憑く霊を見る眼* | MuMe | 40 | {{pageref:9_vision-of-the-haunting-spirits}} |
 | *奈落の怖れの幻* | ReMe | 30 | {{pageref:9_visions-of-the-infernal-terrors}} |
-| *湖水の物言い* | InAq | 25 | {{pageref:9_voice-of-the-lake}} |
+| *湖との語らい* | InAq | 25 | {{pageref:9_voice-of-the-lake}} |
 | *歩く屍* | ReCo | 35 | {{pageref:9_walking-corpse}} |
-| *生ける木の壁* | CrHe | 25 | {{pageref:9_wall-of-living-wood}} |
+| *生ける樫の壁* | CrHe | 25 | {{pageref:9_wall-of-living-wood}} |
 | *護りの石壁* | CrTe | 25 | {{pageref:9_wall-of-protecting-stone}} |
 | *荊の壁* | CrHe | 20 | {{pageref:9_wall-of-thorns}} |
 | *風の妖精を阻む結界* | ReAu | 可変 | {{pageref:9_ward-against-faeries-of-the-air}} |
@@ -1495,21 +1495,21 @@
 | *水の妖精を阻む結界* | ReAq | 可変 | {{pageref:9_ward-against-faeries-of-the-waters}} |
 | *森の妖精を阻む結界* | ReHe | 可変 | {{pageref:9_ward-against-faeries-of-the-wood}} |
 | *熱と炎を阻む結界* | ReIg | 25 | {{pageref:9_ward-against-heat-and-flames}} |
-| *雨を阻む結界* | ReAu | 10 | {{pageref:9_ward-against-rain}} |
+| *雨寄せぬ結界* | ReAu | 10 | {{pageref:9_ward-against-rain}} |
 | *伝えの獣を阻む結界* | ReAn | 可変 | {{pageref:9_ward-against-the-beasts-of-legend}} |
 | *木を阻む結界* | ReHe | 25 | {{pageref:9_ward-against-wood}} |
 | *見張りの結界* | ReVi | 可変 | {{pageref:9_watching-ward}} |
-| *溺れさせ砕く波* | ReAq | 30 | {{pageref:9_waves-of-drowning-and-smashing}} |
-| *蜘蛛の織り手の絡め網* | CrAn | 35 | {{pageref:9_weavers-trap-of-webs}} |
+| *人を呑み、舟を砕く波* | ReAq | 30 | {{pageref:9_waves-of-drowning-and-smashing}} |
+| *蜘蛛の織りなす絡め網* | CrAn | 35 | {{pageref:9_weavers-trap-of-webs}} |
 | *千の奈落の重み* | CrMe | 25 | {{pageref:9_weight-of-a-thousand-hells}} |
 | *光なき井戸* | PeIg | 25 | {{pageref:9_well-without-light}} |
 | *囁く風* | InAu | 15 | {{pageref:9_whispering-winds}} |
 | *黒き門越しの囁き* | InCo | 15 | {{pageref:9_whispers-through-the-black-gate}} |
 | *見えざる投石紐の操り* | ReTe | 10 | {{pageref:9_wielding-the-invisible-sling}} |
-| *背を押す風* | ReAu | 5 | {{pageref:9_wind-at-the-back}} |
+| *背を慕う風* | ReAu | 5 | {{pageref:9_wind-at-the-back}} |
 | *世俗の静寂を運ぶ風* | PeVi | 可変 | {{pageref:9_wind-of-mundane-silence}} |
 | *風に乗る翼* | CrAu | 30 | {{pageref:9_wings-of-the-soaring-wind}} |
-| *冬の氷の手* | PeIg | 10 | {{pageref:9_winters-icy-touch}} |
+| *冬の冷たき手* | PeIg | 10 | {{pageref:9_winters-icy-touch}} |
 | *魔術師の秋* | PeHe | 15 | {{pageref:9_wizards-autumn}} |
 | *魔術師の増強［形相］* | MuVi | 可変 | {{pageref:9_wizards-boost-form}} |
 | *魔術師の同調* | MuVi | 可変 | {{pageref:9_wizards-communion}} |
@@ -1522,64 +1522,64 @@
 | *揺らめく炎の言の葉* | InIg | 35 | {{pageref:9_words-of-the-flickering-flame}} |
 | *破られぬ静寂の言の葉* | CrMe | 10 | {{pageref:9_words-of-the-unbroken-silence}} |
 | *泣き止まぬ傷* | PeCo | 15 | {{pageref:9_wound-that-weeps}} |
-| *渦巻く風と水の憤り* | CrAu | 65 | {{pageref:9_wrath-of-whirling-winds-and-water}} |
-| *悪臭立つ煙の輪* | CrAu | 10 | {{pageref:9_wreaths-of-foul-smoke}} |
+| *逆巻く風と水の怒り* | CrAu | 65 | {{pageref:9_wrath-of-whirling-winds-and-water}} |
+| *硫黄けぶる輪* | CrAu | 10 | {{pageref:9_wreaths-of-foul-smoke}} |
 
 
-### 呪文指針索引 {#18_spell-guidelines-index}
+### 呪文ガイドライン索引 {#18_spell-guidelines-index}
 
 | 形相 | 技法 | ページ |
 |------|-----------|------|
-| アニマール | クレオー | {{pageref:9_creo-animal-guidelines}} |
-| アニマール | インテルレゴー | {{pageref:9_intellego-animal-guidelines}} |
-| アニマール | ムートー | {{pageref:9_muto-animal-guidelines}} |
-| アニマール | ペルドー | {{pageref:9_perdo-animal-guidelines}} |
-| アニマール | レーゴー | {{pageref:9_rego-animal-guidelines}} |
-| アクアーム | クレオー | {{pageref:9_creo-aquam-guidelines}} |
-| アクアーム | インテルレゴー | {{pageref:9_intellego-aquam-guidelines}} |
-| アクアーム | ムートー | {{pageref:9_muto-aquam-guidelines}} |
-| アクアーム | ペルドー | {{pageref:9_perdo-aquam-guidelines}} |
-| アクアーム | レーゴー | {{pageref:9_rego-aquam-guidelines}} |
-| アウラーム | クレオー | {{pageref:9_creo-auram-guidelines}} |
-| アウラーム | インテルレゴー | {{pageref:9_intellego-auram-guidelines}} |
-| アウラーム | ムートー | {{pageref:9_muto-auram-guidelines}} |
-| アウラーム | ペルドー | {{pageref:9_perdo-auram-guidelines}} |
-| アウラーム | レーゴー | {{pageref:9_rego-auram-guidelines}} |
-| コルプース | クレオー | {{pageref:9_creo-corpus-guidelines}} |
-| コルプース | インテルレゴー | {{pageref:9_intellego-corpus-guidelines}} |
-| コルプース | ムートー | {{pageref:9_muto-corpus-guidelines}} |
-| コルプース | ペルドー | {{pageref:9_perdo-corpus-guidelines}} |
-| コルプース | レーゴー | {{pageref:9_rego-corpus-guidelines}} |
-| ヘルバーム | クレオー | {{pageref:9_creo-herbam-guidelines}} |
-| ヘルバーム | インテルレゴー | {{pageref:9_intellego-herbam-guidelines}} |
-| ヘルバーム | ムートー | {{pageref:9_muto-herbam-guidelines}} |
-| ヘルバーム | ペルドー | {{pageref:9_perdo-herbam-guidelines}} |
-| ヘルバーム | レーゴー | {{pageref:9_rego-herbam-guidelines}} |
-| イグネム | クレオー | {{pageref:9_creo-ignem-guidelines}} |
-| イグネム | インテルレゴー | {{pageref:9_intellego-ignem-guidelines}} |
-| イグネム | ムートー | {{pageref:9_muto-ignem-guidelines}} |
-| イグネム | ペルドー | {{pageref:9_perdo-ignem-guidelines}} |
-| イグネム | レーゴー | {{pageref:9_rego-ignem-guidelines}} |
-| イマーギネム | クレオー | {{pageref:9_creo-imaginem-guidelines}} |
-| イマーギネム | インテルレゴー | {{pageref:9_intellego-imaginem-guidelines}} |
-| イマーギネム | ムートー | {{pageref:9_muto-imaginem-guidelines}} |
-| イマーギネム | ペルドー | {{pageref:9_perdo-imaginem-guidelines}} |
-| イマーギネム | レーゴー | {{pageref:9_rego-imaginem-guidelines}} |
-| メンテム | クレオー | {{pageref:9_creo-mentem-guidelines}} |
-| メンテム | インテルレゴー | {{pageref:9_intellego-mentem-guidelines}} |
-| メンテム | ムートー | {{pageref:9_muto-mentem-guidelines}} |
-| メンテム | ペルドー | {{pageref:9_perdo-mentem-guidelines}} |
-| メンテム | レーゴー | {{pageref:9_rego-mentem-guidelines}} |
-| テルラーム | クレオー | {{pageref:9_creo-terram-guidelines}} |
-| テルラーム | インテルレゴー | {{pageref:9_intellego-terram-guidelines}} |
-| テルラーム | ムートー | {{pageref:9_muto-terram-guidelines}} |
-| テルラーム | ペルドー | {{pageref:9_perdo-terram-guidelines}} |
-| テルラーム | レーゴー | {{pageref:9_rego-terram-guidelines}} |
-| ウィーム | クレオー | {{pageref:9_creo-vim-guidelines}} |
-| ウィーム | インテルレゴー | {{pageref:9_intellego-vim-guidelines}} |
-| ウィーム | ムートー | {{pageref:9_muto-vim-guidelines}} |
-| ウィーム | ペルドー | {{pageref:9_perdo-vim-guidelines}} |
-| ウィーム | レーゴー | {{pageref:9_rego-vim-guidelines}} |
+| Animal | Creo | {{pageref:9_creo-animal-guidelines}} |
+| Animal | Intellego | {{pageref:9_intellego-animal-guidelines}} |
+| Animal | Muto | {{pageref:9_muto-animal-guidelines}} |
+| Animal | Perdo | {{pageref:9_perdo-animal-guidelines}} |
+| Animal | Rego | {{pageref:9_rego-animal-guidelines}} |
+| Aquam | Creo | {{pageref:9_creo-aquam-guidelines}} |
+| Aquam | Intellego | {{pageref:9_intellego-aquam-guidelines}} |
+| Aquam | Muto | {{pageref:9_muto-aquam-guidelines}} |
+| Aquam | Perdo | {{pageref:9_perdo-aquam-guidelines}} |
+| Aquam | Rego | {{pageref:9_rego-aquam-guidelines}} |
+| Auram | Creo | {{pageref:9_creo-auram-guidelines}} |
+| Auram | Intellego | {{pageref:9_intellego-auram-guidelines}} |
+| Auram | Muto | {{pageref:9_muto-auram-guidelines}} |
+| Auram | Perdo | {{pageref:9_perdo-auram-guidelines}} |
+| Auram | Rego | {{pageref:9_rego-auram-guidelines}} |
+| Corpus | Creo | {{pageref:9_creo-corpus-guidelines}} |
+| Corpus | Intellego | {{pageref:9_intellego-corpus-guidelines}} |
+| Corpus | Muto | {{pageref:9_muto-corpus-guidelines}} |
+| Corpus | Perdo | {{pageref:9_perdo-corpus-guidelines}} |
+| Corpus | Rego | {{pageref:9_rego-corpus-guidelines}} |
+| Herbam | Creo | {{pageref:9_creo-herbam-guidelines}} |
+| Herbam | Intellego | {{pageref:9_intellego-herbam-guidelines}} |
+| Herbam | Muto | {{pageref:9_muto-herbam-guidelines}} |
+| Herbam | Perdo | {{pageref:9_perdo-herbam-guidelines}} |
+| Herbam | Rego | {{pageref:9_rego-herbam-guidelines}} |
+| Ignem | Creo | {{pageref:9_creo-ignem-guidelines}} |
+| Ignem | Intellego | {{pageref:9_intellego-ignem-guidelines}} |
+| Ignem | Muto | {{pageref:9_muto-ignem-guidelines}} |
+| Ignem | Perdo | {{pageref:9_perdo-ignem-guidelines}} |
+| Ignem | Rego | {{pageref:9_rego-ignem-guidelines}} |
+| Imaginem | Creo | {{pageref:9_creo-imaginem-guidelines}} |
+| Imaginem | Intellego | {{pageref:9_intellego-imaginem-guidelines}} |
+| Imaginem | Muto | {{pageref:9_muto-imaginem-guidelines}} |
+| Imaginem | Perdo | {{pageref:9_perdo-imaginem-guidelines}} |
+| Imaginem | Rego | {{pageref:9_rego-imaginem-guidelines}} |
+| Mentem | Creo | {{pageref:9_creo-mentem-guidelines}} |
+| Mentem | Intellego | {{pageref:9_intellego-mentem-guidelines}} |
+| Mentem | Muto | {{pageref:9_muto-mentem-guidelines}} |
+| Mentem | Perdo | {{pageref:9_perdo-mentem-guidelines}} |
+| Mentem | Rego | {{pageref:9_rego-mentem-guidelines}} |
+| Terram | Creo | {{pageref:9_creo-terram-guidelines}} |
+| Terram | Intellego | {{pageref:9_intellego-terram-guidelines}} |
+| Terram | Muto | {{pageref:9_muto-terram-guidelines}} |
+| Terram | Perdo | {{pageref:9_perdo-terram-guidelines}} |
+| Terram | Rego | {{pageref:9_rego-terram-guidelines}} |
+| Vim | Creo | {{pageref:9_creo-vim-guidelines}} |
+| Vim | Intellego | {{pageref:9_intellego-vim-guidelines}} |
+| Vim | Muto | {{pageref:9_muto-vim-guidelines}} |
+| Vim | Perdo | {{pageref:9_perdo-vim-guidelines}} |
+| Vim | Rego | {{pageref:9_rego-vim-guidelines}} |
 
 ## 幻獣誌索引 {#18_bestiary-index}
 
@@ -1588,67 +1588,67 @@
 | 名前 | 圏域 | 形相 | 実力値 | ページ |
 |------|-------|-------|-------|------|
 | 毒蛇（アダー、Viperis） | 獣 | — | — | {{pageref:13_adder-viperis}} |
-| エトナ山の霊、アドラヌス | 魔法 | イグネム | 50 | {{pageref:13_adranus-the-spirit-of-mount-etna}} |
-| 風の精霊の例 | 魔法 | アウラーム | 15 | {{pageref:13_an-air-elemental}} |
-| 吟遊詩人アネイリン | 魔法 | イマーギネム | 15 | {{pageref:13_aneirin-the-bard}} |
-| 汚穢の主、バアル・ペオル | 地獄 | コルプース | 30 | {{pageref:13_baal-peor-lord-of-filth}} |
-| バグル、大地のジン | 魔法 | テルラーム | 15 | {{pageref:13_baghl-an-earth-jinni}} |
-| バルトロミュー | 地獄 | メンテム | 50 | {{pageref:13_bartholomew}} |
+| エトナ山の霊、アドラヌス | 魔法 | Ignem | 50 | {{pageref:13_adranus-the-spirit-of-mount-etna}} |
+| 風の精霊の例 | 魔法 | Auram | 15 | {{pageref:13_an-air-elemental}} |
+| 吟遊詩人アネイリン | 魔法 | Imaginem | 15 | {{pageref:13_aneirin-the-bard}} |
+| 汚穢の主、バアル・ペオル | 地獄 | Corpus | 30 | {{pageref:13_baal-peor-lord-of-filth}} |
+| バグル、大地のジン | 魔法 | Terram | 15 | {{pageref:13_baghl-an-earth-jinni}} |
+| バルトロミュー | 地獄 | Mentem | 50 | {{pageref:13_bartholomew}} |
 | 熊（Ursus） | 獣 | — | — | {{pageref:13_bear-ursus}} |
 | 猪（Aper） | 獣 | — | — | {{pageref:13_boar-wild-aper}} |
-| ボンブルカーン | 地獄 | ウィーム | 5 | {{pageref:13_bomburkhan}} |
-| 個人の責め苛む者、ボルドロン | 地獄 | コルプース | 15 | {{pageref:13_bordelon-a-personal-tormentor}} |
+| ボンブルカーン | 地獄 | Vim | 5 | {{pageref:13_bomburkhan}} |
+| 個人の責め苛む者、ボルドロン | 地獄 | Corpus | 15 | {{pageref:13_bordelon-a-personal-tormentor}} |
 | 牡牛（Taurus） | 獣 | — | — | {{pageref:13_bull-taurus}} |
-| イェンギッサルのブラン | 地獄 | アウラーム | 25 | {{pageref:13_buran-of-yenghissar}} |
-| カラドリウス | 魔法 | アニマール | 14 | {{pageref:13_caladrius}} |
+| イェンギッサルのブラン | 地獄 | Auram | 25 | {{pageref:13_buran-of-yenghissar}} |
+| カラドリウス | 魔法 | Animal | 14 | {{pageref:13_caladrius}} |
 | 猫（Felis） | 獣 | — | — | {{pageref:13_cat-felis}} |
-| 蛇のクヌービス | 魔法 | メンテム | 30 | {{pageref:13_chnoubis-the-serpent}} |
-| 悪魔の乗騎 | 地獄 | アニマール | 7 | {{pageref:13_demonic-steed}} |
-| ディートリヒ・フォン・ベルン | 魔法 | コルプース | 35 | {{pageref:13_dietrich-von-bern}} |
-| 地の精霊の例 | 魔法 | テルラーム | 15 | {{pageref:13_an-earth-elemental}} |
-| 妖精の猟犬 | 妖精 | アニマール | 5 | {{pageref:13_faerie-lounds}} |
-| 妖精の騎士 | 妖精 | コルプース | 10 | {{pageref:13_faerie-knight}} |
+| 蛇のクヌービス | 魔法 | Mentem | 30 | {{pageref:13_chnoubis-the-serpent}} |
+| 悪魔の乗騎 | 地獄 | Animal | 7 | {{pageref:13_demonic-steed}} |
+| ディートリヒ・フォン・ベルン | 魔法 | Corpus | 35 | {{pageref:13_dietrich-von-bern}} |
+| 地の精霊の例 | 魔法 | Terram | 15 | {{pageref:13_an-earth-elemental}} |
+| 妖精の猟犬 | 妖精 | Animal | 5 | {{pageref:13_faerie-lounds}} |
+| 妖精の騎士 | 妖精 | Corpus | 10 | {{pageref:13_faerie-knight}} |
 | 隼（ファルコ、Falco） | 獣 | — | — | {{pageref:13_falcon-falco}} |
-| 戦士の悪魔、フィムス | 地獄 | テルラーム | 10 | {{pageref:13_fimus-warrior-demon}} |
-| 火の精霊の例 | 魔法 | イグネム | 15 | {{pageref:13_a-fire-elemental}} |
-| 預言の大天使、ガブリエル | 神聖 | メンテム | 100 | {{pageref:13_gabriel-the-archangel-of-prophecy}} |
-| 亡霊の守護者 | 魔法 | メンテム | 10 | {{pageref:4_ghostly-warder}} |
-| 大レジ | 妖精 | ヘルバーム | 40 | {{pageref:13_great-lezi}} |
-| 巨人グドルティ＝コム | 魔法 | アウラーム | 40 | {{pageref:13_gudruty-kom-the-giant}} |
-| 乳母ヒプタ | 魔法 | アニマール | 15 | {{pageref:13_hipta-the-nurse}} |
-| ドノス（ホノス） | 魔法 | コルプース | 30 | {{pageref:13_donos}} |
+| 戦士の悪魔、フィムス | 地獄 | Terram | 10 | {{pageref:13_fimus-warrior-demon}} |
+| 火の精霊の例 | 魔法 | Ignem | 15 | {{pageref:13_a-fire-elemental}} |
+| 預言の大天使、ガブリエル | 神聖 | Mentem | 100 | {{pageref:13_gabriel-the-archangel-of-prophecy}} |
+| 亡霊の守護者 | 魔法 | Mentem | 10 | {{pageref:4_ghostly-warder}} |
+| 大レジ | 妖精 | Herbam | 40 | {{pageref:13_great-lezi}} |
+| 巨人グドルティ＝コム | 魔法 | Auram | 40 | {{pageref:13_gudruty-kom-the-giant}} |
+| 乳母ヒプタ | 魔法 | Animal | 15 | {{pageref:13_hipta-the-nurse}} |
+| ドノス（ホノス） | 魔法 | Corpus | 30 | {{pageref:13_donos}} |
 | 馬、コーサー（Equus） | 獣 | — | — | {{pageref:13_horse-courser-equus}} |
 | 馬、デストリア（Equus） | 獣 | — | — | {{pageref:13_horse-destrier-equus}} |
 | 猟犬（カニス、Canis） | 獣 | — | — | {{pageref:13_hound-canis}} |
-| 案内人のジン、ジュマイル | 妖精 | ウィーム | 15 | {{pageref:13_jumayl-a-jinni-guide}} |
-| 懲らしめる者、コラゾンタ | 神聖 | イグネム | 30 | {{pageref:13_kolazonta-the-chastiser}} |
+| 案内人のジン、ジュマイル | 妖精 | Vim | 15 | {{pageref:13_jumayl-a-jinni-guide}} |
+| 懲らしめる者、コラゾンタ | 神聖 | Ignem | 30 | {{pageref:13_kolazonta-the-chastiser}} |
 | 獅子（レオ、Leo） | 獣 | — | — | {{pageref:13_lion-leo}} |
-| マルシュヌ卿 | 妖精 | アクアーム | 50 | {{pageref:13_lord-marsyne}} |
-| ルペルスス | 神聖 | アニマール | 20 | {{pageref:13_lupersus}} |
-| 魔法の狼 | 魔法 | アニマール | 20 | {{pageref:13_a-magical-wolf}} |
-| 妖精の給仕、マテオス | 妖精 | ヘルバーム | 10 | {{pageref:13_mateos-the-faerie-butler}} |
-| ミカエル | 地獄 | コルプース | 10 | {{pageref:13_michael}} |
-| 助力者、ナシール | 神聖 | コルプース | 25 | {{pageref:13_nasir-the-delper}} |
-| ポランドルス | 地獄 | アニマール | 20 | {{pageref:13_polandrus}} |
-| ポウドニツァ | 妖精 | アウラーム | 10 | {{pageref:13_południca}} |
-| 安全な港の霊ポルトゥネス | 魔法 | アウラーム | 25 | {{pageref:13_portunes-spirit-of-safe-narbor}} |
-| 炉のドラゴン、プキス | 魔法 | イグネム | 10 | {{pageref:13_pukis-dragon-of-the-hearth}} |
-| レヴェナント、屍の姿 | 魔法 | コルプース | 9 | {{pageref:13_revenant-corpse-like-form}} |
-| レヴェナント、骸骨の姿 | 魔法 | コルプース | 6 | {{pageref:13_revenant-skeletal-form}} |
-| スキタリス | 魔法 | アニマール | 5 | {{pageref:13_scitalis}} |
-| セフェリエル | 神聖 | コルプース | 50 | {{pageref:13_seferiel}} |
-| 亡霊の騎士、サー・ジャイルズ | 魔法 | メンテム | 16 | {{pageref:13_sir-giles-a-ghostly-knight}} |
+| マルシュヌ卿 | 妖精 | Aquam | 50 | {{pageref:13_lord-marsyne}} |
+| ルペルスス | 神聖 | Animal | 20 | {{pageref:13_lupersus}} |
+| 魔法の狼 | 魔法 | Animal | 20 | {{pageref:13_a-magical-wolf}} |
+| 妖精の給仕、マテオス | 妖精 | Herbam | 10 | {{pageref:13_mateos-the-faerie-butler}} |
+| ミカエル | 地獄 | Corpus | 10 | {{pageref:13_michael}} |
+| 助力者、ナシール | 神聖 | Corpus | 25 | {{pageref:13_nasir-the-delper}} |
+| ポランドルス | 地獄 | Animal | 20 | {{pageref:13_polandrus}} |
+| ポウドニツァ | 妖精 | Auram | 10 | {{pageref:13_południca}} |
+| 安全な港の霊ポルトゥネス | 魔法 | Auram | 25 | {{pageref:13_portunes-spirit-of-safe-narbor}} |
+| 炉のドラゴン、プキス | 魔法 | Ignem | 10 | {{pageref:13_pukis-dragon-of-the-hearth}} |
+| レヴェナント、屍の姿 | 魔法 | Corpus | 9 | {{pageref:13_revenant-corpse-like-form}} |
+| レヴェナント、骸骨の姿 | 魔法 | Corpus | 6 | {{pageref:13_revenant-skeletal-form}} |
+| スキタリス | 魔法 | Animal | 5 | {{pageref:13_scitalis}} |
+| セフェリエル | 神聖 | Corpus | 50 | {{pageref:13_seferiel}} |
+| 亡霊の騎士、サー・ジャイルズ | 魔法 | Mentem | 16 | {{pageref:13_sir-giles-a-ghostly-knight}} |
 | 牡鹿（ケルウス、Cervus） | 獣 | — | — | {{pageref:13_stag-cervus}} |
-| 有徳の牡鹿 | 魔法 | アニマール | 17 | {{pageref:13_stag-of-virtue}} |
-| ドラゴン、ステラトゥス | 魔法 | イグネム | 50 | {{pageref:13_stellatus-the-dragon}} |
-| 狼のタルラン | 妖精 | アニマール | 20 | {{pageref:13_tarlan-the-wolf}} |
-| 双頭の猟犬 | 地獄 | アニマール | 10 | {{pageref:13_two-headed-hound}} |
-| 典型的な巨人 | 魔法 | コルプース | 12 | {{pageref:13_a-typical-giant}} |
-| ヴァルキュリヤ | 妖精 | コルプース | 20 | {{pageref:13_valkyrie}} |
-| 水の精霊の例 | 魔法 | アクアーム | 15 | {{pageref:13_a-water-elemental}} |
+| 有徳の牡鹿 | 魔法 | Animal | 17 | {{pageref:13_stag-of-virtue}} |
+| ドラゴン、ステラトゥス | 魔法 | Ignem | 50 | {{pageref:13_stellatus-the-dragon}} |
+| 狼のタルラン | 妖精 | Animal | 20 | {{pageref:13_tarlan-the-wolf}} |
+| 双頭の猟犬 | 地獄 | Animal | 10 | {{pageref:13_two-headed-hound}} |
+| 典型的な巨人 | 魔法 | Corpus | 12 | {{pageref:13_a-typical-giant}} |
+| ヴァルキュリヤ | 妖精 | Corpus | 20 | {{pageref:13_valkyrie}} |
+| 水の精霊の例 | 魔法 | Aquam | 15 | {{pageref:13_a-water-elemental}} |
 | 狼（ルプス、Lupus） | 獣 | — | — | {{pageref:13_wolf-lupus}} |
 | 狼の乗騎 | 妖精 | — | — | {{pageref:13_wolf-mount}} |
-| ツヴェルゲンシュティンメ | 魔法 | イマーギネム | 15 | {{pageref:13_zwergenstimme}} |
+| ツヴェルゲンシュティンメ | 魔法 | Imaginem | 15 | {{pageref:13_zwergenstimme}} |
 
 ## 伝統的索引 {#18_traditional-index}
 
@@ -1702,8 +1702,8 @@
 | Angels（天使） | {{pageref:13_creatures-of-the-divine}} |
 | &nbsp;&nbsp;*see also [Creatures of the Divine](13-bestiary.md#13_creatures-of-the-divine)* |  |
 | Animating Corpses（屍を動かす） | {{pageref:13_animating-corpses-with-magic}} |
-| Animals（アニマール／動物） | {{pageref:13_mundane-beasts}} |
-| Animal (Art)（アニマール／動物） | {{pageref:7_animal-an-animal}}, {{pageref:9_animal-spells}} |
+| Animals（動物） | {{pageref:13_mundane-beasts}} |
+| Animal (Art)（動物） | {{pageref:7_animal-an-animal}}, {{pageref:9_animal-spells}} |
 | Animal Characters（動物のキャラクター） | {{pageref:4_domestic-animal}} |
 | Animal Companion (Flaw)（《友なる動物》） | {{pageref:4_animal-companion}} |
 | Animal Handling (Ability)（〈動物の扱い〉） | {{pageref:5_animal-handling}} |
@@ -1718,7 +1718,7 @@
 | Apprenticeship（徒弟期間） | {{pageref:3_magus-only--apprenticeship}} |
 | Apt Student (Virtue)（《優等生》） | {{pageref:4_apt-student}} |
 | Aptitude for (Sin) (Virtue)（《［罪］への適性》） | {{pageref:4_aptitude-for-sin}} |
-| Aquam (Art)（アクアーム／水） | {{pageref:7_aquam-aq-water}}, {{pageref:9_aquam-spells}} |
+| Aquam (Art)（水） | {{pageref:7_aquam-aq-water}}, {{pageref:9_aquam-spells}} |
 | Arcadia（アルカディア） | {{pageref:12_faerie-realm}} |
 | Arcane Abilities（〈秘術系能力〉） | {{pageref:5_arcane-abilities}} |
 | Arcane Connections（魔導媒体） | {{pageref:7_arcane-connections}} |
@@ -1744,7 +1744,7 @@
 | Attack Advantage（攻撃優位） | {{pageref:11_combat-scores}} |
 | Attack Total（攻撃合計値） | {{pageref:11_combat-scores}} |
 | Auctores（アウクトーレス） | {{pageref:5_academic-abilities}} |
-| Auram (Art)（アウラーム／風） | {{pageref:7_auram-au-air}}, {{pageref:9_auram-spells}} |
+| Auram (Art)（風） | {{pageref:7_auram-au-air}}, {{pageref:9_auram-spells}} |
 | Auras（オーラ） | {{pageref:12_realm-auras}}, {{pageref:12_magical-auras}} |
 | Autumn（秋） | {{pageref:6_autumn}} |
 | Autumn Power（秋の力） | {{pageref:6_autumn-power}} |
@@ -1911,7 +1911,7 @@
 | Corpse, Animating（屍を動かす） | {{pageref:13_animating-corpses-with-magic}} |
 | Corpse Magic (Ability)（〈屍の魔術〉） | {{pageref:5_corpse-magic}} |
 | Corpse Magic (Virtue)（《屍の魔術》） | {{pageref:4_corpse-magic}} |
-| Corpus (Art)（コルプース／肉体） | {{pageref:7_corpus-co-body}}, {{pageref:9_corpus-spells}} |
+| Corpus (Art)（肉体） | {{pageref:7_corpus-co-body}}, {{pageref:9_corpus-spells}} |
 | Corrosion（腐食） | {{pageref:11_heat-and-corrosion}} |
 | Corrupt Beasts（穢れた獣） | {{pageref:13_corrupt-beasts}} |
 | Corrupted Abilities (Flaw)（《穢れた能力》） | {{pageref:4_corrupted-abilities}} |
@@ -1955,7 +1955,7 @@
 | &nbsp;&nbsp;of Magic（魔法圏の） | {{pageref:13_creatures-of-magic}} |
 | &nbsp;&nbsp;Powers（力） | {{pageref:13_creature-powers}} |
 | &nbsp;&nbsp;Size Examples（サイズの例） | {{pageref:13_size-examples}} |
-| Creo (Art)（クレオー／創造） | {{pageref:7_creo-cr-i-create}} |
+| Creo (Art)（創造） | {{pageref:7_creo-cr-i-create}} |
 | Criamon – The Enigma（クリーアモン――エニグマ） | {{pageref:7_criamon--the-enigma}} |
 | Criamon (Template)（クリーアモン（テンプレート）） | {{pageref:3_criamon}} |
 | Criamon, House（クリーアモン派） | {{pageref:2_house-criamon}} |
@@ -2298,14 +2298,14 @@
 | Heir (Flaw)（《相続人》） | {{pageref:4_heir}} |
 | Hell（地獄） | {{pageref:12_infernal-realm}}, {{pageref:14_doctrine}} |
 | Help in the Laboratory（研究室の助手） | {{pageref:8_help-in-the-laboratory}} |
-| Herbam (Art)（ヘルバーム／植物） | {{pageref:7_herbam-he-plant}}, {{pageref:9_herbam-spells}} |
+| Herbam (Art)（植物） | {{pageref:7_herbam-he-plant}}, {{pageref:9_herbam-spells}} |
 | Heresy（異端） | {{pageref:5_theology-christian}}, {{pageref:14_canon-law}} |
 | Hermetic Arts（ヘルメス魔術の術法） | {{pageref:7_hermetic-arts}} |
 | Hermetic Breakthrough（ヘルメス飛躍） | {{pageref:8_breakthrough}} |
 | Hermetic Experience (Virtue)（《ヘルメスの経験》） | {{pageref:4_hermetic-experience}} |
-| Hermetic Houses（ヘルメスの流派） | {{pageref:2_houses-of-hermes}}, {{pageref:3_hermetic-houses-summary}} |
+| Hermetic Houses（ヘルメス魔術団の流派） | {{pageref:2_houses-of-hermes}}, {{pageref:3_hermetic-houses-summary}} |
 | Hermetic Life（ヘルメスの生） | {{pageref:16_hermetic-life}} |
-| Hermetic Magi（ヘルメスのマギ） | {{pageref:1_glossary}}, {{pageref:3_magi}} |
+| Hermetic Magi（ヘルメス魔術団のマギ） | {{pageref:1_glossary}}, {{pageref:3_magi}} |
 | &nbsp;&nbsp;*see also Order of Hermes* |  |
 | Hermetic Magic（ヘルメス魔術） | {{pageref:1_glossary}}, {{pageref:7_hermetic-magic}} |
 | Hermetic Magus (Virtue)（《ヘルメス魔術団のマギ》） | {{pageref:4_hermetic-magus}} |
@@ -2344,9 +2344,9 @@
 | Hunt (Ability)（〈狩猟〉） | {{pageref:5_hunt}} |
 | Hunter (Template)（狩人（テンプレート）） | {{pageref:3_hunter}} |
 | Ice（氷） | {{pageref:11_heat-and-corrosion}} |
-| Ignem (Art)（イグネム／火） | {{pageref:7_ignem-ig-fire}}, {{pageref:9_ignem-spells}} |
+| Ignem (Art)（火） | {{pageref:7_ignem-ig-fire}}, {{pageref:9_ignem-spells}} |
 | Imagined Folk Tradition Vulnerability (Flaw)（《魔除けに脆いという思い込み》） | {{pageref:4_imagined-folk-tradition-vulnerability}} |
-| Imaginem (Art)（イマーギネム／幻） | {{pageref:7_imaginem-im-image}}, {{pageref:9_imaginem-spells}} |
+| Imaginem (Art)（幻） | {{pageref:7_imaginem-im-image}}, {{pageref:9_imaginem-spells}} |
 | Imbued with the Spirit of (Form) (Virtue)（《［形相］の精を宿す者》） | {{pageref:4_imbued-with-the-spirit-of-form}} |
 | Immune to Disease (Virtue)（《病への免疫》） | {{pageref:4_immune-to-disease}} |
 | Immunity to Cold (Virtue)（《寒気への耐性》） | {{pageref:4_immunity-to-cold}} |
@@ -2395,12 +2395,12 @@
 | Inscribed Shadow (Flaw)（《刻まれた影》） | {{pageref:4_inscribed-shadow}} |
 | Inspirational (Virtue)（《鼓舞》） | {{pageref:4_inspirational}} |
 | Instilling Effects（効果を込める） | {{pageref:8_instilling-effects}} |
-| Intellego (Art)（インテルレゴー） | {{pageref:7_intellego-in-i-perceive}} |
+| Intellego (Art)（知覚） | {{pageref:7_intellego-in-i-perceive}} |
 | Intelligence（【知性】） | {{pageref:3_intelligence-int}} |
 | Interfering with Mundanes（世俗への干渉） | {{pageref:2_interfering-with-mundanes}} |
 | Intrigue (Ability)（〈策謀〉） | {{pageref:5_intrigue}} |
 | Intuition (Virtue)（《直観》） | {{pageref:4_intuition}} |
-| Inventing Spells（呪文の発明） | {{pageref:8_inventing-spells}} |
+| Inventing Spells（呪文の編み出し） | {{pageref:8_inventing-spells}} |
 | Inventive Genius (Virtue)（《発明の才》） | {{pageref:4_inventive-genius}} |
 | Invested Items（魔器） | {{pageref:8_invested-items}} |
 | Investigating Enchantments（呪付の調査） | {{pageref:8_investigating-enchantments}} |
@@ -2596,7 +2596,7 @@
 | Melee Weapon Statistics（白兵武器のデータ） | {{pageref:11_melee-weapon-statistics}} |
 | Mendicant Friar (Virtue)（《托鉢修道士》） | {{pageref:4_mendicant-friar}} |
 | Mendicant Friars（托鉢修道士） | {{pageref:14_monasteries}} |
-| Mentem (Art)（メンテム／心） | {{pageref:7_mentem-me-mind}}, {{pageref:9_mentem-spells}} |
+| Mentem (Art)（心） | {{pageref:7_mentem-me-mind}}, {{pageref:9_mentem-spells}} |
 | Mentor (Flaw)（《導師》） | {{pageref:4_mentor}} |
 | Mentored by Demons (Virtue)（《悪魔の教え》） | {{pageref:4_mentored-by-demons}} |
 | Mercenary Captain (Virtue)（《傭兵隊長》） | {{pageref:4_mercenary-captain}} |
@@ -2653,7 +2653,7 @@
 | Music (Ability)（〈音楽〉） | {{pageref:5_music}} |
 | Muslims（イスラム教徒） | {{pageref:4_muqta-muq-ta}}, {{pageref:4_sufi}} |
 | Mute (Flaw)（《唖》） | {{pageref:4_mute}} |
-| Muto (Art)（ムートー／変成） | {{pageref:7_muto-mu-i-transform}} |
+| Muto (Art)（変成） | {{pageref:7_muto-mu-i-transform}} |
 | Mysteries（秘術） | {{pageref:7_mysteries}} |
 | Mystery Cults（秘儀結社） | {{pageref:2_houses-of-hermes}} |
 | (Mystery Cult) Lore (Ability)（〈［秘儀結社］知識〉） | {{pageref:5_mystery-cult-lore}} |
@@ -2718,7 +2718,7 @@
 | Penetration（抵抗貫通力） | {{pageref:7_penetration-total}}, {{pageref:7_penetration}}, {{pageref:7_penetration-1}} |
 | Penetration (Ability)（〈抵抗貫通力〉） | {{pageref:5_penetration}} |
 | Perception（【知覚】） | {{pageref:3_perception-per}} |
-| Perdo (Art)（ペルドー／破壊） | {{pageref:7_perdo-pe-i-destroy}} |
+| Perdo (Art)（破壊） | {{pageref:7_perdo-pe-i-destroy}} |
 | Perfect Balance (Virtue)（《平衡感覚》） | {{pageref:4_perfect-balance}} |
 | Perfect Eye for (Commodity) (Virtue)（《［商品］の目利き》） | {{pageref:4_perfect-eye-for-commodity}} |
 | Perfectus (Virtue)（《完徳者》） | {{pageref:4_perfectus}} |
@@ -2818,7 +2818,7 @@
 | Redcaps（赤帽士） | {{pageref:1_glossary}}, {{pageref:2_house-mercere}} |
 | Refinement (laboratory)（洗練（研究室の）） | {{pageref:8_refinement}} |
 | Regio（レギオー） | {{pageref:6_minor-hooks}}, {{pageref:12_regiones}} |
-| Rego (Art)（レーゴー／操作） | {{pageref:7_rego-re-i-control}} |
+| Rego (Art)（操作） | {{pageref:7_rego-re-i-control}} |
 | Regular (Flaw)（《修道規則の徒》） | {{pageref:4_regular}} |
 | Relic (Virtue)（《聖遺物》） | {{pageref:4_relic}} |
 | Relics（聖遺物） | {{pageref:12_relics}} |
@@ -2949,8 +2949,8 @@
 | Spells（呪文） | {{pageref:1_glossary}}, {{pageref:9_spells}} |
 | &nbsp;&nbsp;Casting（行使） | {{pageref:7_casting-spells}} |
 | &nbsp;&nbsp;Design（設計） | {{pageref:9_spell-design}} |
-| &nbsp;&nbsp;Inventing（考案） | {{pageref:8_inventing-spells}} |
-| &nbsp;&nbsp;Level Guidelines（レベルの指針） | {{pageref:9_level-guidelines}} |
+| &nbsp;&nbsp;Inventing（編み出し） | {{pageref:8_inventing-spells}} |
+| &nbsp;&nbsp;Level Guidelines（レベルのガイドライン） | {{pageref:9_level-guidelines}} |
 | Spirits（精霊） | {{pageref:13_daimons}} |
 | Spirit Votary（精霊の信奉者） | {{pageref:3_spirit-votary}} |
 | Spirit Votary (Virtue)（《精霊の信奉者》） | {{pageref:4_spirit-votary}} |
@@ -3031,7 +3031,7 @@
 | Templar Servant (Virtue)（《テンプル騎士団従僕》） | {{pageref:4_templar-servant}} |
 | Templar Specialist (Virtue)（《テンプル騎士団専門職》） | {{pageref:4_templar-specialist}} |
 | Temporal Influence (Virtue)（《世俗への影響力》） | {{pageref:4_temporal-influence}} |
-| Terram (Art)（テルラーム／地） | {{pageref:7_terram-te-earth}}, {{pageref:9_terram-spells}} |
+| Terram (Art)（地） | {{pageref:7_terram-te-earth}}, {{pageref:9_terram-spells}} |
 | Tethered Magic (Virtue)（《繋がれた魔術》） | {{pageref:4_tethered-magic}} |
 | Theology (Ability)（〈神学〉） | {{pageref:5_theology-christian}} |
 | &nbsp;&nbsp;Christian（キリスト教） | {{pageref:5_theology-christian}} |
@@ -3123,7 +3123,7 @@
 | Vernus（春） | {{pageref:6_vernus}} |
 | Viaticarus (Flaw)（《ウィアティカルス》） | {{pageref:4_viaticarus}} |
 | Viea（ウィエア） | {{pageref:2_trianoma--viea}} |
-| Vim (Art)（ウィーム／力） | {{pageref:7_vim-vi-power}}, {{pageref:9_vim-spells}} |
+| Vim (Art)（力） | {{pageref:7_vim-vi-power}}, {{pageref:9_vim-spells}} |
 | Virtues and Flaws（《美点》と《欠点》） | {{pageref:3_virtues-and-flaws}}, {{pageref:3_virtues-and-flaws-1}}, {{pageref:3_quick-and-easy-virtues-and-flaws}}, {{pageref:4_virtues-and-flaws}} |
 | &nbsp;&nbsp;List of Virtues（《美点》の一覧） | {{pageref:4_list-of-virtues}} |
 | &nbsp;&nbsp;List of Flaws（《欠点》の一覧） | {{pageref:4_list-of-flaws}} |

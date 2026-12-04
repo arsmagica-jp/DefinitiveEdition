@@ -130,7 +130,7 @@
 | `unraveling-the-fabric-of-form` | **Unravelling** the Fabric of (Form)（英米の綴りの揺れ） |
 | `ars-magica-open-license` | **The** Ars Magica Open License |
 | `noble-entertainments` | Entertainments（第14章「貴族」の節） |
-| `chirurgy` | Chirurgy (kie-RUHR-gee)\* |
+| `chirurgy` | Chirurgy (kie-RUHR-gee)※ |
 | `story-flaws` | Personality & Story Flaws |
 | `horrifying-appearance-snake-legs` | Horrifying Appearance — Snake Legs |
 | `warping-3` | 原文に「Warping」の見出しは3つしかなく、第10章のものを指すと判断した |
