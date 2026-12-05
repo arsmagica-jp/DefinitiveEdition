@@ -10,8 +10,7 @@ Definitive Edition の翻訳リポジトリです。
 ```
 第1-6章、第10-12章 288ページ
 ```
-
-![](resources/ars-magica-I-gold-full-cover-B5-300dpi.jpg)
+![](./resources/ars-magica-I-gold-full-cover-B5-300dpi.jpg)
 
 ### 第2巻 魔法ルール
 
@@ -19,7 +18,7 @@ Definitive Edition の翻訳リポジトリです。
 第7-9章 184ページ
 ```
 
-![](resources/ars-magica-I-silver-full-cover-B5-300dpi.jpg)
+![](./resources/ars-magica-II-silver-full-cover-B5-300dpi.jpg)
 
 
 ## 校正へのご協力
