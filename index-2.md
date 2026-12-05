@@ -59,7 +59,7 @@
 | 自身（射程）（Personal (Range)） | {{pageref:9_ranges}} |
 | 視線（射程）（Eye (Range)） | {{pageref:9_ranges}} |
 | 持続時間（Durations） | {{pageref:9_durations}} |
-| 実験（Experimentation） | {{pageref:8_experimentation}} |
+| 実験（Experimentation） | {{pageref:8_arcane-experimentation}} |
 | 弱限界（Lesser Limits） | {{pageref:7_lesser-limits}} |
 | 射程（Ranges） | {{pageref:9_ranges}} |
 | 邪魔（Distractions） |  |
@@ -137,7 +137,7 @@
 | 反復する呪文（Recurring Spells） | {{pageref:7_recurring-spells}} |
 | 日（持続時間）（Sun (Duration)） | {{pageref:9_durations}} |
 | 火（Ignem (Art)） | {{pageref:7_ignem-ig-fire}}, {{pageref:9_ignem-spells}} |
-| 非貫通行使（Forceless Casting） | {{pageref:7_penetration-example}} |
+| 非貫通行使（Forceless Casting） | {{pageref:7_forceless-casting}} |
 | 秘術（Mysteries） | {{pageref:7_mysteries}} |
 | 秘術研究（Arcane Studies） | {{pageref:8_arcane-studies}} |
 | 秘術の実験（Arcane Experimentation） | {{pageref:8_arcane-experimentation}} |
@@ -153,7 +153,7 @@
 | ヘルメス魔術の危険性（Dangers） | {{pageref:7_dangers}} |
 | ヘルメス魔術の術法（Hermetic Arts） | {{pageref:7_hermetic-arts}} |
 | 変成（Muto (Art)） | {{pageref:7_muto-mu-i-transform}} |
-| ホロスコープ（Horoscope） | {{pageref:7_forceless-casting}} |
+| ホロスコープ（Horoscope） | {{pageref:7_sympathetic-connections}} |
 | 本質的性質の限界（Essential Nature, Limit of） | {{pageref:7_limit-of-essential-nature}} |
 | 魔器（Invested Items） | {{pageref:8_invested-items}} |
 | 真の感情の限界（True Feeling, Limit of） | {{pageref:7_limit-of-true-feeling}} |
@@ -183,7 +183,7 @@
 | 容器の目標（Container Targets） | {{pageref:9_container-targets}} |
 | 陽径（持続時間）（Diameter (Duration)） | {{pageref:9_durations}} |
 | 妖精魔術（Faerie Magic） | {{pageref:7_merinita--faerie-magic}} |
-| 類感媒体（Sympathetic Connections） | {{pageref:7_forceless-casting}} |
+| 類感媒体（Sympathetic Connections） | {{pageref:7_sympathetic-connections}} |
 | 類似の呪文（Similar Spells） | {{pageref:8_similar-spells}} |
 | 霊の召喚（Summoning Spirits） | {{pageref:9_summoning-spirits}} |
 | レベル（呪文の）（Levels, Spell） | {{pageref:9_levels}} |

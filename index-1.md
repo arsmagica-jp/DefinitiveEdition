@@ -51,7 +51,6 @@
 | 《異教徒》（Pagan (Flaw)） | {{pageref:4_pagan}} |
 | 《異形の血》（Monstrous Blood (Flaw)） | {{pageref:4_monstrous-blood}} |
 | 《異国育ち》（Foreign Upbringing (Flaw)） | {{pageref:4_foreign-upbringing}} |
-| 《遺恨》（Feud (Flaw)） | {{pageref:4_feud}} |
 | 《遺恨》（Grudge (Flaw)） | {{pageref:4_grudge}} |
 | 石（Stone） | {{pageref:11_missile-weapons}} |
 | 《意志薄弱》（Weak-Willed (Flaw)） | {{pageref:4_weak-willed}} |
@@ -74,7 +73,7 @@
 | 《ウィアティカルス》（Viaticarus (Flaw)） | {{pageref:4_viaticarus}} |
 | ウィース（Vis） | {{pageref:1_glossary}}, {{pageref:6_vis}} |
 | &nbsp;&nbsp;源（Sources） | {{pageref:12_vis-sources}} |
-| 《ウィースの浪費家》（Waster of Vis (Flaw)） | {{pageref:4_weak-characteristics}} |
+| 《ウィースの浪費家》（Waster of Vis (Flaw)） | {{pageref:4_waster-of-vis}} |
 | ウィエア（Viea） | {{pageref:2_trianoma--viea}} |
 | 《ウェヌスの祝福》（Venus' Blessing (Virtue)） | {{pageref:4_venus-blessing}} |
 | 《ウェヌスの呪い》（Curse of Venus (Flaw)） | {{pageref:4_curse-of-venus}} |
@@ -153,7 +152,7 @@
 | 《型なき術者》（Unstructured Caster (Flaw)） | {{pageref:4_unstructured-caster}} |
 | 《片耳》（Missing Ear (Flaw)） | {{pageref:4_missing-ear}} |
 | 《片目》（Missing Eye (Flaw)） | {{pageref:4_missing-eye}} |
-| 《家畜》（Domestic Animal (Virtue)） | {{pageref:4_animal-characters}} |
+| 《家畜》（Domestic Animal (Virtue)） | {{pageref:4_domestic-animal}} |
 | 《カッサラーン式祓魔》（Kassalan Exorcism (Virtue)） | {{pageref:4_kassalan-exorcism}} |
 | カッサラーンの粉（Kassalan Dust） | {{pageref:4_kassalan-dust}} |
 | 《ガバイ》（Gabai (Flaw)） | {{pageref:4_gabai}} |
@@ -161,6 +160,7 @@
 | 《カポ》（Capo (Virtue)） | {{pageref:4_capo}} |
 | 《過保護》（Sheltered Upbringing (Flaw)） | {{pageref:4_sheltered-upbringing}} |
 | 神（God） | {{pageref:2_order-of-hermes}}, {{pageref:12_divine-realm}} |
+| 《家門の確執》（Feud (Flaw)） | {{pageref:4_feud}} |
 | 《借り》（Favors (Flaw)） | {{pageref:4_favors}} |
 | 狩人（テンプレート）（Hunter (Template)） | {{pageref:3_hunter}} |
 | ガレノス（Galen） | {{pageref:5_medicine}} |
@@ -169,7 +169,7 @@
 | 《革裂き》（Leather Ripper (Virtue)） | {{pageref:4_leather-ripper}} |
 | 《宦官》（Eunuch (Virtue)） | {{pageref:4_eunuch}} |
 | 《環境過敏》（Environmental Sensitivity (Flaw)） | {{pageref:4_environmental-sensitivity}} |
-| 環境の気温（Environmental Temperatures） | {{pageref:4_waster-of-vis}} |
+| 環境の気温（Environmental Temperatures） | {{pageref:4_environmental-temperatures}} |
 | 《環境の魔法条件》（Environmental Magic Condition (Flaw)） | {{pageref:4_environmental-magic-condition}} |
 | 《頑固》（Stuck in Your Ways (Flaw)） | {{pageref:4_stuck-in-your-ways}} |
 | 《関節炎》（Arthritis (Flaw)） | {{pageref:4_arthritis}} |
@@ -326,7 +326,7 @@
 | 〈［古語］〉（(Dead Language) (Ability)） | {{pageref:5_dead-language}} |
 | 〈心を蝕む呪い〉（Embitterment (Ability)） | {{pageref:5_embitterment}} |
 | 《心を蝕む呪い》（Embitterment (Virtue)） | {{pageref:4_embitterment}} |
-| 心を蝕む呪い（Embitterment） | {{pageref:5_embitterment}} |
+| 心を蝕む呪い（Embitterment） | {{pageref:7_embitterment}} |
 | 《固執》（Obsessed (Flaw)） | {{pageref:4_obsessed}} |
 | 《個人の力》（Personal Power (Virtue)） | {{pageref:4_personal-power}} |
 | 籠手（武器）（Gauntlet (Weapon)） | {{pageref:11_brawling-weapons}} |
@@ -454,7 +454,7 @@
 | 主宰（Praeco） | {{pageref:2_tribunals}} |
 | 〈呪詛〉（Hex (Ability)） | {{pageref:5_hex}} |
 | 《呪詛》（Hex (Virtue)） | {{pageref:4_hex}} |
-| 《呪付が苦手》（Weak Enchanter (Flaw)） | {{pageref:4_weak-magic}} |
+| 《呪付が苦手》（Weak Enchanter (Flaw)） | {{pageref:4_weak-enchanter}} |
 | 呪付物（Enchanted Items） | {{pageref:6_enchanted-items}} |
 | 呪文（Spells） | {{pageref:1_glossary}} |
 | 呪文習熟の〈能力〉（Spell Mastery Abilities） | {{pageref:5_spell-mastery-abilities}} |
@@ -545,9 +545,9 @@
 | 聖遺物（Relics） | {{pageref:12_relics}} |
 | 性格（Personality Traits） | {{pageref:3_personality-traits}} |
 | 性格（Personality） | {{pageref:3_personality}} |
-| 性格の《欠点》（Personality Flaws） | {{pageref:3_virtues-and-flaws}}, {{pageref:4_virtues-and-flaws}}, {{pageref:4_story}} |
-| 性格の《小欠点》（Minor Personality Flaws） | {{pageref:4_story}} |
-| 性格の《大欠点》（Major Personality Flaws） | {{pageref:4_story}}, {{pageref:4_general}} |
+| 性格の《欠点》（Personality Flaws） | {{pageref:3_virtues-and-flaws}}, {{pageref:4_virtues-and-flaws}}, {{pageref:4_personality}} |
+| 性格の《小欠点》（Minor Personality Flaws） | {{pageref:4_personality}} |
+| 性格の《大欠点》（Major Personality Flaws） | {{pageref:4_personality}}, {{pageref:4_personality--story-flaws}} |
 | 性格のロール（Personality Rolls） | {{pageref:3_personality-rolls}} |
 | 《制御できぬ怪力》（Uncontrollable Strength (Flaw)） | {{pageref:4_uncontrollable-strength}} |
 | 《制限された力》（Restricted Power (Flaw)） | {{pageref:4_restricted-power}} |
@@ -735,7 +735,7 @@
 | 〈動物召喚〉（Summon Animals (Ability)） | {{pageref:5_summon-animals}} |
 | 《動物召喚》（Summon Animals (Virtue)） | {{pageref:4_summon-animals}} |
 | 〈動物の扱い〉（Animal Handling (Ability)） | {{pageref:5_animal-handling}} |
-| 動物のキャラクター（Animal Characters） | {{pageref:4_domestic-animal}} |
+| 動物のキャラクター（Animal Characters） | {{pageref:4_animal-characters}} |
 | 《動物への命令》（Command Animals (Virtue)） | {{pageref:4_command-animals}} |
 | 〈動物理解〉（Animal Ken (Ability)） | {{pageref:5_animal-ken}} |
 | 《動物理解》（Animal Ken (Virtue)） | {{pageref:4_animal-ken}}, {{pageref:4_animal-ken}} |
@@ -746,6 +746,7 @@
 | 《読書家》（Book Learner (Virtue)） | {{pageref:4_book-learner}} |
 | 【特性値】（Characteristics） | {{pageref:3_characteristics}}, {{pageref:3_characteristics-1}} |
 | 《【特性値】強化》（Improved Characteristics (Virtue)） | {{pageref:4_improved-characteristics}} |
+| 《【特性値】低下》（Weak Characteristics (Flaw)） | {{pageref:4_weak-characteristics}} |
 | 《独創的な表現力》（Free Expression (Virtue)） | {{pageref:4_free-expression}} |
 | 《独特の魔術行使》（Exotic Casting (Virtue)） | {{pageref:4_exotic-casting}} |
 | 特別な効果（戦闘の）（Special Effects (combat)） | {{pageref:11_special-effects}} |
@@ -875,7 +876,6 @@
 | 《貧困》（Poor (Flaw)） | {{pageref:4_poor}} |
 | 瀕死（Incapacitation） | {{pageref:11_wounds}} |
 | 《貧弱な【特性値】》（Poor (Characteristic) (Flaw)） | {{pageref:4_poor-characteristic}} |
-| 《貧弱な【特性値】》（Weak Characteristics (Flaw)） | {{pageref:4_weak-enchanter}} |
 | 《フィダーイー》（Fida'i (Virtue)） | {{pageref:4_fidai}} |
 | フィリウス／フィリア（Filius/Filia） | {{pageref:1_glossary}} |
 | 《風来坊》（Rolling Stone (Flaw)） | {{pageref:4_rolling-stone}} |
@@ -1042,9 +1042,9 @@
 | 猛者（テンプレート）（Tough Guy (Template)） | {{pageref:3_tough-guy}} |
 | 《縺れる舌》（Afflicted Tongue (Flaw)） | {{pageref:4_afflicted-tongue}} |
 | 《物覚えが悪い》（Poor Memory (Flaw)） | {{pageref:4_poor-memory}} |
-| 物語の《欠点》（Story Flaws） | {{pageref:4_general}}, {{pageref:4_general}}, {{pageref:4_general}} |
-| 物語の《小欠点》（Minor Story Flaws） | {{pageref:4_personality--story-flaws}} |
-| 物語の《大欠点》（Major Story Flaws） | {{pageref:4_personality--story-flaws}} |
+| 物語の《欠点》（Story Flaws） | {{pageref:4_personality--story-flaws}}, {{pageref:4_personality--story-flaws}}, {{pageref:4_personality--story-flaws}} |
+| 物語の《小欠点》（Minor Story Flaws） | {{pageref:4_story}} |
+| 物語の《大欠点》（Major Story Flaws） | {{pageref:4_story}} |
 | 《脆い魔術》（Vulnerable Magic (Flaw)） | {{pageref:4_vulnerable-magic}} |
 | 《紋様ある器の作り手》（Maker of Textured Vessels (Virtue)） | {{pageref:4_maker-of-textured-vessels}} |
 | 《夜驚》（Night Terrors (Flaw)） | {{pageref:4_night-terrors}} |
@@ -1098,8 +1098,8 @@
 | 《弱い個性》（Weak Personality (Flaw)） | {{pageref:4_weak-personality}} |
 | 《弱い視力》（Poor Eyesight (Flaw)） | {{pageref:4_poor-eyesight}} |
 | 《弱い聴力》（Poor Hearing (Flaw)） | {{pageref:4_poor-hearing}} |
-| 《弱い魔術》（Weak Magic (Flaw)） | {{pageref:4_weak-magic-resistance}} |
-| 《弱い魔法抵抗》（Weak Magic Resistance (Flaw)） | {{pageref:4_environmental-temperatures}} |
+| 《弱い魔術》（Weak Magic (Flaw)） | {{pageref:4_weak-magic}} |
+| 《弱い魔法抵抗》（Weak Magic Resistance (Flaw)） | {{pageref:4_weak-magic-resistance}} |
 | 《四大の魔術》（Elemental Magic (Virtue)） | {{pageref:4_elemental-magic}} |
 | 《癩者のマギ》（Leper Magus (Virtue)） | {{pageref:4_leper-magus}} |
 | 《癩病》（Leprosy (Flaw)） | {{pageref:4_leprosy}} |

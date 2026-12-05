@@ -1704,7 +1704,7 @@ Creoの工作魔術のロール:【知性】+〈呪文操作〉
 | Animating Corpses（屍を動かす） | {{pageref:13_animating-corpses-with-magic}} |
 | Animals（動物） | {{pageref:13_mundane-beasts}} |
 | Animal (Art)（動物） | {{pageref:7_animal-an-animal}}, {{pageref:9_animal-spells}} |
-| Animal Characters（動物のキャラクター） | {{pageref:4_domestic-animal}} |
+| Animal Characters（動物のキャラクター） | {{pageref:4_animal-characters}} |
 | Animal Companion (Flaw)（《友なる動物》） | {{pageref:4_animal-companion}} |
 | Animal Handling (Ability)（〈動物の扱い〉） | {{pageref:5_animal-handling}} |
 | Animal Ken (Ability)（〈動物理解〉） | {{pageref:5_animal-ken}} |
@@ -2039,7 +2039,7 @@ Creoの工作魔術のロール:【知性】+〈呪文操作〉
 | Doctor in (Faculty) (Virtue)（《［学部］博士》） | {{pageref:4_doctor-in-faculty}} |
 | Doctrine（教義） | {{pageref:14_doctrine}} |
 | Dodge（回避） | {{pageref:11_brawling-weapons}} |
-| Domestic Animal (Virtue)（《家畜》） | {{pageref:4_animal-characters}} |
+| Domestic Animal (Virtue)（《家畜》） | {{pageref:4_domestic-animal}} |
 | Dominion（聖堂圏） | {{pageref:12_divine-realm}} |
 | &nbsp;&nbsp;*see also Auras* |  |
 | Dominion Lore (Ability)（〈神聖圏知識〉） | {{pageref:5_dominion-lore}} |
@@ -2069,7 +2069,7 @@ Creoの工作魔術のロール:【知性】+〈呪文操作〉
 | &nbsp;&nbsp;Fire（火） | {{pageref:13_fire-elementals}} |
 | &nbsp;&nbsp;Size, Might, & Characteristics（サイズ・実力値・【特性値】） | {{pageref:13_size-might-and-characteristics-of-elementals}} |
 | &nbsp;&nbsp;Water（水） | {{pageref:13_water-elementals}} |
-| Embitterment（心を蝕む呪い） | {{pageref:5_embitterment}} |
+| Embitterment（心を蝕む呪い） | {{pageref:7_embitterment}} |
 | Embitterment (Ability)（〈心を蝕む呪い〉） | {{pageref:5_embitterment}} |
 | Embitterment (Virtue)（《心を蝕む呪い》） | {{pageref:4_embitterment}} |
 | Emir (Virtue)（《アミール》） | {{pageref:4_emir}} |
@@ -2092,7 +2092,7 @@ Creoの工作魔術のロール:【知性】+〈呪文操作〉
 | Entrancement (Virtue)（《魅了》） | {{pageref:4_entrancement}} |
 | Envied Beauty (Flaw)（《妬まれる美貌》） | {{pageref:4_envied-beauty}} |
 | Envious (Flaw)（《嫉妬深い》） | {{pageref:4_envious}} |
-| Environmental Temperatures（環境の気温） | {{pageref:4_waster-of-vis}} |
+| Environmental Temperatures（環境の気温） | {{pageref:4_environmental-temperatures}} |
 | Environmental Magic Condition (Flaw)（《環境の魔法条件》） | {{pageref:4_environmental-magic-condition}} |
 | Environmental Sensitivity (Flaw)（《環境過敏》） | {{pageref:4_environmental-sensitivity}} |
 | Environmental Trigger（環境誘因） | {{pageref:8_effect-modifications}} |
@@ -2118,7 +2118,7 @@ Creoの工作魔術のロール:【知性】+〈呪文操作〉
 | &nbsp;&nbsp;Adventure（冒険） | {{pageref:10_adventure}} |
 | Exposure（体験） | {{pageref:10_exposure}} |
 | &nbsp;&nbsp;*see also Advancement* |  |
-| Experimentation（実験） | {{pageref:8_experimentation}} |
+| Experimentation（実験） | {{pageref:8_arcane-experimentation}} |
 | Exploration（探検） | {{pageref:15_exploration}} |
 | Exploring Childhood（探検好きな幼少期） | {{pageref:3_sample-childhoods}} |
 | Extractor of (Form) Vis (Virtue)（《［形相］のウィース抽出者》） | {{pageref:4_extractor-of-form-vis}} |
@@ -2178,7 +2178,7 @@ Creoの工作魔術のロール:【知性】+〈呪文操作〉
 | Feral Upbringing (Flaw)（《野生の育ち》） | {{pageref:4_feral-upbringing}} |
 | Ferocity (Virtue)（《獰猛》） | {{pageref:4_ferocity}} |
 | Fettered Magic (Flaw)（《足枷ある魔術》） | {{pageref:4_fettered-magic}} |
-| Feud (Flaw)（《遺恨》） | {{pageref:4_feud}} |
+| Feud (Flaw)（《家門の確執》） | {{pageref:4_feud}} |
 | Feudalism（封建制） | {{pageref:14_feudalism}} |
 | Fickle Nature (Flaw)（《気まぐれな性分》） | {{pageref:4_fickle-nature}} |
 | Fida'i (Virtue)（《フィダーイー》） | {{pageref:4_fidai}} |
@@ -2208,7 +2208,7 @@ Creoの工作魔術のロール:【知性】+〈呪文操作〉
 | Font of Knowledge (Ability)（〈知識の泉〉） | {{pageref:5_font-of-knowledge}} |
 | Font of Knowledge (Virtue)（《知識の泉》） | {{pageref:4_font-of-knowledge}} |
 | Food Deprivation（食料欠乏） | {{pageref:11_deprivation}} |
-| Forceless Casting（非貫通行使） | {{pageref:7_penetration-example}} |
+| Forceless Casting（非貫通行使） | {{pageref:7_forceless-casting}} |
 | Foreign Upbringing (Flaw)（《異国育ち》） | {{pageref:4_foreign-upbringing}} |
 | Forge-Companion (Virtue)（《鍛冶仲間》） | {{pageref:4_forge-companion}} |
 | Forgettable Face (Virtue)（《影の薄い容貌》） | {{pageref:4_forgettable-face}} |
@@ -2330,7 +2330,7 @@ Creoの工作魔術のロール:【知性】+〈呪文操作〉
 | Homing Instinct (Virtue)（《帰巣本能》） | {{pageref:4_homing-instinct}} |
 | Hooks（導入の糸口） | {{pageref:6_hooks}}, {{pageref:15_hooks}} |
 | Hope（希望） | {{pageref:14_doctrine}} |
-| Horoscope（ホロスコープ） | {{pageref:7_forceless-casting}} |
+| Horoscope（ホロスコープ） | {{pageref:7_sympathetic-connections}} |
 | Horrifying Appearance – Snake Legs (Flaw)（《恐ろしい姿――蛇の脚》） | {{pageref:4_horrifying-appearance--snake-legs}} |
 | Hospitallers（聖ヨハネ騎士団） | {{pageref:4_brother-knight}} |
 | Host, The（聖体） | {{pageref:14_sacraments}} |
@@ -2561,8 +2561,8 @@ Creoの工作魔術のロール:【知性】+〈呪文操作〉
 | Magus Templates（マギのテンプレート） | {{pageref:3_magus-templates}} |
 | Major Breakthrough（大飛躍） | {{pageref:8_breakthrough}} |
 | Major Magical Focus (Virtue)（《大いなる魔術の専門分野》） | {{pageref:4_major-magical-focus}} |
-| Major Personality Flaws（性格の《大欠点》） | {{pageref:4_story}}, {{pageref:4_general}} |
-| Major Story Flaws（物語の《大欠点》） | {{pageref:4_personality--story-flaws}} |
+| Major Personality Flaws（性格の《大欠点》） | {{pageref:4_personality}}, {{pageref:4_personality--story-flaws}} |
+| Major Story Flaws（物語の《大欠点》） | {{pageref:4_story}} |
 | Maker of Textured Vessels (Virtue)（《紋様ある器の作り手》） | {{pageref:4_maker-of-textured-vessels}} |
 | Maker of Water Vessels (Virtue)（《水の器の作り手》） | {{pageref:4_maker-of-water-vessels}} |
 | Male Guild Sponsor (Virtue)（《男性ギルド後見人》） | {{pageref:4_male-guild-sponsor}} |
@@ -2619,8 +2619,8 @@ Creoの工作魔術のロール:【知性】+〈呪文操作〉
 | Minor Enchantments (Virtue)（《小呪付の品》） | {{pageref:4_minor-enchantments}} |
 | Minor Magical Focus (Virtue)（《小なる魔術の専門分野》） | {{pageref:4_minor-magical-focus}} |
 | Minor Orders（下級品級） | {{pageref:14_sacraments}} |
-| Minor Personality Flaws（性格の《小欠点》） | {{pageref:4_story}} |
-| Minor Story Flaws（物語の《小欠点》） | {{pageref:4_personality--story-flaws}} |
+| Minor Personality Flaws（性格の《小欠点》） | {{pageref:4_personality}} |
+| Minor Story Flaws（物語の《小欠点》） | {{pageref:4_story}} |
 | Miracles（奇跡） | {{pageref:12_miracles}}, {{pageref:14_miracles}} |
 | Mischievous Childhood（わんぱくな幼少期） | {{pageref:3_sample-childhoods}} |
 | Missile Combat（射撃戦闘） | {{pageref:11_missile-combat}} |
@@ -2731,7 +2731,7 @@ Creoの工作魔術のロール:【知性】+〈呪文操作〉
 | Personal Power (Virtue)（《個人の力》） | {{pageref:4_personal-power}} |
 | Personal Vis Source (Virtue)（《自前のウィース源》） | {{pageref:4_personal-vis-source}} |
 | Personality（性格） | {{pageref:3_personality}} |
-| Personality Flaws（性格の《欠点》） | {{pageref:3_virtues-and-flaws}}, {{pageref:4_virtues-and-flaws}}, {{pageref:4_story}} |
+| Personality Flaws（性格の《欠点》） | {{pageref:3_virtues-and-flaws}}, {{pageref:4_virtues-and-flaws}}, {{pageref:4_personality}} |
 | Personality Rolls（性格のロール） | {{pageref:3_personality-rolls}} |
 | Personality Traits（性格） | {{pageref:3_personality-traits}} |
 | Pessimistic (Flaw)（《悲観的》） | {{pageref:4_pessimistic}} |
@@ -2968,7 +2968,7 @@ Creoの工作魔術のロール:【知性】+〈呪文操作〉
 | Still Casting（静止行使） | {{pageref:7_still-casting}} |
 | Stockade Parma Magica (Flaw)（《柵状のパルマ・マギカ》） | {{pageref:4_stockade-parma-magica}} |
 | Storm (Duration)（嵐（持続時間）） | {{pageref:4_atlantean-magic}} |
-| Story Flaws（物語の《欠点》） | {{pageref:4_general}}, {{pageref:4_general}}, {{pageref:4_general}} |
+| Story Flaws（物語の《欠点》） | {{pageref:4_personality--story-flaws}}, {{pageref:4_personality--story-flaws}}, {{pageref:4_personality--story-flaws}} |
 | Story Ideas（物語の着想） | {{pageref:15_story-ideas}} |
 | Story Types（物語の類型） | {{pageref:15_story-types}} |
 | Stone（石） | {{pageref:11_missile-weapons}} |
@@ -3009,7 +3009,7 @@ Creoの工作魔術のロール:【知性】+〈呪文操作〉
 | Susceptibility to Sunlight (Flaw)（《日光への過敏》） | {{pageref:4_susceptibility-to-sunlight}} |
 | Susceptibility to Warping (Flaw)（《歪曲への過敏》） | {{pageref:4_susceptibility-to-warping}} |
 | Swim (Ability)（〈水泳〉） | {{pageref:5_swim}} |
-| Sympathetic Connections（類感媒体） | {{pageref:7_forceless-casting}} |
+| Sympathetic Connections（類感媒体） | {{pageref:7_sympathetic-connections}} |
 | Tainted Offspring (Flaw)（《汚された子》） | {{pageref:4_tainted-offspring}} |
 | Tainted Treasure (Virtue)（《汚された財宝》） | {{pageref:4_tainted-treasure}} |
 | Tainted Vis（汚されたウィース） | {{pageref:12_tainted-vis}} |
@@ -3150,13 +3150,13 @@ Creoの工作魔術のロール:【知性】+〈呪文操作〉
 | &nbsp;&nbsp;Score（歪曲度） | {{pageref:3_format}} |
 | &nbsp;&nbsp;Limit of（歪曲の限界） | {{pageref:7_limit-of-warping}} |
 | Warrior (Virtue)（《戦闘訓練》） | {{pageref:4_warrior}} |
-| Waster of Vis (Flaw)（《ウィースの浪費家》） | {{pageref:4_weak-characteristics}} |
+| Waster of Vis (Flaw)（《ウィースの浪費家》） | {{pageref:4_waster-of-vis}} |
 | Water-Way (Range)（水路（射程）） | {{pageref:4_atlantean-magic}} |
 | Ways of the (Land) (Virtue)（《［土地］の流儀》） | {{pageref:4_ways-of-the-land}} |
-| Weak Characteristics (Flaw)（《貧弱な【特性値】》） | {{pageref:4_weak-enchanter}} |
-| Weak Enchanter (Flaw)（《呪付が苦手》） | {{pageref:4_weak-magic}} |
-| Weak Magic (Flaw)（《弱い魔術》） | {{pageref:4_weak-magic-resistance}} |
-| Weak Magic Resistance (Flaw)（《弱い魔法抵抗》） | {{pageref:4_environmental-temperatures}} |
+| Weak Characteristics (Flaw)（《【特性値】低下》） | {{pageref:4_weak-characteristics}} |
+| Weak Enchanter (Flaw)（《呪付が苦手》） | {{pageref:4_weak-enchanter}} |
+| Weak Magic (Flaw)（《弱い魔術》） | {{pageref:4_weak-magic}} |
+| Weak Magic Resistance (Flaw)（《弱い魔法抵抗》） | {{pageref:4_weak-magic-resistance}} |
 | Weak Parens (Flaw)（《劣った恩師》） | {{pageref:4_weak-parens}} |
 | Weak Personality (Flaw)（《弱い個性》） | {{pageref:4_weak-personality}} |
 | Weak Scholar (Flaw)（《学びが苦手》） | {{pageref:4_weak-scholar}} |

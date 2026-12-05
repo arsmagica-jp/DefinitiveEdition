@@ -136,6 +136,8 @@
 | Many Marriageable Daughters | 《年頃の娘たち》 | 「《年頃の娘が大勢》」から統一 |
 | Low Tolerance | 《忍耐不足》 | 「《耐性が低い》」から統一 |
 | Loose Magic | 《大雑把な魔術》 | 「《緩い魔術》」から統一 |
+| Weak Characteristics | 《【特性値】低下》 | 「《貧弱な【特性値】》」から変更。`Poor (Characteristic)` の訳語《貧弱な【特性値】》との重複を解消し、対になる《美点》`Improved Characteristics`（《【特性値】強化》）と表記を揃えた |
+| Feud | 《家門の確執》 | 「《遺恨》」から変更。性格《欠点》`Grudge`（《遺恨》）との重複を解消し、家同士・一族同士の抗争である物語《欠点》の性質を明確にした |
 | Judged Unfairly | 《不当な評価》 | 「《不当に裁かれる》」から統一 |
 | Independent Craftsman | 《孤立した職人》 | 「《独立職人》」から統一 |
 | Inconstant Magic | 《定まらぬ魔術》 | 「《移ろう魔術》」から統一 |
@@ -917,7 +919,7 @@
 | --- | --- | --- |
 | supplement | サプリメント | 『アルス・マギカ』の補足製品。「補足資料」「補足書」から統一 |
 | magus / maga / magi | マギ | 単複を区別しない。maga は「女マギ」、普通名詞としての Hermetic magus は「ヘルメス魔術団のマギ」（81件）、Archmagus は「大マギ」。社会階層の《美点》である Hermetic Magus は《ヘルメス魔術団のマギ》と訳し分ける |
-| wizard | 魔術師 | magi（マギ）とは別語。「魔法使い」「マギ」と訳し分かれていた箇所を全て「魔術師」に統一した（**マギは magus/maga/magi 専用**）。Wizard's ◯◯ の固有名も「魔術師の◯◯」。hedge wizard は「俗魔術師」。magician・sorcerer は別語として据え置き |
+| wizard | 魔術師 | magi（マギ）とは別語。「魔法使い」「マギ」と訳し分かれていた箇所をすべて「魔術師」に統一した（**マギは magus/maga/magi 専用**）。Wizard's ◯◯ の固有名も「魔術師の◯◯」。hedge wizard は「俗魔術師」。magician・sorcerer は別語として据え置き |
 
 **Wizard's ◯◯ として「魔術師」を据え置いた語**（magi ではないため）
 
