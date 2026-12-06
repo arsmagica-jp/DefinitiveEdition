@@ -845,8 +845,6 @@
 | 《悲劇的な生涯》（Tragic Life (Flaw)） | {{pageref:4_tragic-life}} |
 | 《庇護》（Protection (Virtue)） | {{pageref:4_protection}} |
 | 《庇護者（コヴナント設定）》（Protector (Hook)） | {{pageref:6_minor-hooks}} |
-| 〈秘術系能力〉（Arcane Abilities） | {{pageref:5_arcane-abilities}} |
-| 《秘術知識》（Arcane Lore (Virtue)） | {{pageref:4_arcane-lore}} |
 | 《非戦闘員》（Noncombatant (Flaw)） | {{pageref:4_noncombatant}} |
 | 非致傷戦闘（Non-lethal Combat） | {{pageref:11_non-lethal-combat}} |
 | 《必須の条件》（Necessary Condition (Flaw)） | {{pageref:4_necessary-condition}} |
@@ -927,8 +925,6 @@
 | 《ヘルメスの経験》（Hermetic Experience (Virtue)） | {{pageref:4_hermetic-experience}} |
 | 《ヘルメスの庇護者》（Hermetic Patron (Flaw)） | {{pageref:4_hermetic-patron}} |
 | ヘルメスの評判（Hermetic Reputation） | {{pageref:3_reputations}} |
-| ヘルメス魔術団のマギ（Hermetic Magi） | {{pageref:1_glossary}}, {{pageref:3_magi}} |
-| ヘルメス魔術団の流派（Hermetic Houses） | {{pageref:2_houses-of-hermes}}, {{pageref:3_hermetic-houses-summary}} |
 | ヘルメス《美点》と《欠点》（Hermetic Virtues and Flaws） | {{pageref:3_virtues-and-flaws-1}} |
 | 〈ヘルメス法典〉（Code of Hermes (Ability)） | {{pageref:5_code-of-hermes}} |
 | ヘルメス法典（Code of Hermes） | {{pageref:1_glossary}}, {{pageref:2_code-of-hermes}} |
@@ -940,6 +936,8 @@
 | &nbsp;&nbsp;歴史（History） | {{pageref:2_history-of-the-order}} |
 | 《ヘルメス魔術団における威光》（Hermetic Prestige (Virtue)） | {{pageref:4_hermetic-prestige}} |
 | 《ヘルメス魔術団のマギ》（Hermetic Magus (Virtue)） | {{pageref:4_hermetic-magus}} |
+| ヘルメス魔術団のマギ（Hermetic Magi） | {{pageref:1_glossary}}, {{pageref:3_magi}} |
+| ヘルメス魔術団の流派（Hermetic Houses） | {{pageref:2_houses-of-hermes}}, {{pageref:3_hermetic-houses-summary}} |
 | 〈変身能力者〉（Shapeshifter (Ability)） | {{pageref:4_shapeshifter}} |
 | 《変身能力者》（Shapeshifter (Virtue)） | {{pageref:4_shapeshifter}} |
 | 《遍歴職人》（Journeyman (Virtue)） | {{pageref:4_journeyman}} |
@@ -988,10 +986,12 @@
 | 《学びの制限》（Restricted Learning (Flaw)） | {{pageref:4_restricted-learning}} |
 | 〈魔法感受性〉（Magic Sensitivity (Ability)） | {{pageref:5_magic-sensitivity}} |
 | 《魔法感受性》（Magic Sensitivity (Virtue)） | {{pageref:4_magic-sensitivity}} |
+| 〈魔法系能力〉（Arcane Abilities） | {{pageref:5_arcane-abilities}} |
 | 魔法圏（Magic Realm） | {{pageref:12_magic-realm}} |
 | 〈魔法圏知識〉（Magic Lore (Ability)） | {{pageref:5_magic-lore}} |
 | 魔法圏の生き物（Magical Creatures） | {{pageref:2_magical-creatures}}, {{pageref:12_magical-creatures}} |
 | 魔法圏のオーラ（Magic Aura） | {{pageref:12_magical-auras}} |
+| 《魔法知識》（Arcane Lore (Virtue)） | {{pageref:4_arcane-lore}} |
 | 《魔法による歪み》（Warped by Magic (Flaw)） | {{pageref:4_warped-by-magic}} |
 | 魔法のアイテム（Magical Items） | {{pageref:2_magical-items}} |
 | 《魔法の血脈》（Magical Blood (Virtue)） | {{pageref:4_magical-blood}} |

@@ -138,9 +138,7 @@
 | 日（持続時間）（Sun (Duration)） | {{pageref:9_durations}} |
 | 火（Ignem (Art)） | {{pageref:7_ignem-ig-fire}}, {{pageref:9_ignem-spells}} |
 | 非貫通行使（Forceless Casting） | {{pageref:7_forceless-casting}} |
-| 秘術（Mysteries） | {{pageref:7_mysteries}} |
-| 秘術研究（Arcane Studies） | {{pageref:8_arcane-studies}} |
-| 秘術の実験（Arcane Experimentation） | {{pageref:8_arcane-experimentation}} |
+| 秘儀（Mysteries） | {{pageref:7_mysteries}} |
 | 秘匿行使（Obfuscated Casting） | {{pageref:7_obfuscated-casting}} |
 | 飛躍（Breakthrough） | {{pageref:8_breakthrough}} |
 | ビョルネール――心獣（Bjornaer — The Heartbeast） | {{pageref:7_bjornaer--the-heartbeast}} |
@@ -169,6 +167,8 @@
 | 魔法の感覚（Magical Senses） | {{pageref:9_magical-senses}} |
 | 魔法の結界（Magical Wards） | {{pageref:9_magical-wards}} |
 | 魔法の限界（Limits of Magic） | {{pageref:7_limits-of-magic}} |
+| 魔法の研究（Arcane Studies） | {{pageref:8_arcane-studies}} |
+| 魔法の実験（Arcane Experimentation） | {{pageref:8_arcane-experimentation}} |
 | 魔法の呪付（Magical Enchantments） | {{pageref:8_enchantments}} |
 | 魔法の品を作る（Crafting Magical Objects） | {{pageref:9_magical-craft}} |
 | 幻（Imaginem (Art)） | {{pageref:7_imaginem-im-image}}, {{pageref:9_imaginem-spells}} |

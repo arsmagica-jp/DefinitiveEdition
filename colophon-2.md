@@ -65,9 +65,9 @@ Ars Magica players participate in a vibrant fan community on discussion forums h
 <div style="break-before: page;"></div>
 
 :::wide
-本書は、Ars Magica Definitive Edition の1-6章および10-12章を翻訳したものです。
+本書は、Ars Magica Definitive Edition の7-10章を翻訳したものです。
 
-残りの章のうち、7-10章は第2巻に収録しています。
+残りの章のうち、1-6章および10-12章は第1巻に収録しています。
 
 13章以降は下記ウェブサイトにて公開しています。
 :::

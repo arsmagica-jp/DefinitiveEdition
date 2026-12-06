@@ -977,7 +977,7 @@ Aquamの基本の「個人」5つ分（水）。
 - その創作物が何らかの形で変質する。それは必ずしも副次効果や効果の変質の区分に当てはまらないが、望むならそうしてもよい。これによりストーリーガイドはあらゆる種類の超常の効果を持ち込める――その創作物が別の圏域から強く影響を受けることさえありうる。結果はマギの視点から見て良いものでも悪いものでもよいが、トループにとって興味深いものであるべきである。
 - 物語の出来事が起こる。これは何でもよく、大きな筋書きを導入する機会としても、短く愉快な寄り道としても使える。直ちに起こる必要はない。制御を失った魔術が何かを動かし始めるのかもしれないし、しばらく後にその創作物を特定の状況で使った結果かもしれない。この物語の出来事は基本的に良いものでもありうる。たとえばマギが使い魔の候補の注意を引くかもしれない。その物語の出来事が別段の必要を生じないかぎり、作業そのものについては特別な効果なしとして扱う。
 
-**発見:**単純ダイスを振り、危険度の修正を加える。秘術の発見（『ArMD』 {{pageref:8_breakthrough}}ページ参照）に取り組んでいるのであれば、その作業を進める発見を得、この表は無視する。
+**発見:**単純ダイスを振り、危険度の修正を加える。魔法の発見（『ArMD』 {{pageref:8_breakthrough}}ページ参照）に取り組んでいるのであれば、その作業を進める発見を得、この表は無視する。
 
 | 出目 | 結果 |
 |------|--------|
@@ -1720,13 +1720,13 @@ Creoの工作魔術のロール:【知性】+〈呪文操作〉
 | Aptitude for (Sin) (Virtue)（《［罪］への適性》） | {{pageref:4_aptitude-for-sin}} |
 | Aquam (Art)（水） | {{pageref:7_aquam-aq-water}}, {{pageref:9_aquam-spells}} |
 | Arcadia（アルカディア） | {{pageref:12_faerie-realm}} |
-| Arcane Abilities（〈秘術系能力〉） | {{pageref:5_arcane-abilities}} |
+| Arcane Abilities（〈魔法系能力〉） | {{pageref:5_arcane-abilities}} |
 | Arcane Connections（魔導媒体） | {{pageref:7_arcane-connections}} |
 | &nbsp;&nbsp;Limit of（魔導媒体の限界） | {{pageref:7_limit-of-arcane-connections}} |
 | &nbsp;&nbsp;Fixing（固定） | {{pageref:8_fixing-arcane-connections}} |
-| Arcane Experimentation（秘術の実験） | {{pageref:8_arcane-experimentation}} |
-| Arcane Lore (Virtue)（《秘術知識》） | {{pageref:4_arcane-lore}} |
-| Arcane Studies（秘術研究） | {{pageref:8_arcane-studies}} |
+| Arcane Experimentation（魔法の実験） | {{pageref:8_arcane-experimentation}} |
+| Arcane Lore (Virtue)（《魔法知識》） | {{pageref:4_arcane-lore}} |
+| Arcane Studies（魔法の研究） | {{pageref:8_arcane-studies}} |
 | Archangels（大天使） | [*see Angels*](13-bestiary.md#13_creatures-of-the-divine) |
 | Archieunuch (Virtue)（《大宦官》） | {{pageref:4_archieunuch}} |
 | (Area) Lore (Ability)（〈［地域］知識〉） | {{pageref:5_area-lore}} |
@@ -2654,7 +2654,7 @@ Creoの工作魔術のロール:【知性】+〈呪文操作〉
 | Muslims（イスラム教徒） | {{pageref:4_muqta-muq-ta}}, {{pageref:4_sufi}} |
 | Mute (Flaw)（《唖》） | {{pageref:4_mute}} |
 | Muto (Art)（変成） | {{pageref:7_muto-mu-i-transform}} |
-| Mysteries（秘術） | {{pageref:7_mysteries}} |
+| Mysteries（秘儀） | {{pageref:7_mysteries}} |
 | Mystery Cults（秘儀結社） | {{pageref:2_houses-of-hermes}} |
 | (Mystery Cult) Lore (Ability)（〈［秘儀結社］知識〉） | {{pageref:5_mystery-cult-lore}} |
 | Mystery Initiation（秘儀参入） | {{pageref:10_mystery-initiation}} |
