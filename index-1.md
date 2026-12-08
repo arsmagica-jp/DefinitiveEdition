@@ -162,6 +162,7 @@
 | 《家畜》（Domestic Animal (Virtue)） | {{pageref:4_domestic-animal}} |
 | 《カッサラーン式祓魔》（Kassalan Exorcism (Virtue)） | {{pageref:4_kassalan-exorcism}} |
 | カッサラーンの粉（Kassalan Dust） | {{pageref:4_kassalan-dust}} |
+| 【活力】（Stamina） | {{pageref:3_stamina-sta}} |
 | 《ガバイ》（Gabai (Flaw)） | {{pageref:4_gabai}} |
 | 《可変の力》（Variable Power (Virtue)） | {{pageref:4_variable-power}} |
 | 《カポ》（Capo (Virtue)） | {{pageref:4_capo}} |
@@ -569,7 +570,6 @@
 | 聖なるオーラ（Divine Aura） | {{pageref:12_divine-auras}} |
 | 《性別規範不適合》（Gender Nonconforming (Flaw)） | {{pageref:4_gender-nonconforming}} |
 | 《性別変換》（Gender Shift (Virtue)） | {{pageref:4_gender-shift}} |
-| 【生命】（Stamina） | {{pageref:3_stamina-sta}} |
 | 《生命力による増幅》（Life Boost (Virtue)） | {{pageref:4_life-boost}} |
 | 《生命力燃焼即興魔術》（Life-Linked Spontaneous Magic (Virtue)） | {{pageref:4_life-linked-spontaneous-magic}} |
 | 《制約》（Restriction (Flaw)） | {{pageref:4_restriction}} |
