@@ -18,7 +18,7 @@
 | 階級（Magnitudes） | {{pageref:9_magnitudes}} |
 | 風（Auram (Art)） | {{pageref:7_auram-au-air}}, {{pageref:9_auram-spells}} |
 | 簡易呪付（Lesser Enchantments） | {{pageref:8_lesser-enchantments}} |
-| 環境誘因（Environmental Trigger） | {{pageref:8_effect-modifications}} |
+| 環境発動（Environmental Trigger） | {{pageref:8_effect-modifications}} |
 | 儀式呪文（Ritual Spells） | {{pageref:9_ritual-spells}} |
 | 儀式魔術（Ritual Magic） | {{pageref:7_ritual-magic}} |
 | 技法（Technique） | {{pageref:7_techniques}} |
@@ -40,7 +40,6 @@
 | &nbsp;&nbsp;《美点》と《欠点》（Virtues and Flaws） | {{pageref:8_laboratory-virtues-and-flaws}} |
 | 研究室合計値（Lab Total） | {{pageref:8_basic-laboratory-activities}} |
 | 研究室の助手（Help in the Laboratory） | {{pageref:8_help-in-the-laboratory}} |
-| 幻視（Vision） | {{pageref:9_magical-senses}} |
 | 元素の形相（Elemental Forms） | {{pageref:7_elemental-forms}} |
 | 効果頻度表（Effect Frequency Table） | {{pageref:8_effect-frequency-table}} |
 | 効果を込める（Instilling Effects） | {{pageref:8_instilling-effects}} |
@@ -54,6 +53,7 @@
 | 護符（Charms） | {{pageref:7_charms}} |
 | 祭式行使（Ceremonial Casting） | {{pageref:7_ceremonial-casting}}, {{pageref:7_ceremonial-casting-1}} |
 | 雑集派（Ex Miscellanea, House） | {{pageref:7_ex-miscellanea-traditions}} |
+| 視覚（Vision） | {{pageref:9_magical-senses}} |
 | 時間の限界（Time, Limit of） | {{pageref:7_limit-of-time}} |
 | 地獄圏の限界（Infernal, Limit of The） | {{pageref:7_limit-of-the-infernal}} |
 | 自身（射程）（Personal (Range)） | {{pageref:9_ranges}} |

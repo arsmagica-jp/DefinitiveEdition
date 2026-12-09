@@ -33,6 +33,7 @@
 | 《足枷ある魔術》（Fettered Magic (Flaw)） | {{pageref:4_fettered-magic}} |
 | 《足萎え》（Hobbled (Flaw)） | {{pageref:4_hobbled}} |
 | 《扱いにくい配下》（Difficult Underlings (Flaw)） | {{pageref:4_difficult-underlings}} |
+| 悪漢（テンプレート）（Rogue (Template)） | {{pageref:3_rogue}} |
 | 《アトランティス魔術》（Atlantean Magic (Virtue)） | {{pageref:4_atlantean-magic}} |
 | 《アミール》（Emir (Virtue)） | {{pageref:4_emir}} |
 | 嵐（持続時間）（Storm (Duration)） | {{pageref:4_atlantean-magic}} |
@@ -57,8 +58,7 @@
 | 《遺恨》（Grudge (Flaw)） | {{pageref:4_grudge}} |
 | 石（Stone） | {{pageref:11_missile-weapons}} |
 | 《意志薄弱》（Weak-Willed (Flaw)） | {{pageref:4_weak-willed}} |
-| イスラム教（Islam） | {{pageref:4_educated-islamic}}, {{pageref:4_sufi}}, {{pageref:5_theology-islam}} |
-| イスラム教徒（Muslims） | {{pageref:4_muqta-muq-ta}}, {{pageref:4_sufi}} |
+| イスラーム（Islam） | {{pageref:4_educated-islamic}}, {{pageref:4_sufi}}, {{pageref:5_theology-islam}} |
 | 〈イスラーム法〉（Islamic Law (Ability)） | {{pageref:5_islamic-law}} |
 | 異端（Heresy） | {{pageref:5_theology-christian}} |
 | 《一介の学生》（Simple Student (Virtue)） | {{pageref:4_simple-student}} |
@@ -77,7 +77,7 @@
 | ウィース（Vis） | {{pageref:1_glossary}}, {{pageref:6_vis}} |
 | &nbsp;&nbsp;源（Sources） | {{pageref:12_vis-sources}} |
 | 《ウィースの浪費家》（Waster of Vis (Flaw)） | {{pageref:4_waster-of-vis}} |
-| ウィエア（Viea） | {{pageref:2_trianoma--viea}} |
+| ヴィエア（Viea） | {{pageref:2_trianoma--viea}} |
 | 《ウェヌスの祝福》（Venus' Blessing (Virtue)） | {{pageref:4_venus-blessing}} |
 | 《ウェヌスの呪い》（Curse of Venus (Flaw)） | {{pageref:4_curse-of-venus}} |
 | ウェルディーティウス（テンプレート）（Verditius (Template)） | {{pageref:3_verditius}} |
@@ -218,14 +218,14 @@
 | 《教会育ち》（Church Upbringing (Flaw)） | {{pageref:4_church-upbringing}} |
 | 教会での評判（Ecclesiastical Reputation） | {{pageref:3_reputations}} |
 | 教会法（Canon Law） | {{pageref:5_civil-and-canon-law}} |
-| 《強化［術法］》（Puissant Art (Virtue)） | {{pageref:4_puissant-art}} |
+| 《強化〈術法〉》（Puissant Art (Virtue)） | {{pageref:4_puissant-art}} |
 | 《恐喝》（Blackmail (Flaw)） | {{pageref:4_blackmail}} |
 | 《強化〈能力〉》（Puissant Ability (Virtue)） | {{pageref:4_puissant-ability}} |
 | 〈教授〉（Teaching (Ability)） | {{pageref:5_teaching}} |
 | 教授（Teaching） | {{pageref:10_teaching}} |
 | 《強靭》（Tough (Virtue)） | {{pageref:4_tough}} |
 | 《郷紳／淑女》（Gentleman/Woman (Virtue)） | {{pageref:4_gentlemanwoman}} |
-| 狂戦士（テンプレート）（Berserker (Template)） | {{pageref:3_berserker}} |
+| 凶暴者（テンプレート）（Berserker (Template)） | {{pageref:3_berserker}} |
 | 《共同経営者》（Partner (Virtue)） | {{pageref:4_partner}} |
 | 《器用貧乏》（Master of None (Flaw)） | {{pageref:4_master-of-none}} |
 | 《恐怖》（Fear (Flaw)） | {{pageref:4_fear}} |
@@ -394,7 +394,7 @@
 | 地獄圏（Infernal, The） | {{pageref:1_glossary}}, {{pageref:12_infernal-realm}} |
 | 〈地獄圏知識〉（Infernal Lore (Ability)） | {{pageref:5_infernal-lore}} |
 | 地獄圏の生き物（Infernal Creatures） |  |
-| &nbsp;&nbsp;力（Powers） | {{pageref:4_demonic-powers}} |
+| &nbsp;&nbsp;力（Powers） | {{pageref:13_demonic-powers}} |
 | 地獄圏のオーラ（Infernal Aura） | {{pageref:12_infernal-auras}} |
 | 《地獄の家宝》（Infernal Heirloom (Virtue)） | {{pageref:4_infernal-heirloom}} |
 | 《地獄の力への過敏》（Susceptibility to Infernal Power (Flaw)） | {{pageref:4_susceptibility-to-infernal-power}} |
@@ -461,7 +461,7 @@
 | 《呪付が苦手》（Weak Enchanter (Flaw)） | {{pageref:4_weak-enchanter}} |
 | 呪付物（Enchanted Items） | {{pageref:6_enchanted-items}} |
 | 呪文（Spells） | {{pageref:1_glossary}} |
-| 呪文習熟の〈能力〉（Spell Mastery Abilities） | {{pageref:5_spell-mastery-abilities}} |
+| 〈呪文習熟能力〉（Spell Mastery Abilities） | {{pageref:5_spell-mastery-abilities}} |
 | 〈呪文操作〉（Finesse (Ability)） | {{pageref:5_finesse}} |
 | 呪文ダメージ（Spell Damage） | {{pageref:11_spell-damage}} |
 | 呪文の習熟（Spell Mastery） | {{pageref:3_abilities}} |
@@ -496,7 +496,7 @@
 | 《職人の癒し》（Crafter's Healing (Virtue)） | {{pageref:4_crafters-healing}} |
 | 食料欠乏（Food Deprivation） | {{pageref:11_deprivation}} |
 | 《所作魔術》（Performance Magic (Virtue)） | {{pageref:4_performance-magic}} |
-| 女性の学者（テンプレート）（Female Scholar (Template)） | {{pageref:3_female-scholar}} |
+| 女性学者（テンプレート）（Female Scholar (Template)） | {{pageref:3_female-scholar}} |
 | 書物（Books） | {{pageref:10_books-1}} |
 | &nbsp;&nbsp;写す（Copying） | {{pageref:10_copying-books}} |
 | &nbsp;&nbsp;価格（Prices） | {{pageref:10_prices-for-books}} |
@@ -509,7 +509,7 @@
 | 《死より甦りし者》（Raised from the Dead (Flaw)） | {{pageref:4_raised-from-the-dead}} |
 | 諸類派魔術団（Ordo Miscellanea） | {{pageref:2_damhan-allaidh-and-the-ordo-miscellanea}} |
 | 〈神学〉（Theology (Ability)） | {{pageref:5_theology-christian}} |
-| &nbsp;&nbsp;イスラム教（Islam） | {{pageref:5_theology-islam}} |
+| &nbsp;&nbsp;イスラーム（Islam） | {{pageref:5_theology-islam}} |
 | &nbsp;&nbsp;キリスト教（Christian） | {{pageref:5_theology-christian}} |
 | &nbsp;&nbsp;ユダヤ教（Judaism） | {{pageref:5_theology-judaism}} |
 | 《神経質》（Oversensitive (Flaw)） | {{pageref:4_oversensitive}} |
@@ -556,7 +556,7 @@
 | 《制御できぬ怪力》（Uncontrollable Strength (Flaw)） | {{pageref:4_uncontrollable-strength}} |
 | 《制限された力》（Restricted Power (Flaw)） | {{pageref:4_restricted-power}} |
 | 〈製作［種別］〉（Craft (Type) (Ability)） | {{pageref:5_craft-type}} |
-| 〈聖邪感知〉（Sense Holiness and Unholiness (Ability)） | {{pageref:4_sense-holiness-and-unholiness}} |
+| 〈聖邪感知〉（Sense Holiness and Unholiness (Ability)） | {{pageref:5_sense-holiness-and-unholiness}} |
 | 《聖邪感知》（Sense Holiness and Unholiness (Virtue)） | {{pageref:4_sense-holiness-and-unholiness}} |
 | 《脆弱》（Frail (Flaw)） | {{pageref:4_frail}} |
 | 〈生存術〉（Survival (Ability)） | {{pageref:5_survival}} |
@@ -652,6 +652,7 @@
 | 旅する幼少期（Traveling Childhood） | {{pageref:3_sample-childhoods}} |
 | 《旅慣れ》（Well-Traveled (Virtue)） | {{pageref:4_well-traveled}} |
 | 《旅への渇望》（Craving for Travel (Flaw)） | {{pageref:4_craving-for-travel}} |
+| タフガイ（テンプレート）（Tough Guy (Template)） | {{pageref:3_tough-guy}} |
 | 《騙されやすい》（Gullible (Flaw)） | {{pageref:4_gullible}} |
 | ダメージ表（Damage Table） | {{pageref:11_damage-table}} |
 | ダメージ合計（Damage Total） | {{pageref:11_combat-scores}} |
@@ -785,6 +786,7 @@
 | ナイフ（Knife） | {{pageref:11_brawling-weapons}} |
 | 長槍（Long Spear） | {{pageref:11_great-weapons}} |
 | 夏（Summer） | {{pageref:6_summer}} |
+| 並の兵士（テンプレート）（Standard Soldier (Template)） | {{pageref:3_standard-soldier}} |
 | 《何でも屋》（Jack-of-All-Trades (Virtue)） | {{pageref:4_jack-of-all-trades}} |
 | 《苦手分野》（Ability Block (Flaw)） | {{pageref:4_ability-block}} |
 | 《日光への過敏》（Susceptibility to Sunlight (Flaw)） | {{pageref:4_susceptibility-to-sunlight}} |
@@ -802,7 +804,7 @@
 | ネフィリム（Nephilim） | {{pageref:3_nephilim}} |
 | 《ネフィリムの血》（Blood of the Nephilim (Virtue)） | {{pageref:4_blood-of-the-nephilim}} |
 | 《年頃の娘たち》（Many Marriageable Daughters (Flaw)） | {{pageref:4_many-marriageable-daughters}} |
-| 念動力（Kinesis） | {{pageref:4_ghostly-warder}} |
+| 念動力（Kinesis） | {{pageref:13_ghostly-warder}} |
 | 年齢（Age） | {{pageref:3_format}}, {{pageref:3_starting-character-age}}, {{pageref:10_aging}} |
 | 農具（Farm Implement） | {{pageref:11_great-weapons}} |
 | 《農夫》（Peasant (Virtue)） | {{pageref:4_peasant}} |
@@ -862,7 +864,6 @@
 | 《肥満》（Obese (Flaw)） | {{pageref:4_obese}} |
 | 《秘密主義》（Secretive (Flaw)） | {{pageref:4_secretive}} |
 | 病気（Disease） | {{pageref:11_diseases}} |
-| 標準の兵士（テンプレート）（Standard Soldier (Template)） | {{pageref:3_standard-soldier}} |
 | 評判（Reputations） | {{pageref:3_reputations}}, {{pageref:3_reputations-1}} |
 | &nbsp;&nbsp;目標値（Ease Factors） | {{pageref:3_reputation-ease-factors}} |
 | 評判の変化（Changing Reputations） | {{pageref:3_reputations}} |
@@ -906,7 +907,6 @@
 | 《富裕》（Wealthy (Virtue)） | {{pageref:4_wealthy}} |
 | 冬の廃墟（Winter Ruins） | {{pageref:6_winter-ruins}} |
 | 《扶養者》（Dependent (Flaw)） | {{pageref:4_dependent}} |
-| 無頼（テンプレート）（Rogue (Template)） | {{pageref:3_rogue}} |
 | 《フラッシュバック》（Flashbacks (Flaw)） | {{pageref:4_flashbacks}} |
 | プラトン哲学（Platonic Philosophy） | {{pageref:12_nature-of-the-realms}} |
 | プラリクス（Pralix） | {{pageref:2_damhan-allaidh-and-the-ordo-miscellanea}} |
@@ -941,7 +941,7 @@
 | 《ヘルメス魔術団のマギ》（Hermetic Magus (Virtue)） | {{pageref:4_hermetic-magus}} |
 | ヘルメス魔術団のマギ（Hermetic Magi） | {{pageref:1_glossary}}, {{pageref:3_magi}} |
 | ヘルメス魔術団の流派（Hermetic Houses） | {{pageref:2_houses-of-hermes}}, {{pageref:3_hermetic-houses-summary}} |
-| 〈変身能力者〉（Shapeshifter (Ability)） | {{pageref:4_shapeshifter}} |
+| 〈変身能力者〉（Shapeshifter (Ability)） | {{pageref:5_shapeshifter}} |
 | 《変身能力者》（Shapeshifter (Virtue)） | {{pageref:4_shapeshifter}} |
 | 《遍歴職人》（Journeyman (Virtue)） | {{pageref:4_journeyman}} |
 | 歩（Pace） | {{pageref:11_length-of-a-pace}} |
@@ -1022,6 +1022,7 @@
 | 《無音の魔術》（Quiet Magic (Virtue)） | {{pageref:4_quiet-magic}} |
 | 《無害な魔術》（Harmless Magic (Flaw)） | {{pageref:4_harmless-magic}} |
 | 《ムクター》（Muqta' (Virtue)） | {{pageref:4_muqta-muq-ta}} |
+| ムスリム（Muslims） | {{pageref:4_muqta-muq-ta}}, {{pageref:4_sufi}} |
 | 《無知よりの叡智》（Wisdom from Ignorance (Virtue)） | {{pageref:4_wisdom-from-ignorance}} |
 | 《無謀》（Reckless (Flaw)） | {{pageref:4_reckless}} |
 | 《無法者》（Outlaw (Flaw)） | {{pageref:4_outlaw}} |
@@ -1042,7 +1043,6 @@
 | 《妄想》（Delusion (Flaw)） | {{pageref:4_delusion}} |
 | 《盲目》（Blind (Flaw)） | {{pageref:4_blind}} |
 | 目標値（Ease Factor） | {{pageref:1_ease-factor}} |
-| 猛者（テンプレート）（Tough Guy (Template)） | {{pageref:3_tough-guy}} |
 | 《縺れる舌》（Afflicted Tongue (Flaw)） | {{pageref:4_afflicted-tongue}} |
 | 《物覚えが悪い》（Poor Memory (Flaw)） | {{pageref:4_poor-memory}} |
 | 物語の《欠点》（Story Flaws） | {{pageref:4_personality--story-flaws}}, {{pageref:4_personality--story-flaws}}, {{pageref:4_personality--story-flaws}} |
@@ -1061,7 +1061,7 @@
 | 勇敢（性格）（Brave (Personality Trait)） | {{pageref:3_personality-traits}} |
 | 《優秀な研究室助手》（Adept Laboratory Student (Virtue)） | {{pageref:4_adept-laboratory-student}} |
 | 《優等生》（Apt Student (Virtue)） | {{pageref:4_apt-student}} |
-| 有徳の獣（Beasts of Virtue） | {{pageref:2_magical-creatures}} |
+| 有徳の獣（Beasts of Virtue） | {{pageref:12_magical-creatures}} |
 | 《有力な親方》（Senior Master (Virtue)） | {{pageref:4_senior-master}} |
 | 《歪んだ感覚》（Warped Senses (Flaw)） | {{pageref:4_warped-senses}} |
 | 《歪んだ魔術》（Warped Magic (Flaw)） | {{pageref:4_warped-magic}} |
@@ -1133,7 +1133,7 @@
 | 《霊視》（Second Sight (Virtue)） | {{pageref:4_second-sight}} |
 | レギオー（Regio） | {{pageref:6_minor-hooks}}, {{pageref:12_regiones}} |
 | レギオーのレベル（Levels of Regiones） | {{pageref:12_regiones}} |
-| 歴戦の古兵（テンプレート）（Grizzled Veteran (Template)） | {{pageref:3_grizzled-veteran}} |
+| 歴戦の古参兵（テンプレート）（Grizzled Veteran (Template)） | {{pageref:3_grizzled-veteran}} |
 | レクス・ヘルマエ（Lex Hermae） | {{pageref:2_lex-hermae}} |
 | レザースケール（Leather Scale Armor） | {{pageref:11_materials}} |
 | 《劣悪な生活環境》（Poor Living Conditions (Flaw)） | {{pageref:4_poor-living-conditions}} |
