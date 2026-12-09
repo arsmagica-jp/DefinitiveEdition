@@ -83,7 +83,7 @@ Ars Magica players participate in a vibrant fan community on discussion forums h
 
 発行: 氷川TRPG研究室
 
-印刷: 株式会社グラフィック
+印刷: グラフィック
 
 ### お問合せ先
 

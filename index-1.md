@@ -1,7 +1,3 @@
-# 伝承ヨーロッパ 地図
-
-![伝承ヨーロッパ地図](resources/map/map.png)
-
 
 <div style="break-before: page;"></div>
 
